@@ -4,10 +4,39 @@ import records from './nearby-places.json';
 import labels from './nearby-labels.json';
 
 export const base = 'https://www.capecavogreco.com';
-export const places = records;
+export const places: Place[] = records;
 export const copy = labels;
 export const areas = ['cape', 'napa', 'protaras', 'west', 'inland'] as const;
-export type Place = (typeof places)[number];
+export type Place = {
+  slug: string;
+  area: string;
+  kind: string;
+  region: string;
+  manager: string;
+  localAuthority: boolean;
+  query: string;
+  coordinates: number[];
+  trailhead: number[];
+  address: string;
+  source: string;
+  photoSource: string;
+  image: string;
+  related: string[];
+  length: number;
+  duration: number;
+  phone: string;
+  facilities: string[];
+  lifeguard: boolean;
+  text: Record<Locale, {
+    name: string;
+    tagline: string;
+    body: string;
+    context: string;
+    walk: string;
+    hours: string;
+    fee: string;
+  }>;
+};
 export type Label = keyof typeof copy.en;
 
 export function path(locale: Locale, slug?: string) {
