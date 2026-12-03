@@ -77,7 +77,7 @@ export default async function GuidePage({ params }: Props) {
   const linkTo = (p: Place) => <a className="underline" href={path(locale, p.slug)}>{p.text[locale].name}</a>;
   const more = <ul className="space-y-2">{related.map(p => <li key={p.slug}>{linkTo(p)}</li>)}</ul>;
   const facts: [string, ReactNode][] = [
-    [text.siteName, <span lang="en">{place.query}</span>],
+    [text.siteName, <span key="map-name" lang="en">{place.query}</span>],
     [text.category, kind],
     [text.area, area],
     [text.address, areaAddress],
@@ -89,7 +89,7 @@ export default async function GuidePage({ params }: Props) {
   if (place.length) facts.push([text.length, length]);
   if (place.duration) facts.push([text.duration, `${place.duration} ${text.minutes}`]);
   if (facilities.length) facts.push([text.amenities, facilities.join(' · ')]);
-  if (place.phone) facts.push([text.contact, <a className="underline" href={`tel:${place.phone.replaceAll(' ', '')}`}>{place.phone}</a>]);
+  if (place.phone) facts.push([text.contact, <a key="phone" className="underline" href={`tel:${place.phone.replaceAll(' ', '')}`}>{place.phone}</a>]);
   const questions: [string, ReactNode][] = [
     [text.q1, walk], [text.q2, prep], [text.q3, more], [text.q4, postedHours || time],
     [text.q5, route], [text.q6, camera], [text.q7, fee],
