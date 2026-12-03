@@ -16,8 +16,6 @@ const lodging = {
   inland: 'stayInland',
 } as const;
 
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return places.map(({ slug }) => ({ slug }));
 }
