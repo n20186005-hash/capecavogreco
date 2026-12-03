@@ -1,6 +1,9 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
+
+import labels from '@/data/nearby-labels.json';
 
 export default function NearbySection() {
+  const locale = useLocale() as keyof typeof labels;
   const t = useTranslations('nearby');
   const messages = useMessages() as any;
   const items = (messages?.nearby?.items || []) as Array<{ name: string; distance: string; description: string }>;
@@ -27,6 +30,8 @@ export default function NearbySection() {
             </p>
           </div>
         )}
+
+        <p className="text-center mb-8"><a className="font-semibold underline underline-offset-4" href={`/${locale}/nearby`}>{labels[locale].index}</a></p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {items.map((item, index) => (

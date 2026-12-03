@@ -1,9 +1,9 @@
 import type { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
 
-const BASE_URL = 'https://www.capecavogreco.com';
-const LOCALES = routing.locales; // ['el', 'en', 'zh', 'tr', 'de']
-const PATHS = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings'];
+import { places, base as BASE_URL } from '@/data/nearby';
+const LOCALES = routing.locales
+const PATHS = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings', '/nearby', ...places.map(place => `/nearby/${place.slug}`)];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
@@ -18,7 +18,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const locale of LOCALES) {
       entries.push({
         url: `${BASE_URL}/${locale}${path}`,
-        lastModified: new Date(),
         changeFrequency: path === '' ? 'monthly' : 'yearly',
         priority: path === '' ? 1 : 0.3,
         alternates: { languages },
