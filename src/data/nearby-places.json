@@ -1,0 +1,2161 @@
+[
+  {
+    "slug": "sea-caves",
+    "area": "cape",
+    "kind": "natural",
+    "region": "Cape Greco",
+    "manager": "ayia",
+    "localAuthority": true,
+    "query": "Sea Caves Palatia Ayia Napa Cape Greco Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/sea-caves-agioi-anargyroi-linear-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail/",
+    "photoSource": "https://v.wpimg.pl/OWFhNjc2YDYnCjhZTEltI2RSbAMKEGN1M0p0SEwDdmV2EGEMCl4qJSMYIUQEQDonJx8-RBNeYDY2AWEcUh0rPjUYIgsaHSo6JA0qRQcCejYkDnsLTlQqNHdFel0FBmI2I1B4RwUCKm4nCXhdVQoqYGQV",
+    "image": "/nearby/sea-caves.webp",
+    "related": [
+      "limnara-beach",
+      "ammos-tou-kambouri"
+    ],
+    "text": {
+      "en": {
+        "name": "Sea Caves Ayia Napa",
+        "body": "The sea has hollowed out a row of openings in the limestone. Look across the inlet from the landward side of the cliffs and frame the dark caves against the pale rock.",
+        "context": "The Palatia caves sit on the signed coastal route toward Agioi Anargyroi. Keep this stop separate from the sea arch farther east.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "阿依纳帕海蚀洞",
+        "body": "海浪在石灰岩崖壁下掏出一排洞口。沿岬角内侧向对岸看，浅色岩壁和暗洞口在同一个画面里。",
+        "context": "海蚀洞又叫帕拉蒂亚，在通往圣无银者小教堂的海岸线路上。向东还会遇到另一处地标科拉卡石拱。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Θαλασσινές Σπηλιές Αγίας Νάπας",
+        "body": "Η θάλασσα άνοιξε κοιλώματα στον ασβεστόλιθο. Δες τα σκοτεινά στόμια από την ασφαλή πλευρά του όρμου.",
+        "context": "Οι σπηλιές Παλάτια βρίσκονται στο μονοπάτι προς τους Αγίους Αναργύρους, δυτικά της Καμάρας του Κόρακα.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Ayia Napa Deniz Mağaraları",
+        "body": "Dalgalar kireçtaşında oyuklar açtı. Koyun kara tarafından koyu mağara ağızlarıyla açık renkli kayayı birlikte gör.",
+        "context": "Palatia mağaraları Agioi Anargyroi patikasında, Koraka kemerinin batısındadır.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Meeresgrotten von Agia Napa",
+        "body": "Die Brandung hat Öffnungen in den Kalkstein gespült. Fotografiere den Kontrast vom Land aus über die Bucht.",
+        "context": "Die Palatia-Grotten liegen am Weg nach Agioi Anargyroi westlich des Koraka-Bogens.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Jaskinie Morskie w Ayia Napa",
+        "body": "Fale wydrążyły otwory w wapieniu. Oglądaj ciemne wloty na tle jasnej skały z lądowej strony zatoki.",
+        "context": "Groty Palatia leżą na szlaku ku Agioi Anargyroi, na zachód od łuku Koraka.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "kamara-tou-koraka",
+    "area": "cape",
+    "kind": "natural",
+    "region": "Cape Greco",
+    "manager": "forest",
+    "localAuthority": false,
+    "query": "Kamara tou Koraka Cape Greco Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/aphrodite-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail/",
+    "photoSource": "https://media.kompass.de/media/m?path=we2p%2Fkompass%2Fentity%2Fgallery%2F645900fde2f5dc4a8cb9f055%2F37-WZY_1037_03_-WZY_1037_03_Der_Kamara_Tou_Arch_Natural_Bridge.jpg",
+    "image": "/nearby/kamara-tou-koraka.webp",
+    "related": [
+      "aphrodite-trail",
+      "agioi-anargyroi"
+    ],
+    "text": {
+      "en": {
+        "name": "Kamara tou Koraka",
+        "body": "The narrow limestone arch shows how much rock the sea has removed beneath it. Photograph the opening from behind the barrier, with water visible through the arch.",
+        "context": "The arch is a landmark on the walking routes east of the visitor centre. Use the trail signs for the continuation toward the chapel.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "科拉卡天然石拱",
+        "body": "石灰岩拱下的豁口是海蚀留下的痕迹。站在围栏后侧，调整角度让海水从拱洞里露出来。",
+        "context": "石拱是游客中心以东徒步线路上的地标。继续去小教堂时，按沿途指示行走。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Καμάρα του Κόρακα",
+        "body": "Η στενή ασβεστολιθική καμάρα δείχνει τη διάβρωση. Φωτογράφισε τη θάλασσα μέσα από το άνοιγμα, πίσω από το φράγμα.",
+        "context": "Η καμάρα είναι ορόσημο στα μονοπάτια ανατολικά του κέντρου. Ακολούθησε τις πινακίδες προς το εκκλησάκι.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Kamara tou Koraka Kaya Kemeri",
+        "body": "İnce kireçtaşı kemer aşınmayı gösterir. Bariyer gerisinden kemerin içindeki denizi kadraja al.",
+        "context": "Kemer ziyaretçi merkezinin doğusundaki patikalarda bir işarettir. Şapele doğru levhaları izle.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Felsbogen Kamara tou Koraka",
+        "body": "Der schmale Kalksteinbogen zeigt die Wirkung der Erosion. Fotografiere das Wasser durch den Bogen hinter der Absperrung.",
+        "context": "Der Bogen liegt an den Wegen östlich des Besucherzentrums. Folge den Schildern zur Kapelle.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Łuk skalny Kamara tou Koraka",
+        "body": "Wąski wapienny łuk pokazuje skutki erozji. Fotografuj wodę przez prześwit zza bariery.",
+        "context": "Łuk jest punktem orientacyjnym na szlakach na wschód od centrum. Dalej kieruj się znakami ku kaplicy.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "agioi-anargyroi",
+    "area": "cape",
+    "kind": "church",
+    "region": "Cape Greco",
+    "manager": "ayia",
+    "localAuthority": true,
+    "query": "Agioi Anargyroi Chapel Cape Greco Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/cape-gkreko-national-forest-park/",
+    "photoSource": "https://visitfamagusta.com.cy/wp-content/uploads/2024/11/IMG_4974-scaled.jpg",
+    "image": "/nearby/agioi-anargyroi.webp",
+    "related": [
+      "kamara-tou-koraka",
+      "konnos-bay"
+    ],
+    "text": {
+      "en": {
+        "name": "Agioi Anargyroi Chapel",
+        "body": "The white chapel and its blue roof stand directly above a cove. From the top of the cave steps, look back at the seaward façade and the way the building fits the headland.",
+        "context": "Dedicated to the Holy Unmercenaries, the chapel marks the point where the coastal path reaches the cliffs above the cave.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "圣无银者小教堂",
+        "body": "蓝顶白墙的礼拜堂立在小湾上方。走到岩洞阶梯顶端回头看，能把朝海的立面和岬角一起拍进去。",
+        "context": "礼拜堂供奉圣无银者，正好位于海岸步道通抵岩洞上方崖顶的位置。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Εκκλησάκι Αγίων Αναργύρων",
+        "body": "Το λευκό εκκλησάκι με μπλε στέγη είναι πάνω από τον όρμο. Δες την πρόσοψη από την αρχή της σκάλας της σπηλιάς.",
+        "context": "Το εκκλησάκι είναι αφιερωμένο στους Αγίους Αναργύρους και βρίσκεται όπου το μονοπάτι φτάνει ψηλά πάνω από τη σπηλιά.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Agioi Anargyroi Şapeli",
+        "body": "Mavi çatılı beyaz şapel koyun üstündedir. Mağara merdiveninin başından denize bakan cepheyi izle.",
+        "context": "Aziz Anargyroi'ye adanan şapel, kıyı patikasının mağaranın üstündeki kayalıklara ulaştığı yerdedir.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Kapelle Agioi Anargyroi",
+        "body": "Die weiße Kapelle mit blauem Dach steht über der Bucht. Betrachte die Meerseite vom oberen Ende der Höhlentreppe.",
+        "context": "Die Kapelle ist den heiligen Anargyroi geweiht und steht dort, wo der Küstenweg die Felsen über der Höhle erreicht.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Kaplica Agioi Anargyroi",
+        "body": "Biała kaplica z niebieskim dachem stoi nad zatoczką. Obejrzyj stronę od morza ze szczytu schodów do groty.",
+        "context": "Kaplica jest poświęcona świętym Anargyroi i stoi tam, gdzie szlak dociera nad grotę.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "cape-greco-environmental-centre",
+    "area": "cape",
+    "kind": "museum",
+    "region": "Cape Greco",
+    "manager": "forest",
+    "localAuthority": false,
+    "query": "Cape Gkreko Environmental Education Centre Cape Greco Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/environmental-information-and-education-centre-at-cape-gkreko/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/environmental-information-and-education-centre-at-cape-gkreko/",
+    "image": "/nearby/cape-greco-environmental-centre.webp",
+    "related": [
+      "kavos-trail",
+      "aphrodite-trail"
+    ],
+    "text": {
+      "en": {
+        "name": "Cape Gkreko Environmental Education Centre",
+        "body": "The low-profile visitor centre was designed to fit the landscape. Start with the coastal habitats exhibit and compare it with the aquariums before heading out onto the trails.",
+        "context": "The centre introduces the protected forest park and its marine habitats through exhibits, audio-visual material and aquariums.",
+        "hours": "May–October daily 10:00–18:30. November–April Monday–Friday 10:00–14:30. Closed on public holidays.",
+        "fee": "Adults €2, ages 6–12 €1, under 6 free."
+      },
+      "zh": {
+        "name": "卡沃格雷科环境教育中心",
+        "body": "低矮的建筑顺着海岬地形展开。先看海岸栖息地展，再对照水族箱里的海洋生物，走上步道时更容易认出沿途地貌。",
+        "context": "中心通过展板、影音和水族箱，讲解森林公园受保护的陆地与海洋生态。",
+        "hours": "5–10月每日10:00–18:30，11–4月周一至周五10:00–14:30。公共假日闭馆。",
+        "fee": "成人2欧元，6–12岁1欧元，6岁以下免费。"
+      },
+      "el": {
+        "name": "Κέντρο Περιβαλλοντικής Ενημέρωσης Κάβο Γκρέκο",
+        "body": "Το χαμηλό κτίριο εντάσσεται στο τοπίο. Δες την έκθεση των ακτών και τα ενυδρεία πριν βγεις στα μονοπάτια.",
+        "context": "Το κέντρο παρουσιάζει το προστατευόμενο πάρκο και τους θαλάσσιους βιότοπους με εκθέματα, οπτικοακουστικό υλικό και ενυδρεία.",
+        "hours": "Μάιος–Οκτώβριος καθημερινά 10:00–18:30. Νοέμβριος–Απρίλιος Δευτέρα–Παρασκευή 10:00–14:30. Κλειστά στις αργίες.",
+        "fee": "Ενήλικες 2 €, ηλικίες 6–12 1 €, κάτω των 6 δωρεάν."
+      },
+      "tr": {
+        "name": "Cape Gkreko Çevre Eğitim Merkezi",
+        "body": "Alçak ziyaretçi merkezi araziye uyum sağlar. Yürüyüşten önce kıyı habitatları sergisine ve akvaryumlara bak.",
+        "context": "Merkez korunan orman parkını ve deniz yaşamını sergiler, görsel-işitsel içerik ve akvaryumlarla tanıtır.",
+        "hours": "Mayıs–Ekim her gün 10:00–18:30. Kasım–Nisan Pazartesi–Cuma 10:00–14:30. Resmî tatillerde kapalı.",
+        "fee": "Yetişkin €2, 6–12 yaş €1, 6 yaş altı ücretsiz."
+      },
+      "de": {
+        "name": "Umweltbildungszentrum Cape Gkreko",
+        "body": "Das niedrige Zentrum fügt sich ins Gelände. Besuche vor der Wanderung die Ausstellung zu Küstenlebensräumen und die Aquarien.",
+        "context": "Ausstellungen, Medien und Aquarien stellen den geschützten Waldpark und seine Meereslebensräume vor.",
+        "hours": "Mai–Oktober täglich 10:00–18:30. November–April Mo.–Fr. 10:00–14:30. An Feiertagen geschlossen.",
+        "fee": "Erwachsene 2 €, 6–12 Jahre 1 €, unter 6 Jahren frei."
+      },
+      "pl": {
+        "name": "Centrum Edukacji Ekologicznej Cape Gkreko",
+        "body": "Niski budynek wpisuje się w krajobraz. Przed wyjściem na szlak zobacz wystawę siedlisk i akwaria.",
+        "context": "Wystawy, materiały audiowizualne i akwaria przybliżają chroniony park leśny i siedliska morskie.",
+        "hours": "Maj–październik codziennie 10:00–18:30. Listopad–kwiecień pon.–pt. 10:00–14:30. W święta nieczynne.",
+        "fee": "Dorośli 2 €, dzieci 6–12 lat 1 €, poniżej 6 lat bezpłatnie."
+      }
+    }
+  },
+  {
+    "slug": "kavos-trail",
+    "area": "cape",
+    "kind": "trail",
+    "region": "Cape Greco",
+    "manager": "forest",
+    "localAuthority": false,
+    "query": "Kavos Nature Trail Old Quarry Trailhead Cape Greco Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/kavos-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail/",
+    "photoSource": "https://www.tourentipp.com/de/touren/cap-greko-wanderung-zypern_1709.html",
+    "image": "/nearby/kavos-trail.webp",
+    "related": [
+      "cape-greco-environmental-centre",
+      "aphrodite-trail"
+    ],
+    "text": {
+      "en": {
+        "name": "Kavos Nature Trail",
+        "body": "Start at the old quarry for the 1.2 km circuit. Pine gives way to scrub as you climb, and the summit reveals both the tip of the cape and Ayia Napa to the west.",
+        "context": "Allow about 45 minutes for the signed circuit before adding a photo stop. The quarry is the practical starting landmark.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "卡沃斯自然步道",
+        "body": "从旧采石场走1.2公里环线。上坡时松林逐渐变为低灌木，登上山顶可同时望见岬角尖端和西边的阿依纳帕。",
+        "context": "标示环线约45分钟，拍照停留另算。旧采石场是找起点时最实用的地标。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Μονοπάτι Κάβος",
+        "body": "Ξεκίνα από το παλιό λατομείο για κύκλο 1,2 χλμ. Στην κορυφή βλέπεις το ακρωτήρι και δυτικά την Αγία Νάπα.",
+        "context": "Υπολόγισε περίπου 45 λεπτά για τον κύκλο, χωρίς στάσεις. Σημείο εκκίνησης είναι το παλιό λατομείο.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Kavos Doğa Parkuru",
+        "body": "1,2 km'lik halkaya eski taş ocağından başla. Yükseldikçe çamlar azalır, tepeden burun ve batıda Ayia Napa görünür.",
+        "context": "İşaretli halka için molalar hariç yaklaşık 45 dakika ayır. Başlangıç eski taş ocağıdır.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Naturpfad Kavos",
+        "body": "Starte die 1,2-km-Runde am alten Steinbruch. Oben siehst du die Kapspitze und Agia Napa im Westen.",
+        "context": "Plane für die markierte Runde ohne Fotopausen rund 45 Minuten ein. Startpunkt ist der alte Steinbruch.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Szlak przyrodniczy Kavos",
+        "body": "Zacznij pętlę 1,2 km przy dawnym kamieniołomie. Ze szczytu zobaczysz koniec cypla i Ayia Napa na zachodzie.",
+        "context": "Na oznaczoną pętlę zaplanuj około 45 minut bez postojów. Start znajduje się przy dawnym kamieniołomie.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "aphrodite-trail",
+    "area": "cape",
+    "kind": "trail",
+    "region": "Cape Greco",
+    "manager": "forest",
+    "localAuthority": false,
+    "query": "Aphrodite Nature Trail Cape Greco Visitor Centre Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/aphrodite-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/aphrodite-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail/",
+    "image": "/nearby/aphrodite-trail.webp",
+    "related": [
+      "cape-greco-environmental-centre",
+      "kamara-tou-koraka"
+    ],
+    "text": {
+      "en": {
+        "name": "Cape Greco Aphrodite Nature Trail",
+        "body": "The 2 km loop starts at the visitor centre car park and passes the ruins associated with Aphrodite. Follow it down to the shore, then take the uphill return before the Koraka arch.",
+        "context": "Allow an hour from the visitor centre. Look for the low dry-stone walls near the coastal caves on the descent.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "阿佛洛狄忒自然步道",
+        "body": "从游客中心停车场走2公里环线，途中经过与阿佛洛狄忒相关的遗址。沿坡下至岸边，到科拉卡石拱前转上坡返回。",
+        "context": "从游客中心出发约一小时。下坡途中留意海岸岩洞附近的矮干砌石墙。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Μονοπάτι Αφροδίτη Κάβο Γκρέκο",
+        "body": "Ο κύκλος 2 χλμ. αρχίζει στο πάρκινγκ του κέντρου και περνά από ερείπια της Αφροδίτης. Κατέβα στην ακτή και γύρνα ανηφορικά πριν την Καμάρα.",
+        "context": "Υπολόγισε μία ώρα από το κέντρο. Στην κατάβαση δες τους χαμηλούς ξερολιθικούς τοίχους κοντά στις σπηλιές.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Cape Greco Afrodit Yürüyüş Parkuru",
+        "body": "2 km'lik halka ziyaretçi merkezi otoparkından başlar ve Afrodit kalıntılarından geçer. Kıyıya inip Koraka kemerinden önce yukarı dön.",
+        "context": "Merkezden yaklaşık bir saat ayır. İnişte kıyı mağaraları yakınındaki kuru taş duvarlara bak.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Aphrodite-Naturpfad am Cape Greco",
+        "body": "Die 2-km-Runde beginnt am Besucherzentrum und führt an Aphrodite-Ruinen vorbei. Steige zur Küste ab und vor dem Koraka-Bogen wieder auf.",
+        "context": "Plane ab dem Besucherzentrum eine Stunde ein. Achte beim Abstieg auf die niedrigen Trockenmauern bei den Höhlen.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Szlak Afrodyty na Cape Greco",
+        "body": "Pętla 2 km zaczyna się przy centrum i mija ruiny związane z Afrodytą. Zejdź do wybrzeża i wróć pod górę przed łukiem Koraka.",
+        "context": "Od centrum zaplanuj godzinę. Przy zejściu wypatruj niskich murków z suchego kamienia w pobliżu grot.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "cyclops-cave",
+    "area": "protaras",
+    "kind": "natural",
+    "region": "Protaras, Paralimni",
+    "manager": "forest",
+    "localAuthority": false,
+    "query": "Cyclops Cave Konnos Protaras Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/konnoi-cyclops-cave-circular-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail/",
+    "photoSource": "https://www.checkincyprus.com/wagtail-images-serve/IrH6EYEzmguzWuB8Gr8iZskGliU%3D/44596/width-1920/51748-sitesdefaultfileskyklopa.jpg",
+    "image": "/nearby/cyclops-cave.webp",
+    "related": [
+      "agioi-anargyroi",
+      "konnos-bay"
+    ],
+    "text": {
+      "en": {
+        "name": "Cyclops Cave",
+        "body": "The cave sits along the rocky coast north of Konnos. Take the 1.7 km loop from the beach car park, pause at the wide cave mouth and leave time for the final uphill stretch.",
+        "context": "The viewpoint along the loop looks back over Konnos to the chapel on the opposite headland. Allow about 45 minutes for the walk itself.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "独眼巨人洞",
+        "body": "洞口位于科诺斯湾北面的岩岸。从海滩停车区走1.7公里环线，在宽阔洞口停留，回程留一点体力走最后的上坡。",
+        "context": "环线上回望科诺斯湾，对面岬角就是白色小教堂。步行本身约45分钟。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Σπηλιά του Κύκλωπα",
+        "body": "Η σπηλιά βρίσκεται βόρεια του Κόννου. Κάνε τον κύκλο 1,7 χλμ. από το πάρκινγκ, στάσου στο φαρδύ στόμιο και κράτα χρόνο για την ανηφόρα.",
+        "context": "Από τον κύκλο βλέπεις πίσω προς τον Κόννο και το εκκλησάκι απέναντι. Υπολόγισε περίπου 45 λεπτά περπάτημα.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Kiklop Mağarası",
+        "body": "Mağara Konnos'un kuzeyinde. Otoparktan 1,7 km'lik halkayı izle, geniş girişte dur ve dönüşteki yokuşa zaman bırak.",
+        "context": "Halkadan Konnos'a ve karşı burundaki şapele bak. Yürüyüş yaklaşık 45 dakika sürer.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Zyklopenhöhle",
+        "body": "Die Höhle liegt nördlich von Konnos. Folge der 1,7-km-Runde vom Strandparkplatz und plane den letzten Anstieg ein.",
+        "context": "Vom Rundweg blickst du über Konnos zur Kapelle gegenüber. Für den Weg rechne mit rund 45 Minuten.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Jaskinia Cyklopa",
+        "body": "Grota leży na północ od Konnos. Idź pętlą 1,7 km od parkingu, zatrzymaj się przy szerokim wejściu i dolicz czas na podejście.",
+        "context": "Z pętli widać zatokę Konnos i kaplicę na przeciwległym cyplu. Sam marsz trwa około 45 minut.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "konnos-bay",
+    "area": "cape",
+    "kind": "beach",
+    "region": "Cape Greco",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Konnos Bay Cape Greco Cyprus",
+    "coordinates": [
+      34.98378,
+      34.06916
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/konnos-bay-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/konnos-bay-blue-flag/",
+    "image": "/nearby/konnos-bay.webp",
+    "related": [
+      "agioi-anargyroi",
+      "cyclops-cave"
+    ],
+    "text": {
+      "en": {
+        "name": "Konnos Bay",
+        "body": "A short beach sits beneath the pine-covered sides of the bay. Pause on the upper approach for the whole curve of the shore, then descend to the sand.",
+        "context": "The beach car park is also a trailhead for the Cyclops Cave loop. Use the approach as your decision point between the beach and the walk.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "科诺斯湾",
+        "body": "短短一段沙滩藏在两侧松坡下。下海滩前，先在入口上方停步看完整的湾形。",
+        "context": "海滩停车区也是独眼巨人洞环线的起点。到了入口再决定下沙滩还是先走环线。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Κόλπος Κόννος",
+        "body": "Μια μικρή αμμουδιά βρίσκεται κάτω από τις πευκόφυτες πλαγιές. Δες όλο τον όρμο πριν κατέβεις.",
+        "context": "Το πάρκινγκ είναι και αφετηρία του κύκλου προς τη σπηλιά του Κύκλωπα. Από εκεί διάλεξε παραλία ή μονοπάτι.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Konnos Koyu",
+        "body": "Kısa kumsal çamlık yamacın altındadır. İnmeden önce yukarıdan koyun tamamına bak.",
+        "context": "Plaj otoparkı Kiklop Mağarası halkasının da başlangıcıdır. Buradan plaja veya patikaya yönel.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Konnos-Bucht",
+        "body": "Der kleine Strand liegt unter Kiefernhängen. Betrachte vor dem Abstieg den ganzen Bogen der Bucht.",
+        "context": "Am Strandparkplatz beginnt auch die Runde zur Zyklopenhöhle. Hier entscheidest du zwischen Strand und Wanderung.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Zatoka Konnos",
+        "body": "Mała plaża leży poniżej sosnowych wzgórz. Obejrzyj łuk zatoki z góry przed zejściem.",
+        "context": "Parking jest także początkiem pętli do Jaskini Cyklopa. Stąd wybierz plażę lub szlak.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "fig-tree-bay",
+    "area": "protaras",
+    "kind": "beach",
+    "region": "Protaras, Paralimni",
+    "manager": "para",
+    "localAuthority": false,
+    "query": "Fig Tree Bay Protaras, Paralimni Cyprus",
+    "coordinates": [
+      35.012567,
+      34.058549
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/",
+    "image": "/nearby/fig-tree-bay.webp",
+    "related": [
+      "profitis-elias",
+      "agioi-saranta"
+    ],
+    "text": {
+      "en": {
+        "name": "Fig Tree Bay",
+        "body": "The offshore islet gives the bay its silhouette. Come from the Protaras promenade and walk along the sand until you can frame both the island and the beach.",
+        "context": "Protaras’s beach and its promenade meet here. For a break from the sand, rejoin the waterfront path above the beach.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "无花果树湾",
+        "body": "湾外小岛勾出这里最醒目的轮廓。从普罗塔拉斯海滨步道下到沙滩，沿岸找一个能让小岛和沙滩同框的位置。",
+        "context": "普罗塔拉斯的海滨步道经过湾后方。在沙地上走累了，就从上方入口回到海滨步道。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Κόλπος της Συκιάς",
+        "body": "Η νησίδα ξεχωρίζει στον κόλπο. Μπες από τον παραλιακό πεζόδρομο και βάλε στο κάδρο την άμμο και τη νησίδα.",
+        "context": "Ο παραλιακός πεζόδρομος περνά πίσω από την παραλία. Για διάλειμμα από την άμμο, γύρνα στον πεζόδρομο.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "İncir Ağacı Koyu",
+        "body": "Küçük ada koyun siluetini belirler. Sahil yolundan inip adayı ve kumu birlikte çek.",
+        "context": "Sahil yolu plajın arkasından geçer. Kumdan çıkmak için üst taraftaki yola dön.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Feigenbaumbucht",
+        "body": "Die vorgelagerte Insel prägt die Bucht. Geh von der Promenade an den Strand und nimm Sand und Insel zusammen ins Bild.",
+        "context": "Die Promenade verläuft hinter dem Strand. Für eine Pause vom Sand geh zurück auf den Uferweg.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Zatoka Fig Tree",
+        "body": "Wysepka nadaje zatoce charakter. Zejdź z promenady i ujmij piasek i wyspę w jednym kadrze.",
+        "context": "Promenada biegnie za plażą. Aby odpocząć od piasku, wróć na nadmorski chodnik.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "nissi-beach",
+    "area": "napa",
+    "kind": "beach",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Nissi Beach Ayia Napa Cyprus",
+    "coordinates": [
+      34.98829,
+      33.9712
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/nissi-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/nissi-beach-blue-flag/",
+    "image": "/nearby/nissi-beach.webp",
+    "related": [
+      "vathia-gonia",
+      "landa-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Nissi Beach",
+        "body": "The small island is the landmark behind the name. Look toward the sand spit from the broad main beach and use the shallows as foreground in your photo.",
+        "context": "The western end brings you closest to the sand spit. The main beach is a better base if you plan to continue toward Landa on the coastal path.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "尼西海滩",
+        "body": "小岛既是地标，也是海滩名字的由来。从开阔的主沙滩望向沙洲，拍摄时可用脚下的浅水作前景。",
+        "context": "西端最靠近沙洲。要沿海岸继续去兰达，可以在主沙滩停留后直接上岸走步道。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Νησί",
+        "body": "Η νησίδα δίνει το όνομά της στην παραλία. Από την κύρια αμμουδιά βάλε τα ρηχά μπροστά και τη λωρίδα άμμου στο βάθος.",
+        "context": "Το δυτικό άκρο είναι κοντά στη λωρίδα άμμου. Για Λάντα συνέχισε από την κύρια παραλία στο παράκτιο μονοπάτι.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Nissi Plajı",
+        "body": "Küçük ada plaja adını verir. Ana plajdan kum dilini çek, sığ suyu ön plana al.",
+        "context": "Batı uç kum diline yakındır. Landa için ana plajdan kıyı patikasına geç.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Nissi-Strand",
+        "body": "Die Insel gibt dem Strand seinen Namen. Fotografiere die Sandzunge vom Hauptstrand mit dem flachen Wasser im Vordergrund.",
+        "context": "Das Westende liegt an der Sandzunge. Richtung Landa wechselst du am Hauptstrand auf den Küstenweg.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Nissi",
+        "body": "Wysepka nadała plaży nazwę. Fotografuj mierzeję z głównej plaży, z płycizną na pierwszym planie.",
+        "context": "Zachodni koniec leży przy mierzei. Do Landa przejdź z głównej plaży na ścieżkę przybrzeżną.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "landa-beach",
+    "area": "napa",
+    "kind": "beach",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Landa Beach Ayia Napa Cyprus",
+    "coordinates": [
+      34.98743,
+      33.95833
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/landa-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/landa-beach-blue-flag/",
+    "image": "/nearby/landa-beach.webp",
+    "related": [
+      "nissi-beach",
+      "makronissos-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Landa Beach",
+        "body": "The long sandy curve sits between Nissi and Makronissos. Approach on the coastal path and look back from the end of the sand for the full curve of the bay.",
+        "context": "The local name refers to a pond. Beach facilities include changing rooms; the coastal path makes a through walk possible between the neighbouring bays.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "兰达海滩",
+        "body": "长弧形沙滩位于尼西和马克罗尼索斯之间。沿海岸小路走进来，在沙滩尽头回望，就能拍下整道湾弧。",
+        "context": "兰达在当地话里指池塘。海滩配有更衣设施，岸边小路可连走两侧相邻海湾。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Λάντα",
+        "body": "Η αμμουδιά βρίσκεται ανάμεσα στο Νησί και τη Μακρόνησο. Έλα από το παραλιακό μονοπάτι και κοίτα τον κόλπο από το άκρο της άμμου.",
+        "context": "Το τοπωνύμιο σημαίνει λιμνούλα. Υπάρχουν αποδυτήρια και μονοπάτι προς τους γειτονικούς όρμους.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Landa Plajı",
+        "body": "Kumsal Nissi ile Makronissos arasındadır. Kıyı yolundan gel, kumun ucundan koyun tamamına bak.",
+        "context": "Yöresel ad gölet anlamına gelir. Soyunma kabinleri ve komşu koylara uzanan yol vardır.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Landa-Strand",
+        "body": "Der Sandbogen liegt zwischen Nissi und Makronissos. Komm über den Küstenweg und schau vom Strandende auf die ganze Bucht.",
+        "context": "Der Ortsname bedeutet Teich. Es gibt Umkleiden und einen Küstenweg zu den Nachbarbuchten.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Landa",
+        "body": "Plaża leży między Nissi a Makronissos. Dojdź ścieżką przybrzeżną i spójrz na cały łuk zatoki z końca piasku.",
+        "context": "Nazwa miejscowa oznacza staw. Przy plaży są przebieralnie, a ścieżka prowadzi do sąsiednich zatok.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "makronissos-beach",
+    "area": "napa",
+    "kind": "beach",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Makronissos Beach Ayia Napa Cyprus",
+    "coordinates": [
+      34.982847,
+      33.955065
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/makronisos-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/makronisos-beach-blue-flag/",
+    "image": "/nearby/makronissos-beach.webp",
+    "related": [
+      "landa-beach",
+      "makronissos-tombs"
+    ],
+    "text": {
+      "en": {
+        "name": "Makronissos Beach",
+        "body": "A rocky headland separates sandy bays. Start with the main beach, then look back along the sand before walking to the separate rock-cut tombs.",
+        "context": "Save the sand for a separate stop from the archaeological site. On the headland, look from one bay to the other to orient yourself.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "马克罗尼索斯海滩",
+        "body": "岩石岬把沙湾隔开。先到主海滩，沿沙滩回看岸线，再步行去单独设入口的岩凿古墓群。",
+        "context": "沙滩和古墓群可以留作两站。在岬角上先朝两侧海湾看一圈，认清回到主沙滩的方向。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Μακρόνησος",
+        "body": "Βραχώδες ακρωτήρι χωρίζει τις αμμουδιές. Ξεκίνα από την κύρια παραλία και μετά συνέχισε στους ξεχωριστούς λαξευτούς τάφους.",
+        "context": "Κράτησε την παραλία και τον αρχαιολογικό χώρο ως δύο στάσεις. Από το ακρωτήρι δες τους όρμους εκατέρωθεν.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Makronissos Plajı",
+        "body": "Kayalık burun kumsalları ayırır. Ana plajdan başla, kıyıya dönüp bak ve sonra ayrı kaya mezarlarına yürü.",
+        "context": "Plaj ve arkeolojik alanı ayrı duraklar olarak planla. Burundan iki yandaki koylara bak.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Makronissos-Strand",
+        "body": "Eine felsige Landzunge trennt die Sandbuchten. Beginne am Hauptstrand und geh anschließend zu den separaten Felsgräbern.",
+        "context": "Plane Strand und Ausgrabungsstätte als zwei Stopps. Orientiere dich auf der Landzunge an beiden Buchten.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Makronissos",
+        "body": "Skalisty cypel rozdziela piaszczyste zatoki. Zacznij od głównej plaży, a potem przejdź do osobnych grobowców skalnych.",
+        "context": "Zaplanuj osobne postoje na plaży i przy zabytkach. Na cyplu obejrzyj zatoki po obu stronach.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "vathia-gonia",
+    "area": "napa",
+    "kind": "beach",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Vathia Gonia Beach Ayia Napa Cyprus",
+    "coordinates": [
+      34.98697,
+      33.97961
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/vathia-gonia-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/vathia-gonia-beach-blue-flag/",
+    "image": "/nearby/vathia-gonia.webp",
+    "related": [
+      "katsarka-beach",
+      "nissi-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Vathia Gonia Beach",
+        "body": "The beach, also called Sandy Bay, lies at the back of a narrow inlet. Aim toward the mouth of the bay to capture both enclosing shores in one frame.",
+        "context": "A low headland marks the entrance to the sheltered inlet. Stay on the beach for the symmetrical view back toward open water.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "瓦西亚戈尼亚海滩",
+        "body": "海滩也叫桑迪湾，沙地位于窄湾深处。朝出海口取景，两侧把海湾夹起来的岸线能一起入镜。",
+        "context": "低矮的海岬框出避风湾入口。站在沙地上朝外海拍，能得到两岸相对的画面。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Βαθειά Γωνιά",
+        "body": "Η Sandy Bay βρίσκεται στο βάθος στενού όρμου. Φωτογράφισε προς το στόμιο για να φανούν και οι δύο πλευρές.",
+        "context": "Χαμηλό ακρωτήρι ορίζει την είσοδο του όρμου. Από την άμμο κοίτα προς το ανοιχτό νερό.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Vathia Gonia Plajı",
+        "body": "Sandy Bay, dar koyun gerisindedir. İki kıyıyı bir kareye almak için açıklığa doğru çek.",
+        "context": "Alçak burun koy girişini belirler. Açık suya bakan simetrik görüntüyü kumdan çek.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Strand Vathia Gonia",
+        "body": "Sandy Bay liegt am Ende einer schmalen Bucht. Richte die Kamera zur Öffnung, damit beide Ufer ins Bild kommen.",
+        "context": "Eine niedrige Landzunge markiert die Buchtöffnung. Der Strand bietet den Blick zu beiden Seiten des offenen Wassers.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Vathia Gonia",
+        "body": "Sandy Bay leży w głębi wąskiej zatoki. Skieruj aparat ku ujściu, by objąć oba brzegi.",
+        "context": "Niski cypel wyznacza wejście do zatoki. Z plaży spójrz ku otwartej wodzie między brzegami.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "pantachou-beach",
+    "area": "napa",
+    "kind": "beach",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Pantachou Beach Ayia Napa Cyprus",
+    "coordinates": [
+      34.98426,
+      34.00802
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pantachou-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pantachou-beach-blue-flag/",
+    "image": "/nearby/pantachou-beach.webp",
+    "related": [
+      "gliki-nero",
+      "ayia-napa-harbour"
+    ],
+    "text": {
+      "en": {
+        "name": "Pantachou Beach",
+        "body": "This long strip of sand starts east of Ayia Napa harbour. Use the harbour end for a town walk and look east along the beach for the long sweep of the shore.",
+        "context": "The harbour and seafront are the useful landmarks for the western approach. Leave the beach via the same end for an easy return to town.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "潘塔丘海滩",
+        "body": "长长的沙带从阿依纳帕港以东铺开。想连逛城区就从港口一端进，向东取景能拍到延伸出去的整片岸线。",
+        "context": "西侧入口以港池和海滨道为识别地标，想轻松回城区，逛完从同一侧折返。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Πανταχού",
+        "body": "Η αμμουδιά αρχίζει ανατολικά του λιμανιού. Μπες από την πλευρά του λιμανιού και κοίτα ανατολικά κατά μήκος της ακτής.",
+        "context": "Το λιμάνι είναι το ορόσημο της δυτικής πρόσβασης. Βγες από την ίδια πλευρά για εύκολη επιστροφή στην πόλη.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Pantachou Plajı",
+        "body": "Kumsal limanın doğusundadır. Liman ucundan gir, kıyının uzun çizgisi için doğuya bak.",
+        "context": "Batı girişini limandan tanırsın. Şehre kolay dönüş için aynı taraftan çık.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Pantachou-Strand",
+        "body": "Der Strand beginnt östlich des Hafens. Geh am Hafenende hinein und schau für den langen Küstenbogen nach Osten.",
+        "context": "Der Hafen markiert den Westzugang. Kehre für den kurzen Stadtweg über dieselbe Seite zurück.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Pantachou",
+        "body": "Plaża zaczyna się na wschód od portu. Wejdź od strony portu i spójrz wzdłuż długiego brzegu na wschód.",
+        "context": "Port jest punktem orientacyjnym zachodniego wejścia. Wróć tą samą stroną, by łatwo dojść do miasta.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "gliki-nero",
+    "area": "napa",
+    "kind": "beach",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Glyki Nero Beach Ayia Napa Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/wp-content/uploads/2025/08/BLUE-FLAGS-2025.pdf",
+    "photoSource": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/1e/f2/35/caption.jpg?h=1400&s=1&w=1400",
+    "image": "/nearby/gliki-nero.webp",
+    "related": [
+      "ammos-tou-kambouri",
+      "pantachou-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Glyki Nero Beach",
+        "body": "At the east end of the town beaches, the sand meets low pale rock. Use the Glyki Nero entrance and frame the transition from sand to rock from the beach.",
+        "context": "The name means sweet water. On the map, choose this eastern beach section by name when coming from the Sculpture Park area.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "格利基内罗海滩",
+        "body": "这里在城区沙滩东端，沙地紧接浅色岩岸。从格利基内罗自己的入口进，站在沙滩上拍砂岩交界处。",
+        "context": "名称意为「甜水」。从雕塑公园一侧过来，地图上应选这片东段海滩的名字。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Γλυκύ Νερό",
+        "body": "Στο ανατολικό άκρο της πόλης η άμμος συναντά ανοιχτόχρωμα βράχια. Μπες από την είσοδο Γλυκύ Νερό και δες την ένωση από την άμμο.",
+        "context": "Το Γλυκύ Νερό είναι το ανατολικό τμήμα. Από το Πάρκο Γλυπτικής βάλε το όνομά του στον χάρτη.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Glyki Nero Plajı",
+        "body": "Şehir plajlarının doğusunda kum açık kayayla buluşur. Glyki Nero girişini kullanıp geçişi kumsaldan kadraja al.",
+        "context": "Adı tatlı su demektir. Heykel Parkı tarafından geliyorsan haritada doğu plajının adını seç.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Strand Glyki Nero",
+        "body": "Am Ostende der Stadtstrände trifft Sand auf hellen Fels. Nutze den Zugang Glyki Nero und fotografiere den Übergang vom Strand.",
+        "context": "Der Name bedeutet Süßwasser. Wähle vom Skulpturenpark kommend diesen östlichen Strandabschnitt im Kartendienst.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Glyki Nero",
+        "body": "Na wschodnim krańcu plaż piasek styka się z jasną skałą. Wybierz wejście Glyki Nero i fotografuj granicę z plaży.",
+        "context": "Nazwa oznacza słodką wodę. Idąc od Parku Rzeźby, wybierz tę wschodnią plażę po nazwie.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "limnara-beach",
+    "area": "napa",
+    "kind": "beach",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Limnara Beach Ayia Napa Cyprus",
+    "coordinates": [
+      34.97308,
+      34.04013
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/limnara-kermia-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/limnara-kermia-beach-blue-flag/",
+    "image": "/nearby/limnara-beach.webp",
+    "related": [
+      "sea-caves",
+      "ammos-tou-kambouri"
+    ],
+    "text": {
+      "en": {
+        "name": "Limnara Beach",
+        "body": "Also called Kermia, Limnara is a sandy break along the rocky coast east of town. From the shore, angle your camera along the rocks for a view of the alternating coast.",
+        "context": "This beach is east of the resort’s central sand strip on the road toward Cape Greco. Use the Kermia name as a second search term if needed.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "利姆纳拉海滩",
+        "body": "利姆纳拉也叫凯尔米亚，位于城区以东的岩岸缺口。从沙地朝岩石方向斜拍，岩岸和沙滩的变化更清楚。",
+        "context": "这里在度假区中心沙滩以东、去海岬的路上。地图也可用别名凯尔米亚搜索。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Λιμνάρα",
+        "body": "Η Λιμνάρα ή Κέρμια είναι αμμώδες άνοιγμα στη βραχώδη ακτή. Φωτογράφισε λοξά από την άμμο προς τα βράχια.",
+        "context": "Η παραλία βρίσκεται ανατολικά της πόλης προς το Κάβο Γκρέκο. Αναζήτησέ την και ως Κέρμια.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Limnara Plajı",
+        "body": "Kermia diye de bilinen Limnara kayalık kıyıdaki kumlu açıklıktır. Kumsaldan kayalara doğru çapraz çek.",
+        "context": "Plaj doğuda Cape Greco yolundadır. Haritada Kermia adıyla da ara.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Limnara-Strand",
+        "body": "Limnara, auch Kermia, ist ein Sandabschnitt an einer Felsküste. Fotografiere vom Sand schräg entlang der Felsen.",
+        "context": "Der Strand liegt östlich des Orts auf dem Weg zum Cape Greco. Kermia ist ein zweiter Suchname.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Limnara",
+        "body": "Limnara, zwana też Kermia, to piaszczysta przerwa w skalistym wybrzeżu. Fotografuj z piasku ukośnie wzdłuż skał.",
+        "context": "Plaża leży na wschód od kurortu, przy drodze na Cape Greco. Na mapie działa też nazwa Kermia.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "ammos-tou-kambouri",
+    "area": "napa",
+    "kind": "beach",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Ammos tou Kambouri Beach Ayia Napa Cyprus",
+    "coordinates": [
+      34.978621,
+      34.023437
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/ammos-tou-kambouri-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/ammos-tou-kambouri-beach-blue-flag/",
+    "image": "/nearby/ammos-tou-kambouri.webp",
+    "related": [
+      "limnara-beach",
+      "gliki-nero"
+    ],
+    "text": {
+      "en": {
+        "name": "Ammos tou Kambouri Beach",
+        "body": "A small sand pocket interrupts the rock shelves. From the back of the beach, see how the rocky flanks narrow the opening to the sea.",
+        "context": "This pocket beach lies on the eastern side of Ayia Napa. Use it for a brief look at the rock shelves before continuing toward Limnara.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "阿莫斯图坎布里海滩",
+        "body": "一小片沙地夹在岩台中间。从沙滩后缘望过去，能看清两边的岩台怎样把湾口收窄。",
+        "context": "这是阿依纳帕东侧的小沙湾。先停一站看低岩台，再向东去利姆纳拉。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Άμμος του Καμπούρη",
+        "body": "Μια μικρή αμμουδιά διακόπτει τα βράχια. Από το πίσω μέρος δες πώς οι δύο πλευρές στενεύουν την έξοδο προς τη θάλασσα.",
+        "context": "Η μικρή παραλία είναι ανατολικά της Αγίας Νάπας. Δες τα βράχια πριν συνεχίσεις προς τη Λιμνάρα.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Ammos tou Kambouri Plajı",
+        "body": "Küçük kumsal kaya düzlüklerini böler. Plajın gerisinden kayaların körfez ağzını nasıl daralttığını gör.",
+        "context": "Küçük plaj Ayia Napa'nın doğusundadır. Limnara'ya gitmeden kaya düzlüklerinde kısa mola ver.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Strand Ammos tou Kambouri",
+        "body": "Eine kleine Sandbucht unterbricht die Felsplatten. Hinten am Strand siehst du, wie die Felsseiten die Öffnung zum Meer verengen.",
+        "context": "Die kleine Bucht liegt östlich von Agia Napa. Schau dir die Felsplatten vor dem Weiterweg nach Limnara an.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Ammos tou Kambouri",
+        "body": "Mała plaża przerywa skaliste płyty. Od tyłu zobacz, jak skały po bokach zwężają otwarcie ku morzu.",
+        "context": "Mała plaża leży na wschód od Ayia Napa. Obejrzyj skalne płyty przed dalszą drogą do Limnara.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "katsarka-beach",
+    "area": "napa",
+    "kind": "beach",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Katsarka Beach Ayia Napa Cyprus",
+    "coordinates": [
+      34.98495,
+      33.98999
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/katsarka-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/katsarka-beach-blue-flag/",
+    "image": "/nearby/katsarka-beach.webp",
+    "related": [
+      "vathia-gonia",
+      "nissi-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Katsarka Beach",
+        "body": "The paved waterfront west of the harbour leads to low rock shelves and patches of sand. Treat this as a short stop on the harbour walk and photograph the flat shelves parallel to the water.",
+        "context": "The beach sits on the town-side waterfront west of Limanaki. Its scale suits a quick look before carrying on to Vathia Gonia.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "卡察尔卡海滩",
+        "body": "从港口沿铺装海滨道向西走，低岩台和沙地交错出现。适合港边散步时短停，沿着水面方向拍平坦的岩层。",
+        "context": "沙滩在利马纳基以西的城区海滨。看一小段岩岸后，可以继续往瓦西亚戈尼亚走。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Κατσάρκα",
+        "body": "Από το λιμάνι πάρε τον παραλιακό πεζόδρομο δυτικά ως τα χαμηλά βράχια. Φωτογράφισέ τα παράλληλα στο νερό.",
+        "context": "Η παραλία είναι δυτικά του Λιμανακιού. Κάνε σύντομη στάση πριν συνεχίσεις προς τη Βαθειά Γωνιά.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Katsarka Plajı",
+        "body": "Limandan batıya döşeli sahil yolunu izle. Alçak kaya düzlüklerini denize paralel çek.",
+        "context": "Plaj Limanaki'nin batısındadır. Vathia Gonia'ya devam etmeden kısa mola ver.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Katsarka-Strand",
+        "body": "Folge dem Uferweg westlich des Hafens zu den flachen Felsen. Fotografiere die Platten parallel zum Wasser.",
+        "context": "Der Strand liegt westlich von Limanaki. Mach einen kurzen Stopp vor dem Weiterweg nach Vathia Gonia.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Katsarka",
+        "body": "Idź utwardzoną promenadą na zachód od portu. Fotografuj niskie skały równolegle do wody.",
+        "context": "Plaża leży na zachód od Limanaki. Zatrzymaj się krótko przed dalszym spacerem ku Vathia Gonia.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "louma-beach",
+    "area": "protaras",
+    "kind": "beach",
+    "region": "Protaras, Paralimni",
+    "manager": "para",
+    "localAuthority": false,
+    "query": "Louma Beach Protaras, Paralimni Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/louma-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/louma-beach-blue-flag/",
+    "image": "/nearby/louma-beach.webp",
+    "related": [
+      "pernera-beach",
+      "agia-triada-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Louma Beach",
+        "body": "Also called Kalamies, this sandy curve faces a white chapel across the bay. From the beach approach, place the chapel beyond the water in the same frame.",
+        "context": "The beach is also listed as Golden Coast. The bay is a useful point on the northern Protaras shore between Pernera and Agia Triada.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "卢马海滩",
+        "body": "卢马也叫卡拉米埃斯，弧形沙滩正对岬角上的白色礼拜堂。站在入口就能隔水把礼拜堂拍进去。",
+        "context": "海滩也标作金色海岸，位于佩尔内拉与圣三一海滩之间，可作普罗塔拉斯北岸中途一站。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Λούμα",
+        "body": "Η Λούμα λέγεται και Καλαμιές. Από την είσοδο βάλε στο κάδρο το λευκό εκκλησάκι απέναντι από τον όρμο.",
+        "context": "Η παραλία αναφέρεται και ως Golden Coast, ανάμεσα στην Περνέρα και την Αγία Τριάδα.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Louma Plajı",
+        "body": "Louma, Kalamies olarak da bilinir. Plaj girişinden koyun karşısındaki beyaz şapeli suyla birlikte çek.",
+        "context": "Plaj, Pernera ile Agia Triada arasındaki Golden Coast adıyla da geçer.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Louma-Strand",
+        "body": "Louma heißt auch Kalamies. Nimm vom Strandzugang die weiße Kapelle jenseits der Bucht mit ins Bild.",
+        "context": "Der Strand heißt auch Golden Coast und liegt zwischen Pernera und Agia Triada.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Louma",
+        "body": "Louma to także Kalamies. Od wejścia ujmij w kadrze wodę i białą kaplicę po drugiej stronie.",
+        "context": "Plaża figuruje też jako Golden Coast, pomiędzy Pernerą a Agia Triada.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "pernera-beach",
+    "area": "protaras",
+    "kind": "beach",
+    "region": "Protaras, Paralimni",
+    "manager": "para",
+    "localAuthority": false,
+    "query": "Pernera Beach Paralimni Cyprus",
+    "coordinates": [
+      35.03177,
+      34.04159
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pernera-p-beach-paralimni-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pernera-p-beach-paralimni-blue-flag/",
+    "image": "/nearby/pernera-beach.webp",
+    "related": [
+      "agioi-saranta",
+      "louma-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Pernera Beach, Paralimni",
+        "body": "This cove is north of central Protaras. Choose the Paralimni map result for the correct Pernera, then walk a section of the promenade before dropping to the sand.",
+        "context": "The shore paths are the draw here if your group would rather walk than stop for a full beach afternoon.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "佩尔内拉海滩（帕拉利姆尼）",
+        "body": "小湾在普罗塔拉斯中心北面。看准帕拉利姆尼这个管理地区，避免走到阿依纳帕的同名海滩。到岸边先走一段海滨道再下沙滩。",
+        "context": "若同行的人更想散步，不想留半天泡海滩，从这里接上岸边步道就很方便。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Περνέρα, Παραλίμνι",
+        "body": "Ο όρμος είναι βόρεια του Πρωταρά. Επίλεξε Περνέρα Παραλιμνίου και περπάτησε λίγο στον παραλιακό πεζόδρομο πριν κατέβεις στην άμμο.",
+        "context": "Τα παραλιακά μονοπάτια ταιριάζουν σε όσους θέλουν βόλτα αντί για πολύωρη στάση στην άμμο.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Pernera Plajı, Paralimni",
+        "body": "Koy Protaras merkezinin kuzeyinde. Paralimni konumunu seç ve kuma inmeden sahil yolunda yürü.",
+        "context": "Uzun bir plaj molası istemeyenler için kıyı yolları iyi bir yürüyüş seçeneği.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Pernera-Strand, Paralimni",
+        "body": "Die Bucht liegt nördlich von Protaras. Wähle Pernera in Paralimni und geh vor dem Strand ein Stück auf der Promenade.",
+        "context": "Die Uferwege lohnen sich auch für einen Spaziergang ohne langen Strandaufenthalt.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Pernera, Paralimni",
+        "body": "Zatoka leży na północ od centrum Protaras. Wybierz Pernera w Paralimni i przejdź kawałek promenadą przed zejściem na piasek.",
+        "context": "Ścieżki brzegowe sprawdzą się na spacer bez dłuższego plażowania.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "agia-triada-beach",
+    "area": "protaras",
+    "kind": "beach",
+    "region": "Protaras, Paralimni",
+    "manager": "para",
+    "localAuthority": false,
+    "query": "Agia Triada Beach Protaras, Paralimni Cyprus",
+    "coordinates": [
+      35.050654,
+      34.022981
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/agia-triada-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/agia-triada-beach-blue-flag/",
+    "image": "/nearby/agia-triada-beach.webp",
+    "related": [
+      "louma-beach",
+      "skoutarospilioi-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Agia Triada Beach",
+        "body": "A fishing shelter and chapel flank the sandy pocket. From the entrance, turn toward the beach for a swim or stay along the quay to see the boats.",
+        "context": "The fishing shelter gives the bay a working waterfront next to the bathing area. Keep to the public side of the quay when you look at the boats.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "圣三一海滩",
+        "body": "小沙湾连着渔船避风港和礼拜堂。想走沙滩就从入口朝湾里去，想看渔船就沿公共码头一侧走。",
+        "context": "沙滩旁的避风港仍有渔船使用。在码头公共一侧看船即可。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Αγία Τριάδα",
+        "body": "Δίπλα στην άμμο είναι αλιευτικό καταφύγιο και εκκλησάκι. Στρίψε προς την παραλία ή μείνε στην προκυμαία για τις βάρκες.",
+        "context": "Το αλιευτικό καταφύγιο λειτουργεί δίπλα στην παραλία. Δες τις βάρκες από τη δημόσια πλευρά της προκυμαίας.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Agia Triada Plajı",
+        "body": "Kumun yanında balıkçı barınağı ve şapel var. Kumsala dön veya tekneleri görmek için rıhtımda kal.",
+        "context": "Balıkçı barınağı plajın yanında çalışır. Tekneleri rıhtımın halka açık kısmından izle.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Strand Agia Triada",
+        "body": "Neben dem Sand liegen Fischerhafen und Kapelle. Geh zum Strand oder bleib für den Blick auf die Boote an der Kaimauer.",
+        "context": "Der Fischerhafen liegt direkt am Badebereich. Beobachte die Boote vom öffentlichen Teil des Kais.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Agia Triada",
+        "body": "Obok piasku są przystań i kaplica. Skręć na plażę albo zostań na nabrzeżu, by obejrzeć łodzie.",
+        "context": "Przystań rybacka działa obok kąpieliska. Oglądaj łodzie z publicznej części nabrzeża.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "kapparis-beach",
+    "area": "protaras",
+    "kind": "beach",
+    "region": "Protaras, Paralimni",
+    "manager": "para",
+    "localAuthority": false,
+    "query": "Kapparis Beach Protaras, Paralimni Cyprus",
+    "coordinates": [
+      35.061089,
+      34.007147
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/kapparis-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/kapparis-beach-blue-flag/",
+    "image": "/nearby/kapparis-beach.webp",
+    "related": [
+      "skoutarospilioi-beach",
+      "deryneia-folk-museum"
+    ],
+    "text": {
+      "en": {
+        "name": "Kapparis Beach",
+        "body": "Fireman’s Beach is another name for this small inlet below the northern end of the resort. Before dropping to the sand, use the approach for an overview of the bay.",
+        "context": "This is a northern stop on the Protaras coast. Combine it with the smaller Skoutari inlet to compare the two coves on one outing.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "卡帕里斯海滩",
+        "body": "这是一处位于度假区北端下方的窄湾，也叫消防员海滩。下到沙地前，先从入口小路俯看整个湾。",
+        "context": "这里是普罗塔拉斯海岸的北段站点，可以与斯库塔里放在一起，看看两个近邻小湾的地形有何不同。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Κάππαρη",
+        "body": "Η Κάππαρη, γνωστή και ως Fireman’s Beach, είναι μικρός όρμος στο βόρειο άκρο της τουριστικής ακτής. Δες τον από ψηλά πριν κατέβεις.",
+        "context": "Είναι βόρεια στάση στην ακτή του Πρωταρά. Συνδύασέ τη με τον μικρό όρμο Σκουτάρι.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Kapparis Plajı",
+        "body": "Fireman’s Beach adı verilen küçük koy kıyının kuzey ucundadır. Kuma inmeden yukarıdan koya bak.",
+        "context": "Protaras kıyısının kuzey durağıdır. İki koyu karşılaştırmak için Skoutari'yi de ekle.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Kapparis-Strand",
+        "body": "Kapparis, auch Fireman’s Beach, liegt am Nordende der Urlaubsküste. Sieh dir die kleine Bucht vor dem Abstieg von oben an.",
+        "context": "Ein nördlicher Stopp der Protaras-Küste. Vergleiche die Bucht mit dem nahen Skoutari.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Kapparis",
+        "body": "Mała zatoka na północnym krańcu kurortu zwana jest też Fireman’s Beach. Obejrzyj ją z góry przed zejściem.",
+        "context": "To północny przystanek wybrzeża Protaras. Porównaj zatoczkę z pobliskim Skoutari.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "skoutarospilioi-beach",
+    "area": "protaras",
+    "kind": "beach",
+    "region": "Protaras, Paralimni",
+    "manager": "para",
+    "localAuthority": false,
+    "query": "Skoutarospilioi Beach Protaras, Paralimni Cyprus",
+    "coordinates": [
+      35.055041,
+      34.016199
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/skoutarospilioi-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/skoutarospilioi-beach-blue-flag/",
+    "image": "/nearby/skoutarospilioi-beach.webp",
+    "related": [
+      "agia-triada-beach",
+      "kapparis-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Skoutarospilioi Beach",
+        "body": "Also labelled Skoutari or Malama, the beach sits beneath resort buildings on the Kapparis coast. Walk down the signed approach and look along the narrow sandy inlet.",
+        "context": "This compact inlet sits between Agia Triada and Kapparis. Its elevated approach gives the clearest sense of scale before you reach the shoreline.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "斯库塔里海滩",
+        "body": "地图也可能标作斯库塔里或马拉马。这处海滩位于卡帕里斯海岸的建筑下方，循入口走下去再沿窄湾方向看。",
+        "context": "小湾在圣三一与卡帕里斯之间。到水边前，在地势稍高的入口就能看清湾有多小。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Σκουταρόσπηλιοι",
+        "body": "Η παραλία λέγεται και Σκουτάρι ή Μάλαμα. Κατέβα από τη σηματοδοτημένη πρόσβαση κάτω από τα κτίρια και κοίτα τον στενό όρμο.",
+        "context": "Ο όρμος βρίσκεται ανάμεσα στην Αγία Τριάδα και την Κάππαρη. Από την ψηλή πρόσβαση φαίνεται καλύτερα το μέγεθός του.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Skoutarospilioi Plajı",
+        "body": "Skoutari veya Malama adıyla da bilinen plaj binaların altındadır. İşaretli yoldan in ve dar koya bak.",
+        "context": "Koy Agia Triada ile Kapparis arasındadır. Büyüklüğünü en iyi yüksek girişten görürsün.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Strand Skoutarospilioi",
+        "body": "Der Strand heißt auch Skoutari oder Malama. Folge dem ausgeschilderten Zugang unterhalb der Gebäude und schau die schmale Bucht entlang.",
+        "context": "Die Bucht liegt zwischen Agia Triada und Kapparis. Vom höheren Zugang erkennst du ihre Ausdehnung am besten.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Skoutarospilioi",
+        "body": "Plaża to także Skoutari lub Malama. Zejdź oznaczonym dojściem poniżej budynków i spójrz wzdłuż wąskiej zatoki.",
+        "context": "Zatoczka leży między Agia Triada a Kapparis. Najlepiej widać jej rozmiar z wyżej położonego dojścia.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "agia-thekla-beach",
+    "area": "west",
+    "kind": "beach",
+    "region": "Agia Thekla, Sotira",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Agia Thekla Beach Agia Thekla, Sotira Cyprus",
+    "coordinates": [
+      34.979,
+      33.93452
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/agia-thekla-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/agia-thekla-beach-blue-flag/",
+    "image": "/nearby/agia-thekla-beach.webp",
+    "related": [
+      "makronissos-beach",
+      "makronissos-tombs"
+    ],
+    "text": {
+      "en": {
+        "name": "Agia Thekla Beach",
+        "body": "The beach west of Ayia Napa faces a small island. Look for the shape of the shallow bay and use the island as a focal point from dry land.",
+        "context": "The place takes its name from the nearby Agia Thekla chapel. Allow a separate detour if you want to visit the religious site after the beach.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "圣塞克拉海滩",
+        "body": "阿依纳帕以西的沙滩与近海小岛相望。站在干沙上看整个浅湾，用小岛作构图焦点。",
+        "context": "海滩因旁边的圣塞克拉礼拜堂得名。想看礼拜堂，可以在沙滩之后多留一小站。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Αγίας Θέκλας",
+        "body": "Η αμμουδιά δυτικά της Αγίας Νάπας βλέπει σε νησίδα. Χρησιμοποίησέ την ως σημείο αναφοράς από τη στεριά.",
+        "context": "Η παραλία πήρε το όνομά της από το κοντινό εκκλησάκι της Αγίας Θέκλας, που μπορείς να συνδυάσεις με τη στάση στην άμμο.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Agia Thekla Plajı",
+        "body": "Ayia Napa'nın batısındaki kumsal küçük adaya bakar. Karadan çekerken adayı odağa al.",
+        "context": "Plaj adını yakındaki Agia Thekla şapelinden alır. Şapeli ayrı bir kısa durak olarak ekleyebilirsin.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Strand Agia Thekla",
+        "body": "Der Strand westlich von Agia Napa blickt auf eine Insel. Sie bietet einen Orientierungspunkt für Fotos vom trockenen Strand.",
+        "context": "Der Strand trägt den Namen der nahen Agia-Thekla-Kapelle. Plane sie als weiteren kurzen Besuch ein.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Agia Thekla",
+        "body": "Plaża na zachód od Ayia Napa wychodzi na wysepkę. Użyj jej jako punktu odniesienia przy zdjęciach z lądu.",
+        "context": "Plaża nosi nazwę pobliskiej kaplicy Agia Thekla. Możesz dodać ją jako osobny krótki przystanek.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "thalassa-museum",
+    "area": "napa",
+    "kind": "museum",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Thalassa Municipal Museum Ayia Napa Cyprus",
+    "coordinates": [
+      34.987634,
+      34.002424
+    ],
+    "address": "14 Kryou Nerou, Ayia Napa",
+    "source": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/thalassa-agia-napa-municipal-museum/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/thalassa-agia-napa-municipal-museum/",
+    "image": "/nearby/thalassa-museum.webp",
+    "related": [
+      "ayia-napa-monastery",
+      "ayia-napa-aqueduct"
+    ],
+    "text": {
+      "en": {
+        "name": "Thalassa Municipal Museum",
+        "body": "The architecture lets you see the full-size Kyrenia ship replica from several heights. Compare the hull at floor level with the deck from above, then visit the marine life displays downstairs.",
+        "context": "The name means sea in Greek. The ship replica links the museum’s maritime archaeology to its displays of the coastal environment.",
+        "hours": "Mon 09:00–13:00, Tue–Sat 09:00–17:00. Sun 15:00–19:00 June–September only. Closed on public holidays.",
+        "fee": "Adults €4, children €1.50."
+      },
+      "zh": {
+        "name": "塔拉萨市立海洋博物馆",
+        "body": "展厅用不同楼层展示等比例复原的凯里尼亚古船。先在近处看船身，再上楼俯看甲板，最后穿到下层看海洋生物展。",
+        "context": "塔拉萨在希腊语中意为「海」。古船复原模型把塞浦路斯的海洋考古与后面的海岸生态展串在一起。",
+        "hours": "周一09:00–13:00，周二至周六09:00–17:00。6–9月周日加开15:00–19:00。公共假日闭馆。",
+        "fee": "成人4欧元，儿童1.50欧元。"
+      },
+      "el": {
+        "name": "Δημοτικό Μουσείο Θάλασσα",
+        "body": "Δες το ομοίωμα του πλοίου της Κερύνειας δίπλα στη γάστρα και από ψηλά. Έπειτα κατέβα στην έκθεση θαλάσσιας ζωής.",
+        "context": "Θάλασσα είναι το όνομα του μουσείου και το θέμα του. Το ομοίωμα συνδέει την ενάλια αρχαιολογία με τα εκθέματα για τη φύση των ακτών.",
+        "hours": "Δευτέρα 09:00–13:00, Τρίτη–Σάββατο 09:00–17:00. Κυριακή 15:00–19:00 μόνο Ιούνιο–Σεπτέμβριο. Κλειστά στις αργίες.",
+        "fee": "Ενήλικες 4 €, παιδιά 1,50 €."
+      },
+      "tr": {
+        "name": "Thalassa Belediye Müzesi",
+        "body": "Girne gemisi kopyasının gövdesine yakından ve güvertesine yukarıdan bak. Sonra alt kattaki deniz canlıları sergisine in.",
+        "context": "Thalassa Yunancada deniz demektir. Gemi kopyası sualtı arkeolojisini kıyı yaşamı sergisine bağlar.",
+        "hours": "Pzt 09:00–13:00, Salı–Cmt 09:00–17:00. Pazar 15:00–19:00 yalnızca Haziran–Eylül. Resmî tatillerde kapalı.",
+        "fee": "Yetişkin €4, çocuk €1,50."
+      },
+      "de": {
+        "name": "Stadtmuseum Thalassa",
+        "body": "Sieh den Kyrenia-Nachbau auf Rumpfhöhe und von oben aufs Deck. Danach geht es hinunter zur Ausstellung über Meereslebewesen.",
+        "context": "Thalassa bedeutet auf Griechisch Meer. Der Schiffsnachbau verbindet Unterwasserarchäologie mit der Ausstellung zur Küstennatur.",
+        "hours": "Mo. 09:00–13:00, Di.–Sa. 09:00–17:00. So. 15:00–19:00 nur Juni–September. An Feiertagen geschlossen.",
+        "fee": "Erwachsene 4 €, Kinder 1,50 €."
+      },
+      "pl": {
+        "name": "Muzeum Miejskie Thalassa",
+        "body": "Obejrzyj pełnowymiarową replikę statku z Kyrenii z poziomu kadłuba i znad pokładu. Na dole czeka wystawa życia morskiego.",
+        "context": "Thalassa po grecku oznacza morze. Replika łączy archeologię morską z wystawą przyrody wybrzeża.",
+        "hours": "Pon. 09:00–13:00, wt.–sob. 09:00–17:00. Niedz. 15:00–19:00 tylko od czerwca do września. W święta nieczynne.",
+        "fee": "Dorośli 4 €, dzieci 1,50 €."
+      }
+    }
+  },
+  {
+    "slug": "ayia-napa-monastery",
+    "area": "napa",
+    "kind": "church",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": true,
+    "query": "Ayia Napa Monastery Ayia Napa Cyprus",
+    "coordinates": [
+      34.989202,
+      33.999746
+    ],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/religion/religious-sites/agia-napa-monastery/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/religion/religious-sites/agia-napa-monastery/",
+    "image": "/nearby/ayia-napa-monastery.webp",
+    "related": [
+      "thalassa-museum",
+      "ayia-napa-aqueduct"
+    ],
+    "text": {
+      "en": {
+        "name": "Ayia Napa Monastery",
+        "body": "The old walled monastery stands at the historic heart of Ayia Napa. From the central square, start with the old sycamore and stone entrance, then look at the contrast between the enclosure and the busy streets outside.",
+        "context": "The monastery was restored in 1950 and long predates the resort. Start at the square to see how the town’s modern streets converge on the enclosed site.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "阿依纳帕修道院",
+        "body": "石墙围起的修道院位于阿依纳帕历史中心。由中央广场走来，先留意老无花果树和石门，再看院墙怎样把城镇的街声隔在外面。",
+        "context": "修道院在1950年修复，远早于如今的度假城区。从广场看过去，现代街道围绕着这座石墙院落展开。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Μοναστήρι Αγίας Νάπας",
+        "body": "Το παλιό μοναστήρι με περίβολο βρίσκεται στον ιστορικό πυρήνα. Από την πλατεία δες τη συκομουριά και την πέτρινη είσοδο.",
+        "context": "Το μοναστήρι αναστηλώθηκε το 1950 και είναι παλαιότερο από το τουριστικό θέρετρο. Από την πλατεία φαίνεται πώς οι δρόμοι συγκλίνουν γύρω του.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Ayia Napa Manastırı",
+        "body": "Surlu eski manastır tarihi merkezdedir. Meydandan yaşlı firavunincirine ve taş girişe bak.",
+        "context": "Manastır 1950'de onarıldı ve turistik kentten daha eskidir. Meydandan sokakların avlu etrafında nasıl toplandığına bak.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Kloster Agia Napa",
+        "body": "Das ummauerte alte Kloster liegt im historischen Zentrum. Achte vom Platz auf die alte Maulbeerfeige und den steinernen Eingang.",
+        "context": "Das Kloster wurde 1950 restauriert und ist älter als der Ferienort. Vom Platz siehst du, wie sich die Straßen um die Anlage sammeln.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Klasztor w Ayia Napa",
+        "body": "Dawny klasztor z murem leży w historycznym centrum. Od placu obejrzyj starą sykomorę i kamienne wejście.",
+        "context": "Klasztor odrestaurowano w 1950 roku. Z placu widać, jak nowoczesne ulice otaczają starszy kompleks.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "makronissos-tombs",
+    "area": "napa",
+    "kind": "heritage",
+    "region": "Ayia Napa",
+    "manager": "antiquities",
+    "localAuthority": false,
+    "query": "Makronissos Tombs Ayia Napa Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/makronissos-tombs-2/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/makronissos-tombs-2/",
+    "image": "/nearby/makronissos-tombs.webp",
+    "related": [
+      "makronissos-beach",
+      "agia-thekla-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Makronissos Tombs",
+        "body": "The complex includes 19 rock-cut tombs and traces of a sanctuary and quarry. Look down from the public paths for the short approaches to the rectangular entrances cut into the rock.",
+        "context": "The burial site dates to the Hellenistic and Roman periods. The carved entrances and chambers explain the site better than a distant view from the beach.",
+        "hours": "Daily 09:00–17:00, except public holidays.",
+        "fee": ""
+      },
+      "zh": {
+        "name": "马克罗尼索斯古墓群",
+        "body": "遗址包括十九座岩凿墓，以及圣所和采石场遗迹。沿参观通道俯看，矩形墓口前各有短短的下引通道。",
+        "context": "墓地可追溯至希腊化和罗马时期。走到遗址的参观路径上看凿出的入口和墓室，比站在海滩远望更清楚。",
+        "hours": "每日09:00–17:00，公共假日关闭。",
+        "fee": ""
+      },
+      "el": {
+        "name": "Τάφοι Μακρονήσου",
+        "body": "Το σύνολο περιλαμβάνει 19 λαξευτούς τάφους, ιερό και λατομείο. Από τα μονοπάτια δες τους διαδρόμους των ορθογώνιων εισόδων.",
+        "context": "Οι ταφές ανήκουν στην ελληνιστική και ρωμαϊκή περίοδο. Δες από τα μονοπάτια τις λαξευτές εισόδους και τους θαλάμους.",
+        "hours": "Καθημερινά 09:00–17:00, εκτός αργιών.",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Makronissos Mezarları",
+        "body": "Alanın 19 kaya mezarı, kutsal alan ve taş ocağı izleri var. Yoldan dikdörtgen girişlere uzanan kısa geçitlere bak.",
+        "context": "Mezarlar Helenistik ve Roma dönemlerine tarihlenir. Oyma girişleri ve odaları ziyaret yolundan incele.",
+        "hours": "Her gün 09:00–17:00, resmî tatiller hariç.",
+        "fee": ""
+      },
+      "de": {
+        "name": "Felsgräber von Makronissos",
+        "body": "Die Anlage umfasst 19 Felsgräber sowie Reste eines Heiligtums und Steinbruchs. Schau von den Wegen auf die rechteckigen Eingänge und ihre kurzen Zugänge.",
+        "context": "Die Gräber stammen aus hellenistischer und römischer Zeit. Von den Besucherwegen erkennst du Eingänge und Kammern.",
+        "hours": "Täglich 09:00–17:00, außer an Feiertagen.",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Grobowce Makronissos",
+        "body": "Zespół obejmuje 19 wykutych grobowców oraz ślady sanktuarium i kamieniołomu. Ze ścieżek zobacz krótkie dojścia do prostokątnych wejść.",
+        "context": "Groby pochodzą z epoki hellenistycznej i rzymskiej. Ze ścieżek obejrzyj wykute wejścia i komory.",
+        "hours": "Codziennie 09:00–17:00 z wyjątkiem świąt.",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "sculpture-park",
+    "area": "napa",
+    "kind": "park",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Ayia Napa Sculpture Park Ayia Napa Cyprus",
+    "coordinates": [],
+    "address": "Kryou Nerou Avenue, Ayia Napa",
+    "source": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agia-napa-sculpture-park-park-of-mediterranean-plants-cacti-and-succulents/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agia-napa-sculpture-park-park-of-mediterranean-plants-cacti-and-succulents/",
+    "image": "/nearby/sculpture-park.webp",
+    "related": [
+      "ayia-napa-aqueduct",
+      "cactus-park"
+    ],
+    "text": {
+      "en": {
+        "name": "Ayia Napa Sculpture Park",
+        "body": "Outdoor sculptures stand on the hillside above the sea. Walk between them and look for works with open frames that bring the Mediterranean into the composition.",
+        "context": "The municipality set aside this exposed hillside for an international outdoor collection. The white stone pieces stand out particularly well against the sea and the low scrub.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "阿依纳帕雕塑公园",
+        "body": "大型户外雕塑散落在面海的坡地上。沿小路穿行，找一件留有镂空的作品，把地中海拍进雕塑框里。",
+        "context": "市政府把这片开阔坡地用作国际户外雕塑展场。浅色石雕置于海面和矮灌木之间，轮廓很好辨认。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Πάρκο Γλυπτικής Αγίας Νάπας",
+        "body": "Υπαίθρια γλυπτά στέκουν στην πλαγιά. Περπάτησε ανάμεσά τους και βρες έργα με ανοίγματα που πλαισιώνουν τη Μεσόγειο.",
+        "context": "Ο δήμος αφιέρωσε την πλαγιά σε διεθνή υπαίθρια συλλογή. Τα ανοιχτόχρωμα γλυπτά ξεχωρίζουν στο φόντο της θάλασσας.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Ayia Napa Heykel Parkı",
+        "body": "Heykeller denizin üstündeki yamaçta. Aralarında dolaş ve Akdeniz'i çerçeveleyen açıklıkları bul.",
+        "context": "Belediye yamacı uluslararası açık hava koleksiyonuna ayırdı. Açık renkli taş heykeller denizin önünde belirginleşir.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Skulpturenpark Agia Napa",
+        "body": "Die Skulpturen stehen am Hang über dem Meer. Suche auf den Wegen Werke, deren Öffnungen das Mittelmeer einrahmen.",
+        "context": "Die Gemeinde widmete den Hang einer internationalen Freiluftsammlung. Helle Steinwerke heben sich vor Meer und Buschwerk ab.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Park Rzeźby w Ayia Napa",
+        "body": "Rzeźby stoją na zboczu nad wodą. Szukaj dzieł o otwartych ramach, przez które widać Morze Śródziemne.",
+        "context": "Gmina przeznaczyła zbocze na międzynarodową kolekcję plenerową. Jasne rzeźby wyróżniają się na tle morza.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "cactus-park",
+    "area": "napa",
+    "kind": "park",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": false,
+    "query": "Ayia Napa Cactus Park Ayia Napa Cyprus",
+    "coordinates": [],
+    "address": "Kryou Nerou Avenue, Ayia Napa",
+    "source": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agia-napa-sculpture-park-park-of-mediterranean-plants-cacti-and-succulents/",
+    "photoSource": "https://cyprus-faq.com/site/assets/files/103104/image-8.webp",
+    "image": "/nearby/cactus-park.webp",
+    "related": [
+      "ayia-napa-aqueduct",
+      "sculpture-park"
+    ],
+    "text": {
+      "en": {
+        "name": "Ayia Napa Cactus Park",
+        "body": "The planted beds beside the Sculpture Park bring tall cacti and low rosettes together. Walk the garden paths and photograph the contrasting silhouettes without stepping into the beds.",
+        "context": "This municipal garden extends the outdoor visit with plants adapted to dry conditions. Compare columnar growth with fleshy leaves and low spreading shapes.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "阿依纳帕仙人掌公园",
+        "body": "雕塑公园旁的露天花床把柱形仙人掌和低矮的莲座多肉种在一起。沿园路走，贴近步道边就能拍出高矮相衬的形状。",
+        "context": "这片市立植物园用耐干旱植物接续户外游览。近看可以对比柱形、厚肉叶和贴地伸展的不同株形。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Πάρκο Κάκτων Αγίας Νάπας",
+        "body": "Τα παρτέρια δίπλα στο Πάρκο Γλυπτικής συνδυάζουν ψηλούς κάκτους και χαμηλά παχύφυτα. Φωτογράφισέ τα από το μονοπάτι.",
+        "context": "Ο δημοτικός κήπος συμπληρώνει τη βόλτα με φυτά ξηρών συνθηκών. Σύγκρινε τους ψηλούς βλαστούς με τα σαρκώδη φύλλα.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Ayia Napa Kaktüs Parkı",
+        "body": "Heykel Parkı yanındaki tarhlarda uzun kaktüsler ve alçak sukulentler yan yana. Biçimlerini patikadan çek.",
+        "context": "Belediye bahçesi kuru iklime uyumlu bitkileri gösterir. Sütun biçimli gövdeleri etli yapraklarla karşılaştır.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Kakteenpark Agia Napa",
+        "body": "Neben dem Skulpturenpark stehen hohe Kakteen und niedrige Rosetten beieinander. Fotografiere ihre Formen vom Weg aus.",
+        "context": "Der Gemeindegarten ergänzt den Besuch mit trockenheitsangepassten Pflanzen. Vergleiche säulenförmige Stämme und fleischige Blätter.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Park Kaktusów w Ayia Napa",
+        "body": "Obok Parku Rzeźby wysokie kaktusy rosną przy niskich rozetach. Fotografuj ich kontrast ze ścieżki.",
+        "context": "Ogród miejski prezentuje rośliny przystosowane do suszy. Porównaj kolumnowe pędy z mięsistymi liśćmi.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "ayia-napa-aqueduct",
+    "area": "napa",
+    "kind": "heritage",
+    "region": "Ayia Napa",
+    "manager": "antiquities",
+    "localAuthority": false,
+    "query": "Ayia Napa Aqueduct Ayia Napa Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/the-agia-napa-aqueduct/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/the-agia-napa-aqueduct/",
+    "image": "/nearby/ayia-napa-aqueduct.webp",
+    "related": [
+      "thalassa-museum",
+      "sculpture-park"
+    ],
+    "text": {
+      "en": {
+        "name": "Ayia Napa Aqueduct",
+        "body": "The remaining stone channel shows how water was brought toward the old settlement and monastery. Follow the visible masonry along the slope and look for the way the channel holds its grade.",
+        "context": "The aqueduct is part of the town’s older water supply system. Pair it with the monastery to see the destination as well as part of the supply route.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "阿依纳帕古引水渠",
+        "body": "留下来的石渠显示水如何被引向旧聚落和修道院。顺着坡上的矮石渠看，重点观察水道怎样保持坡度。",
+        "context": "引水渠是旧城供水系统的一部分。与修道院串游，可以把供水线路和用水地点一起看。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Υδραγωγείο Αγίας Νάπας",
+        "body": "Το πέτρινο κανάλι έφερνε νερό προς τον οικισμό και το μοναστήρι. Δες πώς η τοιχοποιία κρατά την κλίση στην πλαγιά.",
+        "context": "Το υδραγωγείο ανήκει στο παλιό σύστημα ύδρευσης. Συνδύασέ το με το μοναστήρι για να δεις δίκτυο και προορισμό.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Ayia Napa Su Kemeri",
+        "body": "Kalan taş kanal eski yerleşime ve manastıra su taşırdı. Duvarın yamaçta eğimi nasıl koruduğunu izle.",
+        "context": "Su kemeri eski su sisteminin parçasıdır. Hattı ve varış yerini görmek için manastırla birleştir.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Aquädukt von Agia Napa",
+        "body": "Die erhaltene Steinrinne leitete Wasser zur Siedlung und zum Kloster. Achte darauf, wie das Mauerwerk am Hang sein Gefälle hält.",
+        "context": "Das Aquädukt gehört zur alten Wasserversorgung. Zusammen mit dem Kloster erschließt sich der Verlauf und das Ziel der Leitung.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Akwedukt w Ayia Napa",
+        "body": "Zachowany kamienny kanał prowadził wodę ku osadzie i klasztorowi. Zobacz, jak mur utrzymuje spadek na zboczu.",
+        "context": "Akwedukt był częścią dawnego wodociągu. Połącz wizytę z klasztorem, by zobaczyć odcinek trasy i miejsce docelowe.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "ayia-napa-harbour",
+    "area": "napa",
+    "kind": "harbour",
+    "region": "Ayia Napa",
+    "manager": "ayia",
+    "localAuthority": true,
+    "query": "Limanaki Ayia Napa Harbour Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/places-to-go/villages/agia-napa-village-2/",
+    "photoSource": "https://img.tjareborg.fi/image/upload/dam-upload/Hotel/Cyprus/LCA/nr0e4z1/CY_LCA_Limanaki_Beach_Hotel_nr0e4z1_00098.jpg",
+    "image": "/nearby/ayia-napa-harbour.webp",
+    "related": [
+      "gliki-nero",
+      "pantachou-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Ayia Napa Harbour",
+        "body": "Limanaki recalls Ayia Napa’s fishing past. Follow the public quay to line up fishing boats against the breakwater, then exit east toward Pantachou Beach.",
+        "context": "The basin still serves small fishing boats and excursion vessels. The old town uphill and Pantachou to the east make this a useful junction on foot.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "阿依纳帕港",
+        "body": "利马纳基还留着阿依纳帕渔港的日常面貌。沿公共码头走，把渔船和防波堤拍进同一画面，再从东侧去潘塔丘海滩。",
+        "context": "港池仍停着小渔船与观光船。向上能走到旧城，向东接潘塔丘海滩，适合当作步行换方向的节点。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Λιμανάκι Αγίας Νάπας",
+        "body": "Το Λιμανάκι θυμίζει το αλιευτικό παρελθόν της πόλης. Περπάτησε στην προκυμαία για τις βάρκες και βγες ανατολικά προς την Πανταχού.",
+        "context": "Το λιμανάκι εξυπηρετεί ψαρόβαρκες και εκδρομικά σκάφη. Από εκεί πας ανηφορικά στην πόλη ή ανατολικά στην Πανταχού.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Ayia Napa Limanı",
+        "body": "Limanaki kasabanın balıkçılık geçmişini hatırlatır. Tekneleri mendirekle çekmek için rıhtımda yürü, sonra doğuda Pantachou'ya çık.",
+        "context": "Liman küçük balıkçı ve gezi teknelerini barındırır. Yokuştan eski kente, doğudan Pantachou'ya yürüyebilirsin.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Hafen von Agia Napa",
+        "body": "Limanaki erinnert an den Fischereiort. Fotografiere die Boote am Kai vor dem Wellenbrecher und geh ostwärts nach Pantachou.",
+        "context": "Das Becken dient Fischern und Ausflugsbooten. Zu Fuß geht es bergauf zur Altstadt oder ostwärts nach Pantachou.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Port w Ayia Napa",
+        "body": "Limanaki przypomina rybacką przeszłość miasta. Idź nabrzeżem, fotografuj łodzie na tle falochronu i wyjdź na wschód ku Pantachou.",
+        "context": "W basenie cumują łodzie rybackie i wycieczkowe. Pieszo można iść w górę do starego miasta lub na wschód na Pantachou.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "profitis-elias",
+    "area": "protaras",
+    "kind": "church",
+    "region": "Protaras, Paralimni",
+    "manager": "para",
+    "localAuthority": true,
+    "query": "Profitis Elias Chapel Protaras, Paralimni Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/wp-content/uploads/2023/10/Protaras_Map.pdf",
+    "photoSource": "https://chooseyourcyprus.com/index.php?hash=a3bd7998&src=wp-content%2Fuploads%2F2024%2F04%2F796X1200-8.jpg&thumbnail=796%2C1200%2C&yootheme=cache%2F3f%2F796X1200-8-3f436c4d.jpg",
+    "image": "/nearby/profitis-elias.webp",
+    "related": [
+      "fig-tree-bay",
+      "agioi-saranta"
+    ],
+    "text": {
+      "en": {
+        "name": "Profitis Elias Chapel",
+        "body": "This stone chapel crowns a hill above Protaras. Walk the stairway in stages and turn around partway up for the town and coast, then circle to the public terrace for the chapel façade.",
+        "context": "The chapel is dedicated to the prophet Elijah. Its hilltop position puts it on a different level from the shoreline walks in central Protaras.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "先知以利亚礼拜堂",
+        "body": "石砌礼拜堂立在普罗塔拉斯上方。分段走台阶，上到半程先回看小镇与海，最后到公共平台看礼拜堂正面。",
+        "context": "礼拜堂供奉先知以利亚。它位于山顶，与普罗塔拉斯城区的海滨散步路线有明显高差。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Εκκλησάκι Προφήτη Ηλία",
+        "body": "Το πέτρινο εκκλησάκι είναι στην κορυφή του λόφου. Ανέβα με στάσεις και γύρισε για θέα στην πόλη και τη θάλασσα.",
+        "context": "Το εκκλησάκι είναι αφιερωμένο στον προφήτη Ηλία. Ο λόφος έχει διαφορετική θέα από τις παραλιακές διαδρομές.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Profitis Elias Şapeli",
+        "body": "Taş şapel Protaras'a bakan tepededir. Merdivende mola verip kasabaya ve denize bak, sonra terastan cepheyi gör.",
+        "context": "Şapel İlyas peygambere adanmıştır. Tepeden kıyı yürüyüşlerine göre daha yüksek bir görüş açısı vardır.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Kapelle Profitis Elias",
+        "body": "Die Steinkapelle steht über Protaras. Geh die Treppe in Etappen, dreh dich zur Küste um und betrachte die Fassade von der Terrasse.",
+        "context": "Die Kapelle ist dem Propheten Elias geweiht. Ihre Hügellage bietet eine höhere Perspektive als die Küstenwege.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Kaplica Profitis Elias",
+        "body": "Kamienna kaplica góruje nad Protaras. Wchodź etapami, odwróć się ku morzu i zobacz fasadę z tarasu.",
+        "context": "Kaplica jest poświęcona prorokowi Eliaszowi. Położenie na wzgórzu daje inną perspektywę niż spacery nad wodą.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "agioi-saranta",
+    "area": "protaras",
+    "kind": "church",
+    "region": "Protaras, Paralimni",
+    "manager": "para",
+    "localAuthority": true,
+    "query": "Agioi Saranta Cave Chapel Protaras, Paralimni Cyprus",
+    "coordinates": [],
+    "address": "",
+    "source": "https://www.visitcyprus.com/wp-content/uploads/2023/10/Protaras_Map.pdf",
+    "photoSource": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Agioi_Saranta_Cave_Church%2C_Cyprus_-_interior.jpg",
+    "image": "/nearby/agioi-saranta.webp",
+    "related": [
+      "profitis-elias",
+      "pernera-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Agioi Saranta Cave Chapel",
+        "body": "The chapel is fitted into a cave inland from Protaras. Step back on the approach to see how the doorway sits against the rock, then look inside only when the door is open and services allow.",
+        "context": "The name refers to the Forty Martyrs. The rock itself forms part of the worship space, which makes this a different stop from the hilltop stone chapel of Profitis Elias.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "四十圣徒岩洞礼拜堂",
+        "body": "从普罗塔拉斯往内陆走，礼拜堂的门就嵌在洞口。沿入口退几步看外墙和天然岩壁的连接处，开放且没有礼拜时再进室内。",
+        "context": "名称来自四十圣徒。天然岩洞本身就构成礼拜空间，与山顶独立石砌的先知以利亚礼拜堂适合对照着看。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Σπηλαιώδες Εκκλησάκι Αγίων Σαράντα",
+        "body": "Το εκκλησάκι είναι μέσα σε σπηλιά. Κάνε πίσω στο μονοπάτι για να δεις την πόρτα πάνω στον βράχο και μπες όταν επιτρέπεται.",
+        "context": "Το όνομα αναφέρεται στους Σαράντα Μάρτυρες. Ο βράχος αποτελεί μέρος του ναού, σε αντίθεση με το κτίσμα του Προφήτη Ηλία.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Agioi Saranta Mağara Şapeli",
+        "body": "Şapel mağaraya yerleşmiştir. Kapının kayaya nasıl oturduğunu yaklaşım yolundan gör; içeri yalnızca açık ve uygun olduğunda gir.",
+        "context": "Adı Kırk Şehit'e gönderme yapar. Profitis Elias'tan farklı olarak kaya ibadet mekânının bir parçasıdır.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Höhlenkapelle Agioi Saranta",
+        "body": "Die Kapelle sitzt in einer Höhle. Tritt am Zugang zurück, um die Tür im Fels zu sehen, und geh nur bei geöffnetem Zugang hinein.",
+        "context": "Der Name verweist auf die Vierzig Märtyrer. Der Fels ist hier Teil des Sakralraums, anders als bei der Kapelle Profitis Elias.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Kaplica skalna Agioi Saranta",
+        "body": "Kaplica mieści się w grocie. Cofnij się na ścieżce, by zobaczyć drzwi w skale, i wejdź tylko, gdy jest otwarta.",
+        "context": "Nazwa odnosi się do Czterdziestu Męczenników. Skała stanowi część wnętrza, inaczej niż w kaplicy Profitis Elias.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "deryneia-folk-museum",
+    "area": "inland",
+    "kind": "museum",
+    "region": "Deryneia",
+    "manager": "para",
+    "localAuthority": false,
+    "query": "Deryneia Folkloric Museum Deryneia Cyprus",
+    "coordinates": [],
+    "address": "2–3 Demetri Liberti, Deryneia",
+    "source": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/deryneia-folkloric-museum-open-air-museum-for-traditional-professions/",
+    "photoSource": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/deryneia-folkloric-museum-open-air-museum-for-traditional-professions/",
+    "image": "/nearby/deryneia-folk-museum.webp",
+    "related": [
+      "skoutarospilioi-beach",
+      "kapparis-beach"
+    ],
+    "text": {
+      "en": {
+        "name": "Deryneia Folkloric Museum",
+        "body": "A traditional house preserves domestic rooms and everyday tools. Start with the household pieces, then compare them with the craft tools in the associated open-air museum of traditional professions.",
+        "context": "The domestic collection and the open-air trades displays occupy separate spaces on Demetri Liberti. Leave time for both sides of the visit.",
+        "hours": "Mon–Sat 09:00–13:00 and 15:00–17:00 in winter or until 18:00 in summer. Closed Sundays and public holidays.",
+        "fee": "€2 for both museums, €1 for groups."
+      },
+      "zh": {
+        "name": "德里尼亚民俗博物馆",
+        "body": "传统民居里保留着房间布局和日用工具。先按房间看家庭用具，再到配套的露天传统行业馆看手工工具，对比家里与作坊的用途。",
+        "context": "民俗馆与露天传统行业馆在德梅特里利贝尔蒂街分设空间，两馆各留点时间。",
+        "hours": "周一至周六09:00–13:00，下午15:00至冬季17:00或夏季18:00。周日及公共假日闭馆。",
+        "fee": "两馆联票2欧元，团体1欧元。"
+      },
+      "el": {
+        "name": "Λαογραφικό Μουσείο Δερύνειας",
+        "body": "Το παραδοσιακό σπίτι διατηρεί δωμάτια και οικιακά σκεύη. Σύγκρινέ τα με τα εργαλεία του υπαίθριου μουσείου επαγγελμάτων.",
+        "context": "Η οικιακή συλλογή και τα παραδοσιακά επαγγέλματα βρίσκονται σε ξεχωριστούς χώρους στην οδό Δημήτρη Λιπέρτη. Κράτησε χρόνο και για τα δύο.",
+        "hours": "Δευτέρα–Σάββατο 09:00–13:00 και 15:00–17:00 τον χειμώνα ή έως 18:00 το καλοκαίρι. Κλειστά Κυριακές και αργίες.",
+        "fee": "2 € για τα δύο μουσεία, 1 € για ομάδες."
+      },
+      "tr": {
+        "name": "Deryneia Folklor Müzesi",
+        "body": "Geleneksel evin odalarında günlük eşyalar var. Bunları açık hava meslek müzesindeki atölye aletleriyle karşılaştır.",
+        "context": "Ev koleksiyonu ile açık hava meslek sergileri Demetri Liberti'de ayrı yerlerdedir. İkisine de zaman ayır.",
+        "hours": "Pzt–Cmt 09:00–13:00 ve kışın 15:00–17:00, yazın 18:00'e kadar. Pazar ve resmî tatillerde kapalı.",
+        "fee": "İki müze €2, gruplar €1."
+      },
+      "de": {
+        "name": "Volkskundemuseum Deryneia",
+        "body": "Das traditionelle Haus bewahrt Wohnräume und Alltagsgeräte. Vergleiche sie mit Handwerkswerkzeugen im zugehörigen Freilichtmuseum.",
+        "context": "Haus und Freilichtausstellung liegen in getrennten Räumen an der Demetri-Liberti-Straße. Plane Zeit für beide ein.",
+        "hours": "Mo.–Sa. 09:00–13:00 und 15:00–17:00 im Winter oder bis 18:00 im Sommer. Sonntags und an Feiertagen geschlossen.",
+        "fee": "2 € für beide Museen, 1 € für Gruppen."
+      },
+      "pl": {
+        "name": "Muzeum Folkloru w Derynei",
+        "body": "Tradycyjny dom zachował izby i sprzęty domowe. Porównaj je z narzędziami w pobliskim skansenie dawnych zawodów.",
+        "context": "Dom i skansen zawodów zajmują dwa miejsca przy ulicy Demetri Liberti. Zostaw czas na obie części.",
+        "hours": "Pon.–sob. 09:00–13:00 i 15:00–17:00 zimą lub do 18:00 latem. W niedziele i święta nieczynne.",
+        "fee": "2 € za oba muzea, 1 € dla grup."
+      }
+    }
+  }
+]

@@ -1,3 +1,5 @@
+import { HomeSchema } from '@/data/home-seo';
+export { generateMetadata } from '@/data/home-seo';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -28,6 +30,7 @@ export default async function HomePage({
 
   return (
     <>
+      <HomeSchema locale={locale} />
       <Header />
       <main>
         <Hero />

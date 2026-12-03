@@ -1,0 +1,43 @@
+import type { Metadata } from 'next';
+import { routing, type Locale } from '@/i18n/routing';
+import records from './nearby-places.json';
+import labels from './nearby-labels.json';
+
+export const base = 'https://www.capecavogreco.com';
+export const places = records;
+export const copy = labels;
+export const areas = ['cape', 'napa', 'protaras', 'west', 'inland'] as const;
+export type Place = (typeof places)[number];
+export type Label = keyof typeof copy.en;
+
+export function path(locale: Locale, slug?: string) {
+  return `/${locale}/nearby${slug ? `/${slug}` : ''}`;
+}
+
+export function metadata(locale: Locale, title: string, description: string, place?: Place): Metadata {
+  const canonical = base + path(locale, place?.slug);
+  const languages = Object.fromEntries(routing.locales.map(lang => [lang, base + path(lang, place?.slug)]));
+  languages['x-default'] = base + path('en', place?.slug);
+  const images = place ? [base + place.image] : undefined;
+  return {
+    title, description,
+    alternates: { canonical, languages },
+    openGraph: { title, description, url: canonical, images },
+    twitter: { card: place ? 'summary_large_image' : 'summary', title, description, images },
+  };
+}
+
+export function maps(place: Place) {
+  const query = encodeURIComponent(place.query);
+  return {
+    place: `https://www.google.com/maps/search/?api=1&query=${query}`,
+    directions: `https://www.google.com/maps/dir/?api=1&destination=${query}`,
+  };
+}
+
+export function access(place: Place, locale: Locale) {
+  const text = copy[locale];
+  if (['vathia-gonia', 'nissi-beach', 'landa-beach', 'makronissos-beach', 'makronissos-tombs'].includes(place.slug)) return text.westBus;
+  if (place.area === 'cape' || place.area === 'protaras') return text.eastBus;
+  return text.town;
+}
