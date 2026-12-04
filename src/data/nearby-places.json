@@ -2623,7 +2623,8 @@
     "image": "/nearby/profitis-elias.webp",
     "related": [
       "fig-tree-bay",
-      "agioi-saranta"
+      "agioi-saranta",
+      "panagiotissa-chapel-paralimni"
     ],
     "text": {
       "en": {
@@ -3838,7 +3839,8 @@
     "image": "/nearby/agios-mamas-chapel-sotira.webp",
     "related": [
       "agia-thekla-beach",
-      "ayia-napa-marina"
+      "ayia-napa-marina",
+      "transfiguration-church-sotira"
     ],
     "length": 0,
     "duration": 0,
@@ -4177,5 +4179,276 @@
       }
     },
     "mapUrl": "https://maps.app.goo.gl/koev4KVoZi2yLfuo6"
+  },
+  {
+    "slug": "transfiguration-church-sotira",
+    "area": "west",
+    "kind": "church",
+    "region": "Sotira",
+    "manager": "metropolis",
+    "localAuthority": false,
+    "query": "Church of the Transfiguration of the Saviour Sotira Cyprus",
+    "coordinates": [
+      35.0282744,
+      33.9532793
+    ],
+    "trailhead": [],
+    "address": "Sotira",
+    "source": "https://visitfamagusta.com.cy/culture-and-history-monasteries-and-picturesque-chapels/",
+    "photoSource": "https://visitfamagusta.com.cy/wp-content/uploads/2024/11/Agia-Napa-Protaras-Virtual-Guide3-1024x463.png",
+    "image": "/nearby/transfiguration-church-sotira.webp",
+    "related": [
+      "agios-mamas-chapel-sotira",
+      "agia-thekla-chapel"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "Church of the Transfiguration in Sotira",
+        "tagline": "Stone church with layers of Byzantine history",
+        "body": "Walk around the church to see its masonry and roof profile. From the approach, frame the walls and roof together.",
+        "context": "The present form dates to 16th-century changes to a site with an earlier basilica. The surviving mosaic fragments and 13th-century frescoes belong to different periods.",
+        "walk": "Start at the church grounds in Sotira. See the exterior first, then follow the entrance notice for interior access.",
+        "transport": "Start at the church grounds in Sotira. See the exterior first, then follow the entrance notice for interior access.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "索蒂拉救主显圣容教堂",
+        "tagline": "一座叠着几层拜占庭历史的石教堂",
+        "body": "沿教堂外墙走一圈，看看石砌纹理和屋顶轮廓。从入口一侧稍退几步，把墙体和屋顶一起拍进去。",
+        "context": "此处原有早期巴西利卡，今日教堂的形制来自 16 世纪的改建。保留下来的马赛克残片与 13 世纪壁画属于不同年代。",
+        "walk": "从索蒂拉的教堂院区开始。先看外观，再按入口公告安排入内参观。",
+        "transport": "从索蒂拉的教堂院区开始。先看外观，再按入口公告安排入内参观。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Ναός Μεταμορφώσεως του Σωτήρος στη Σωτήρα",
+        "tagline": "Πέτρινος ναός με βυζαντινά στρώματα ιστορίας",
+        "body": "Περπάτησε γύρω από τον ναό και παρατήρησε την τοιχοποιία και τη στέγη. Από την πρόσβαση φωτογράφισε μαζί τους τοίχους και τη στέγη.",
+        "context": "Η σημερινή μορφή προέρχεται από αλλαγές του 16ου αιώνα στη θέση παλαιότερης βασιλικής. Τα ψηφιδωτά και οι τοιχογραφίες του 13ου αιώνα ανήκουν σε διαφορετικές περιόδους.",
+        "walk": "Ξεκίνα στον περίβολο του ναού στη Σωτήρα. Δες πρώτα το εξωτερικό και ακολούθησε την ανακοίνωση της εισόδου για πρόσβαση στο εσωτερικό.",
+        "transport": "Ξεκίνα στον περίβολο του ναού στη Σωτήρα. Δες πρώτα το εξωτερικό και ακολούθησε την ανακοίνωση της εισόδου για πρόσβαση στο εσωτερικό.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Sotira Başkalaşım Kilisesi",
+        "tagline": "Bizans tarihinin izlerini taşıyan taş kilise",
+        "body": "Taş işçiliğini ve çatı çizgisini görmek için kilisenin çevresini dolaş. Giriş yolundan duvarlarla çatıyı aynı kareye al.",
+        "context": "Bugünkü biçim, daha eski bir bazilikanın bulunduğu alandaki 16. yüzyıl değişikliklerine dayanır. Mozaik parçaları ile 13. yüzyıl freskleri farklı dönemlere aittir.",
+        "walk": "Sotira’daki kilise avlusundan başla. Önce dışını gör, içeri girmek için kapıdaki duyuruyu izle.",
+        "transport": "Sotira’daki kilise avlusundan başla. Önce dışını gör, içeri girmek için kapıdaki duyuruyu izle.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Verklärungskirche in Sotira",
+        "tagline": "Steinkirche mit Spuren byzantinischer Geschichte",
+        "body": "Geh um die Kirche und achte auf das Mauerwerk und die Dachlinie. Vom Zugang aus kannst du Wände und Dach gemeinsam fotografieren.",
+        "context": "Die heutige Form geht auf Umbauten im 16. Jahrhundert am Ort einer älteren Basilika zurück. Die Mosaikreste und die Fresken aus dem 13. Jahrhundert stammen aus unterschiedlichen Zeiten.",
+        "walk": "Beginne am Kirchhof in Sotira. Sieh dir zuerst den Bau von außen an und beachte dann den Aushang am Eingang.",
+        "transport": "Beginne am Kirchhof in Sotira. Sieh dir zuerst den Bau von außen an und beachte dann den Aushang am Eingang.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Kościół Przemienienia Pańskiego w Sotirze",
+        "tagline": "Kamienny kościół ze śladami historii bizantyjskiej",
+        "body": "Obejdź kościół i przyjrzyj się murom oraz zarysowi dachu. Ze ścieżki dojściowej sfotografuj ściany razem z dachem.",
+        "context": "Dzisiejsza forma pochodzi z XVI-wiecznych przebudów miejsca starszej bazyliki. Fragmenty mozaik i freski z XIII wieku pochodzą z różnych okresów.",
+        "walk": "Zacznij na terenie kościoła w Sotirze. Najpierw obejrzyj budowlę od zewnątrz, a potem sprawdź informację przy wejściu.",
+        "transport": "Zacznij na terenie kościoła w Sotirze. Najpierw obejrzyj budowlę od zewnątrz, a potem sprawdź informację przy wejściu.",
+        "hours": "",
+        "fee": ""
+      }
+    },
+    "mapUrl": "https://maps.app.goo.gl/H4G6HiCLVFNTHdA49"
+  },
+  {
+    "slug": "panagiotissa-chapel-paralimni",
+    "area": "protaras",
+    "kind": "church",
+    "region": "Paralimni",
+    "manager": "metropolis",
+    "localAuthority": false,
+    "query": "Panagiotissa Chapel Paralimni Cyprus",
+    "coordinates": [
+      35.0043933,
+      34.0548117
+    ],
+    "trailhead": [],
+    "address": "Paralimni",
+    "source": "https://visitfamagusta.com.cy/culture-and-history-monasteries-and-picturesque-chapels/",
+    "photoSource": "https://www.cyprusisland.net/sites/default/files/styles/resize_900x500/public/monasteries-churches/panagiotissa-chapel-paralimni.jpg",
+    "image": "/nearby/panagiotissa-chapel-paralimni.webp",
+    "related": [
+      "profitis-elias",
+      "agioi-saranta",
+      "old-agios-georgios-church-paralimni"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "Panagiotissa Chapel",
+        "tagline": "A small chapel in the inland part of Paralimni",
+        "body": "Pause at the approach to see the chapel’s compact proportions. Take an exterior photo from the path so the entrance stays clear.",
+        "context": "The chapel was built in the early 20th century. Renovation work brought to light finds dating to the Hellenistic period.",
+        "walk": "Navigate to Panagiotissa Chapel in Paralimni. Start outside and look for posted access or service times at the door.",
+        "transport": "Navigate to Panagiotissa Chapel in Paralimni. Start outside and look for posted access or service times at the door.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "帕纳约蒂萨小教堂",
+        "tagline": "帕拉利姆尼内陆的一座小教堂",
+        "body": "在入口前停一停，看看这座建筑紧凑的比例。从小路边拍外观，给进出的人留出通道。",
+        "context": "教堂建于 20 世纪初。后来的修缮工程发现了希腊化时期的遗存。",
+        "walk": "导航至帕拉利姆尼的帕纳约蒂萨小教堂。先看外观，再留意门口张贴的开放或礼拜时间。",
+        "transport": "导航至帕拉利姆尼的帕纳约蒂萨小教堂。先看外观，再留意门口张贴的开放或礼拜时间。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παρεκκλήσι Παναγιώτισσας",
+        "tagline": "Μικρό παρεκκλήσι στην ενδοχώρα του Παραλιμνίου",
+        "body": "Στάσου στην πρόσβαση για να δεις τις μικρές διαστάσεις του ναού. Φωτογράφισε από το μονοπάτι και κράτα την είσοδο ελεύθερη.",
+        "context": "Το παρεκκλήσι χτίστηκε στις αρχές του 20ού αιώνα. Κατά την ανακαίνιση ήρθαν στο φως ευρήματα της ελληνιστικής περιόδου.",
+        "walk": "Βάλε προορισμό την Παναγιώτισσα στο Παραλίμνι. Ξεκίνα από το εξωτερικό και δες στην πόρτα το ωράριο ή τις ώρες λειτουργίας.",
+        "transport": "Βάλε προορισμό την Παναγιώτισσα στο Παραλίμνι. Ξεκίνα από το εξωτερικό και δες στην πόρτα το ωράριο ή τις ώρες λειτουργίας.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Panagiotissa Şapeli",
+        "tagline": "Paralimni’nin iç kesiminde küçük bir şapel",
+        "body": "Yapının küçük ölçeğini görmek için giriş yolunda dur. Kapıyı açık tutmak için dışarıdan fotoğrafını patikanın kenarından çek.",
+        "context": "Şapel 20. yüzyılın başlarında yapıldı. Yenileme sırasında Helenistik döneme ait buluntular ortaya çıktı.",
+        "walk": "Paralimni’deki Panagiotissa Şapeli’ne git. Önce dışını gör, sonra kapıdaki ziyaret veya ayin saatlerine bak.",
+        "transport": "Paralimni’deki Panagiotissa Şapeli’ne git. Önce dışını gör, sonra kapıdaki ziyaret veya ayin saatlerine bak.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Panagiotissa-Kapelle",
+        "tagline": "Eine kleine Kapelle im Hinterland von Paralimni",
+        "body": "Am Zugang kannst du die kompakten Proportionen der Kapelle gut erkennen. Fotografiere vom Weg aus und halte den Eingang frei.",
+        "context": "Die Kapelle stammt vom Anfang des 20. Jahrhunderts. Bei Renovierungsarbeiten kamen Funde aus hellenistischer Zeit ans Licht.",
+        "walk": "Navigiere zur Panagiotissa-Kapelle in Paralimni. Beginne draußen und sieh an der Tür nach Besuchs- oder Gottesdienstzeiten.",
+        "transport": "Navigiere zur Panagiotissa-Kapelle in Paralimni. Beginne draußen und sieh an der Tür nach Besuchs- oder Gottesdienstzeiten.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Kaplica Panagiotissa",
+        "tagline": "Niewielka kaplica w głębi Paralimni",
+        "body": "Zatrzymaj się przy dojściu i przyjrzyj się proporcjom niewielkiej kaplicy. Zrób zdjęcie ze ścieżki, zostawiając wolne wejście.",
+        "context": "Kaplicę zbudowano na początku XX wieku. Podczas prac remontowych odkryto znaleziska z okresu hellenistycznego.",
+        "walk": "Ustaw cel na kaplicę Panagiotissa w Paralimni. Zacznij od zewnątrz i odczytaj przy drzwiach godziny wejścia lub nabożeństw.",
+        "transport": "Ustaw cel na kaplicę Panagiotissa w Paralimni. Zacznij od zewnątrz i odczytaj przy drzwiach godziny wejścia lub nabożeństw.",
+        "hours": "",
+        "fee": ""
+      }
+    },
+    "mapUrl": "https://maps.app.goo.gl/L9pA3QgG23opFqzT6"
+  },
+  {
+    "slug": "old-agios-georgios-church-paralimni",
+    "area": "protaras",
+    "kind": "church",
+    "region": "Paralimni",
+    "manager": "metropolis",
+    "localAuthority": false,
+    "query": "Old Church of Saint George Paralimni Cyprus",
+    "coordinates": [
+      35.0390363,
+      33.9825193
+    ],
+    "trailhead": [],
+    "address": "Saint George Square, Paralimni",
+    "source": "https://visitfamagusta.com.cy/culture-and-history-monasteries-and-picturesque-chapels/",
+    "photoSource": "https://upload.wikimedia.org/wikipedia/commons/d/d2/FamagustaDistrict_01-2017_img01_Paralimni_StGeorge_Old_Church.jpg",
+    "image": "/nearby/old-agios-georgios-church-paralimni.webp",
+    "related": [
+      "panagiotissa-chapel-paralimni",
+      "deryneia-folk-museum"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "Old Church of Saint George in Paralimni",
+        "tagline": "The 1859 church on the central square",
+        "body": "Look for the older stone church on Saint George Square. Step back on the square to photograph its facade with the surrounding open space.",
+        "context": "The 1859 church stands on older Byzantine foundations. Inside, the wooden iconostasis and icons of Saint George are the main features to look for.",
+        "walk": "Navigate to Saint George Square and use the entrance of the old church. Check the door notice and keep the doorway clear during services.",
+        "transport": "Navigate to Saint George Square and use the entrance of the old church. Check the door notice and keep the doorway clear during services.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "帕拉利姆尼圣乔治老教堂",
+        "tagline": "中央广场上建于 1859 年的教堂",
+        "body": "到圣乔治广场找那座较早的石砌教堂。站到广场开阔处，可以把正立面与周围空间一起拍下来。",
+        "context": "1859 年建成的教堂沿用了更早的拜占庭教堂地基。入内可以留意木制圣像屏和圣乔治圣像。",
+        "walk": "导航至圣乔治广场，走老教堂的入口。先看门口公告，礼拜期间给信众留出通道。",
+        "transport": "导航至圣乔治广场，走老教堂的入口。先看门口公告，礼拜期间给信众留出通道。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παλαιός Ναός Αγίου Γεωργίου Παραλιμνίου",
+        "tagline": "Ο ναός του 1859 στην κεντρική πλατεία",
+        "body": "Βρες τον παλαιό πέτρινο ναό στην πλατεία Αγίου Γεωργίου. Φωτογράφισε την πρόσοψη από πιο μακριά ώστε να φανεί και η πλατεία.",
+        "context": "Ο ναός του 1859 χτίστηκε πάνω σε παλαιότερα βυζαντινά θεμέλια. Στο εσωτερικό ξεχωρίζουν το ξύλινο τέμπλο και οι εικόνες του Αγίου Γεωργίου.",
+        "walk": "Πήγαινε στην πλατεία Αγίου Γεωργίου και χρησιμοποίησε την είσοδο του παλαιού ναού. Δες την ανακοίνωση στην πόρτα και άφησε ελεύθερη τη δίοδο κατά τη λειτουργία.",
+        "transport": "Πήγαινε στην πλατεία Αγίου Γεωργίου και χρησιμοποίησε την είσοδο του παλαιού ναού. Δες την ανακοίνωση στην πόρτα και άφησε ελεύθερη τη δίοδο κατά τη λειτουργία.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Paralimni Eski Aziz Georgios Kilisesi",
+        "tagline": "Merkez meydandaki 1859 tarihli kilise",
+        "body": "Aziz Georgios Meydanı’ndaki eski taş kiliseyi bul. Cepheyi meydanla birlikte görmek için birkaç adım geri çekilip fotoğraf çek.",
+        "context": "1859 tarihli kilise eski Bizans temelleri üzerine kurulmuştur. İçeride ahşap ikonostasis ve Aziz Georgios ikonalarına bak.",
+        "walk": "Aziz Georgios Meydanı’na git ve eski kilisenin girişini kullan. Kapıdaki duyuruya bakıp ayin sırasında geçişi açık bırak.",
+        "transport": "Aziz Georgios Meydanı’na git ve eski kilisenin girişini kullan. Kapıdaki duyuruya bakıp ayin sırasında geçişi açık bırak.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Alte Georgskirche in Paralimni",
+        "tagline": "Kirche von 1859 am zentralen Platz",
+        "body": "Suche die ältere Steinkirche am Georgsplatz. Geh auf dem Platz ein paar Schritte zurück, um die Fassade mit ihrer Umgebung zu fotografieren.",
+        "context": "Die Kirche von 1859 steht auf älteren byzantinischen Fundamenten. Im Inneren fallen die hölzerne Ikonostase und die Georgsikonen auf.",
+        "walk": "Navigiere zum Georgsplatz und nimm den Eingang der alten Kirche. Beachte den Aushang und halte während des Gottesdienstes den Zugang frei.",
+        "transport": "Navigiere zum Georgsplatz und nimm den Eingang der alten Kirche. Beachte den Aushang und halte während des Gottesdienstes den Zugang frei.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Stary kościół św. Jerzego w Paralimni",
+        "tagline": "Kościół z 1859 roku przy głównym placu",
+        "body": "Odszukaj starszy kamienny kościół przy placu św. Jerzego. Cofnij się na placu, żeby objąć zdjęciem fasadę i otwartą przestrzeń wokół.",
+        "context": "Kościół z 1859 roku stoi na starszych fundamentach bizantyjskich. W środku warto zobaczyć drewniany ikonostas i ikony św. Jerzego.",
+        "walk": "Ustaw cel na plac św. Jerzego i skorzystaj z wejścia do starego kościoła. Sprawdź informację na drzwiach i zostaw przejście podczas nabożeństw.",
+        "transport": "Ustaw cel na plac św. Jerzego i skorzystaj z wejścia do starego kościoła. Sprawdź informację na drzwiach i zostaw przejście podczas nabożeństw.",
+        "hours": "",
+        "fee": ""
+      }
+    },
+    "mapUrl": "https://maps.app.goo.gl/Z7QAA6zW6AwHk8aa7"
   }
 ]
