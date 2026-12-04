@@ -20,6 +20,8 @@ export type Place = {
   trailhead: number[];
   address: string;
   source: string;
+  hoursSource?: string;
+  feeSource?: string;
   photoSource: string;
   image: string;
   related: string[];
@@ -73,8 +75,8 @@ export function maps(place: Place) {
 export function access(place: Place, locale: Locale) {
   const text = copy[locale];
   const transport = place.text[locale].transport;
-  if (transport) return transport;
-  if (['vathia-gonia', 'nissi-beach', 'landa-beach', 'makronissos-beach', 'makronissos-tombs'].includes(place.slug)) return text.westBus;
-  if (place.area === 'cape' || place.area === 'protaras') return text.eastBus;
-  return text.town;
+  const westStops = ['vathia-gonia', 'nissi-beach', 'landa-beach', 'makronissos-beach', 'makronissos-tombs', 'ayia-napa-marina', 'waterworld-waterpark', 'musan-underwater-museum'];
+  if (westStops.includes(place.slug)) return [transport, text.westBus].filter(Boolean).join(' ');
+  if (place.area === 'cape' || place.area === 'protaras') return [transport, text.eastBus].filter(Boolean).join(' ');
+  return transport || text.town;
 }

@@ -62,6 +62,8 @@ export default async function GuidePage({ params }: Props) {
   const hours = postedHours || (beach ? text.beachHours : place.kind === 'park' ? text.daylight
     : chapel ? text.chapelHours : place.kind === 'trail' ? text.trailHours : text.outdoorHours);
   const sourceLink = <a className="underline" href={place.source}>{text.source}</a>;
+  const hoursLink = place.hoursSource && <a className="underline" href={place.hoursSource}>{text.scheduleVenue}</a>;
+  const feeLink = place.feeSource && <a className="underline" href={place.feeSource}>{text.ticketVenue}</a>;
   const fee = postedFee || (beach ? text.beachFee : place.kind === 'park' || slug === 'makronissos-tombs' ? text.free
     : outdoor || chapel || slug === 'ayia-napa-aqueduct' ? text.outsideFee : sourceLink);
   const facilities = place.facilities.map(label => text[label as Label]);
@@ -75,12 +77,14 @@ export default async function GuidePage({ params }: Props) {
   const camera = photoBreak >= 0 ? body.slice(photoBreak + 1).trim() : walk;
   const walkSteps = observation ? walk.split(/(?<=[.!?])\s+(?=\p{Lu})|(?<=。)(?=.)/u) : [walk, camera];
   const linkTo = (p: Place) => <a className="underline" href={path(locale, p.slug)}>{p.text[locale].name}</a>;
+  const directionsLink = <a className="underline" href={map.directions}>{text.directions}</a>;
+  const reviewLink = <a className="underline" href={place.mapUrl || map.place}>{text.reviewsLink}</a>;
   const more = <ul className="space-y-2">{related.map(p => <li key={p.slug}>{linkTo(p)}</li>)}</ul>;
   const facts: [string, ReactNode][] = [
     [text.siteName, <span key="map-name" lang="en">{place.query}</span>],
     [text.category, kind],
     [text.area, area],
-    [text.address, areaAddress],
+    [text.address, <span lang="en">{areaAddress}</span>],
     [management, manager],
     [text.hours, hours],
     [text.fee, fee],
@@ -92,8 +96,11 @@ export default async function GuidePage({ params }: Props) {
   if (place.phone) facts.push([text.contact, <a key="phone" className="underline" href={`tel:${place.phone.replaceAll(' ', '')}`}>{place.phone}</a>]);
   const questions: [string, ReactNode][] = [
     [text.q1, walk], [text.q2, prep], [text.q3, more], [text.q4, hours],
-    [text.q5, route], [text.q6, camera], [text.q7, fee],
+    [text.q5, <><p>{route}</p>{directionsLink}</>], [text.q6, camera], [text.q7, <>{fee} {feeLink}</>],
+    [text.q10, <><span lang="en">{areaAddress}</span> · {directionsLink}</>],
   ];
+  if (place.lifeguard) questions.push([text.q11, text.patrol]);
+  if (chapel) questions.push([text.q12, text.chapelHours]);
   if (facilities.length) questions.push([text.q8, facilities.join(' · ')]);
   if (observation) questions.push([text.q9, observation]);
   const url = base + path(locale, slug);
@@ -158,9 +165,10 @@ export default async function GuidePage({ params }: Props) {
             </Section>
             <Section title={text.hours}>
               <p>{hours}</p>
+              {hoursLink && <p>{hoursLink}</p>}
               {place.lifeguard && <p>{text.patrol}</p>}
             </Section>
-            <Section title={text.fee}><p>{fee}</p></Section>
+            <Section title={text.fee}><p>{fee}</p>{feeLink && <p>{feeLink}</p>}</Section>
             <Section title={text.transport}>
               <p>{route}</p>
               <div className="flex flex-wrap gap-x-6 gap-y-2">
@@ -184,9 +192,12 @@ export default async function GuidePage({ params }: Props) {
               </figure>
             </Section>
             <Section title={text.stay}><p>{text[lodging[place.area as keyof typeof lodging]]}</p></Section>
-            <Section title={text.rating} id="reviews"><a className="underline" href={place.mapUrl || map.place}>{text.reviewsLink}</a></Section>
+            <Section title={text.rating} id="reviews">
+              <p>{text.reviewTopics.replace('{name}', () => name)}</p>
+              <p>{reviewLink}</p>
+            </Section>
             <Section title={text.arrival}>
-              <p>{areaAddress} · <span lang="en">{place.query}</span></p>
+              <p lang="en">{areaAddress} · {place.query}</p>
               {coords.length > 0 && <p>{coordsLabel} · {coords.join(', ')}</p>}
               <p className="flex flex-wrap gap-x-5 gap-y-2">
                 <a className="underline" href={map.place}>{text.map}</a>

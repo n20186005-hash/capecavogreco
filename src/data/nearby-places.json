@@ -3325,7 +3325,7 @@
     "query": "Hadjigiorkis Flourmill Museum Frenaros Cyprus",
     "coordinates": [],
     "trailhead": [],
-    "address": "Frenaros",
+    "address": "80 Foti Pitta, Frenaros",
     "source": "https://www.cyprusmillers.com/museum",
     "photoSource": "https://static.wixstatic.com/media/300d34_a0abcb18163847449c07aba850b27af4~mv2.jpg",
     "image": "/nearby/hadjigiorkis-flourmill-museum.webp",
@@ -3335,7 +3335,7 @@
     ],
     "length": 0,
     "duration": 0,
-    "phone": "",
+    "phone": "+357 23 821945",
     "facilities": [],
     "lifeguard": false,
     "text": {
@@ -3345,8 +3345,8 @@
         "body": "Look for the hand mills and the stone mill used by the Hadjigiorkis family in the 1940s. When photography is permitted, frame the working surface and handle together to show how grain was ground.",
         "context": "Cyprus Millers opened the museum to explain how Cypriot wheat is grown, ground and turned into bread. The handling activities connect the old tools to the process of making sourdough.",
         "walk": "Navigate to the Hadjigiorkis Flourmill Museum in Frenaros. Contact the museum before setting off for admission and workshop times, then follow the displays from wheat to milling and bread.",
-        "hours": "Check visiting times with the venue before leaving.",
-        "fee": "",
+        "hours": "Call the museum to arrange a guided visit or baking workshop.",
+        "fee": "Ask the museum for the price when arranging a tour or workshop.",
         "transport": "Navigate to the Hadjigiorkis Flourmill Museum in Frenaros.",
         "observation": "Compare the hand mill with the larger stone mill to see how the scale of grinding changed. Ask about workshop times if handling the tools is important to your visit."
       },
@@ -3356,8 +3356,8 @@
         "body": "进馆找找手磨，以及哈吉约尔基斯家族在 1940 年代使用的石磨。馆内允许拍照时，把磨面和手柄拍进同一张照片，能看清麦粒怎样磨成粉。",
         "context": "博物馆由 Cyprus Millers 创办，沿着种麦、磨粉和烤面包的顺序讲塞浦路斯饮食史。动手活动把旧工具与酸种面包做法连在一起。",
         "walk": "导航搜索弗雷纳罗斯的哈吉约尔基斯面粉厂博物馆。出发前联系馆方了解入场和工作坊时间，入馆后按麦粒、研磨、面包的顺序看展。",
-        "hours": "出发前向场馆查询开放时间。",
-        "fee": "",
+        "hours": "参观导览或参加烘焙工作坊，可致电博物馆预约。",
+        "fee": "预约导览或工作坊时，向馆方询问对应费用。",
         "transport": "导航搜索弗雷纳罗斯的哈吉约尔基斯面粉厂博物馆。",
         "observation": "把手磨与较大的石磨放在一起看，能看出研磨规模怎样变化。想动手体验，先向馆方问工作坊时间。"
       },
@@ -3367,8 +3367,8 @@
         "body": "Αναζήτησε τους χειρόμυλους και τον πετρόμυλο που χρησιμοποίησε η οικογένεια Χατζηγιώρκη τη δεκαετία του 1940. Αν επιτρέπεται η φωτογράφιση, βάλε στο ίδιο κάδρο την επιφάνεια και τη λαβή του μύλου.",
         "context": "Η Cyprus Millers δημιούργησε το μουσείο για να παρουσιάσει την καλλιέργεια του σιταριού, το άλεσμα και το ψήσιμο του ψωμιού στην Κύπρο. Οι δραστηριότητες συνδέουν τα παλιά εργαλεία με το προζυμένιο ψωμί.",
         "walk": "Βάλε προορισμό το μουσείο στο Φρέναρος. Ρώτησε το μουσείο για την είσοδο και τις ώρες των εργαστηρίων πριν ξεκινήσεις, έπειτα δες τα εκθέματα από τον κόκκο ως το ψωμί.",
-        "hours": "Ρώτησε τον χώρο για το ωράριο πριν ξεκινήσεις.",
-        "fee": "",
+        "hours": "Τηλεφώνησε στο μουσείο για ξενάγηση ή εργαστήριο αρτοποιίας.",
+        "fee": "Ρώτησε το μουσείο για την τιμή όταν κλείνεις ξενάγηση ή εργαστήριο.",
         "transport": "Βάλε προορισμό το μουσείο στο Φρέναρος.",
         "observation": "Σύγκρινε τον χειρόμυλο με τον μεγαλύτερο πετρόμυλο για να δεις πώς άλλαξε η κλίμακα του αλέσματος. Ρώτησε για τα εργαστήρια αν θέλεις να δοκιμάσεις τα εργαλεία."
       },
@@ -3378,8 +3378,8 @@
         "body": "El değirmenlerini ve Hadjigiorkis ailesinin 1940'larda kullandığı taş değirmeni bul. Fotoğraf çekimine izin veriliyorsa öğütme yüzeyiyle kolu aynı kareye al.",
         "context": "Cyprus Millers müzeyi Kıbrıs'ta buğdayın nasıl yetiştirilip öğütüldüğünü ve ekmeğe dönüştüğünü anlatmak için kurdu. Uygulamalı etkinlikler eski aletlerle ekşi mayalı ekmek yapımını bir araya getiriyor.",
         "walk": "Frenaros'taki Hadjigiorkis Un Değirmeni Müzesi'ne navigasyon aç. Yola çıkmadan giriş ve atölye saatlerini müzeye sor, ardından buğdaydan una ve ekmeğe uzanan sergiyi izle.",
-        "hours": "Yola çıkmadan ziyaret saatlerini işletmeye sor.",
-        "fee": "",
+        "hours": "Rehberli ziyaret veya ekmek atölyesi için müzeyi ara.",
+        "fee": "Tur ya da atölye ayarlarken müzeden ücret bilgisi al.",
         "transport": "Frenaros'taki Hadjigiorkis Un Değirmeni Müzesi'ne navigasyon aç.",
         "observation": "Öğütme ölçeğinin nasıl değiştiğini görmek için el değirmeniyle büyük taş değirmeni karşılaştır. Aletleri denemek istiyorsan atölye saatlerini sor."
       },
@@ -3389,8 +3389,8 @@
         "body": "Such nach den Handmühlen und der Steinmühle der Familie Hadjigiorkis aus den 1940er-Jahren. Wo Fotografieren erlaubt ist, zeig Mahlfläche und Griff gemeinsam im Bild.",
         "context": "Cyprus Millers gründete das Museum, um Weizenanbau, Mahlen und Brotbacken auf Zypern zu erklären. Die Mitmachangebote verbinden alte Werkzeuge mit dem Backen von Sauerteigbrot.",
         "walk": "Navigiere zum Hadjigiorkis-Mehlmühlenmuseum in Frenaros. Erfrage vorab Einlass und Workshopzeiten und folge dann der Ausstellung vom Korn zum Brot.",
-        "hours": "Erfrage vor der Abfahrt die Besuchszeiten beim Betreiber.",
-        "fee": "",
+        "hours": "Vereinbare telefonisch eine Führung oder einen Backworkshop.",
+        "fee": "Erfrage den Preis bei der Buchung einer Führung oder eines Workshops.",
         "transport": "Navigiere zum Hadjigiorkis-Mehlmühlenmuseum in Frenaros.",
         "observation": "Vergleiche Handmühle und größere Steinmühle, um den Maßstab des Mahlens zu verstehen. Wenn du Werkzeuge ausprobieren willst, frag nach Workshopzeiten."
       },
@@ -3400,8 +3400,8 @@
         "body": "Odszukaj ręczne młynki i kamienny młyn, którego rodzina Hadjigiorkis używała w latach 40. XX wieku. Gdy wolno robić zdjęcia, uchwyć powierzchnię mielącą i uchwyt w jednym kadrze.",
         "context": "Cyprus Millers założyło muzeum, aby pokazać uprawę pszenicy, mielenie i wypiek chleba na Cyprze. Zajęcia łączą dawne narzędzia z przygotowaniem chleba na zakwasie.",
         "walk": "Ustaw nawigację na Muzeum Młyna Hadjigiorkis w Frenaros. Przed wyjazdem zapytaj o wejście i terminy warsztatów, a na miejscu obejrzyj wystawę od ziarna do chleba.",
-        "hours": "Przed wyjazdem zapytaj obiekt o godziny zwiedzania.",
-        "fee": "",
+        "hours": "Zadzwoń do muzeum, by umówić zwiedzanie z przewodnikiem lub warsztaty pieczenia.",
+        "fee": "Zapytaj muzeum o cenę przy rezerwacji zwiedzania lub warsztatów.",
         "transport": "Ustaw nawigację na Muzeum Młyna Hadjigiorkis w Frenaros.",
         "observation": "Porównaj ręczny młynek z większym kamiennym młynem, by zobaczyć zmianę skali mielenia. Jeśli chcesz użyć narzędzi, zapytaj o godziny warsztatów."
       }
@@ -3438,7 +3438,7 @@
         "context": "The submerged figures and trees are designed to provide habitat for marine life. If you take an underwater camera, frame the figures from a distance and keep clear of the structures.",
         "walk": "Start at the sandy access beside the MUSAN visitor centre. Ask there about sea conditions and how to arrange a guided visit before entering the water.",
         "transport": "Start at the sandy access beside the MUSAN visitor centre. Ask there about sea conditions and how to arrange a guided visit before entering the water.",
-        "hours": "See visiting information before setting out.",
+        "hours": "Enter from the public beach in daylight. Book guided snorkelling and diving times with a registered school.",
         "fee": "Free museum access. Dive schools charge separately for their services.",
         "notice": "Visit with a registered dive school and keep your hands off the sculptures.",
         "observation": "Look for open spaces between the human figures and tree forms along the marked route. A wide shot taken from a distance shows how the works form a submerged forest."
@@ -3450,7 +3450,7 @@
         "context": "海底的人像与树形雕塑也为海洋生物提供栖息空间。带水下相机时，从稍远处取景，把雕塑与周围水域一起拍进去。",
         "walk": "先到 MUSAN 游客中心旁的沙滩入口。下水前向中心了解海况和导览安排。",
         "transport": "先到 MUSAN 游客中心旁的沙滩入口。下水前向中心了解海况和导览安排。",
-        "hours": "出发前查看场馆开放安排。",
+        "hours": "白天从公共海滩入水。浮潜或潜水导览时段可向注册潜水学校预约。",
         "fee": "博物馆免费开放，潜水学校的服务另行收费。",
         "notice": "通过注册潜水学校安排游览，水下请勿触碰雕塑。",
         "observation": "沿指定路线看人物与树形雕塑之间留出的空间。从稍远处拍广角，更容易看出它们怎样组成海底森林。"
@@ -3462,7 +3462,7 @@
         "context": "Οι ανθρώπινες μορφές και τα δέντρα προσφέρουν καταφύγιο στη θαλάσσια ζωή. Για υποβρύχιες φωτογραφίες, βάλε τα γλυπτά στο κάδρο από απόσταση.",
         "walk": "Ξεκίνα από την αμμώδη πρόσβαση δίπλα στο κέντρο επισκεπτών MUSAN. Ρώτησε για τις συνθήκες στη θάλασσα και τις ξεναγήσεις πριν μπεις στο νερό.",
         "transport": "Ξεκίνα από την αμμώδη πρόσβαση δίπλα στο κέντρο επισκεπτών MUSAN. Ρώτησε για τις συνθήκες στη θάλασσα και τις ξεναγήσεις πριν μπεις στο νερό.",
-        "hours": "Δες τις πληροφορίες επίσκεψης πριν ξεκινήσεις.",
+        "hours": "Μπες από τη δημόσια παραλία με φως. Κλείσε ώρες ξενάγησης με αναγνωρισμένη σχολή καταδύσεων.",
         "fee": "Δωρεάν είσοδος στο μουσείο. Οι σχολές καταδύσεων χρεώνουν ξεχωριστά τις υπηρεσίες τους.",
         "notice": "Κανόνισε την επίσκεψη με εγγεγραμμένη σχολή καταδύσεων και μην αγγίζεις τα γλυπτά.",
         "observation": "Στη διαδρομή δες τα κενά ανάμεσα στις μορφές και τα δέντρα. Ένα ευρυγώνιο πλάνο από απόσταση δείχνει το υποβρύχιο δάσος."
@@ -3474,7 +3474,7 @@
         "context": "İnsan ve ağaç biçimindeki heykeller deniz canlılarına yaşam alanı sağlar. Su altı kameran varsa yapılara yaklaşmadan heykelleri kadraja al.",
         "walk": "MUSAN ziyaretçi merkezinin yanındaki kumlu girişten başla. Suya girmeden önce deniz koşullarını ve rehberli ziyaret seçeneklerini sor.",
         "transport": "MUSAN ziyaretçi merkezinin yanındaki kumlu girişten başla. Suya girmeden önce deniz koşullarını ve rehberli ziyaret seçeneklerini sor.",
-        "hours": "Yola çıkmadan ziyaret bilgilerine bak.",
+        "hours": "Gündüz halk plajından suya gir. Rehberli şnorkel ve dalış saatini kayıtlı bir okuldan ayarla.",
         "fee": "Müzeye giriş ücretsizdir. Dalış okulları hizmetleri için ayrıca ücret alır.",
         "notice": "Ziyareti kayıtlı bir dalış okuluyla düzenle ve heykellere dokunma.",
         "observation": "İşaretli rotada insan figürleriyle ağaç biçimleri arasındaki açıklıklara bak. Uzaktan geniş açı, su altı ormanını bir arada gösterir."
@@ -3486,7 +3486,7 @@
         "context": "Die Figuren und Bäume bieten Meereslebewesen einen Lebensraum. Fotografiere sie mit einer Unterwasserkamera aus etwas Entfernung.",
         "walk": "Beginne am sandigen Zugang neben dem Besucherzentrum. Erkundige dich dort vor dem Einstieg nach den Bedingungen und einer geführten Tour.",
         "transport": "Beginne am sandigen Zugang neben dem Besucherzentrum. Erkundige dich dort vor dem Einstieg nach den Bedingungen und einer geführten Tour.",
-        "hours": "Prüfe vor der Abfahrt die Besuchsinformationen.",
+        "hours": "Steig bei Tageslicht vom öffentlichen Strand aus ins Wasser. Buche geführte Schnorchel- oder Tauchzeiten bei einer registrierten Schule.",
         "fee": "Der Museumsbesuch ist kostenlos. Tauchschulen berechnen ihre Leistungen separat.",
         "notice": "Plane den Besuch mit einer registrierten Tauchschule und berühre die Skulpturen nicht.",
         "observation": "Achte entlang der Route auf die Zwischenräume zwischen Figuren und Bäumen. Eine weite Aufnahme aus Abstand zeigt den Unterwasserwald als Ganzes."
@@ -3498,7 +3498,7 @@
         "context": "Postacie i drzewa tworzą siedliska dla morskich organizmów. Fotografuj je z dystansu, tak by zachować odstęp od konstrukcji.",
         "walk": "Zacznij przy piaszczystym wejściu obok centrum MUSAN. Przed wejściem do wody zapytaj o warunki i zwiedzanie z przewodnikiem.",
         "transport": "Zacznij przy piaszczystym wejściu obok centrum MUSAN. Przed wejściem do wody zapytaj o warunki i zwiedzanie z przewodnikiem.",
-        "hours": "Przed wyjazdem sprawdź informacje dla zwiedzających.",
+        "hours": "Wejdź do wody z publicznej plaży za dnia. Termin nurkowania z przewodnikiem umów w zarejestrowanej szkole.",
         "fee": "Wstęp do muzeum jest bezpłatny. Szkoły nurkowania pobierają osobne opłaty za swoje usługi.",
         "notice": "Umów wizytę w zarejestrowanej szkole nurkowania i nie dotykaj rzeźb.",
         "observation": "Na wyznaczonej trasie przyjrzyj się przestrzeni między postaciami i drzewami. Szerokie ujęcie z dystansu pokaże cały podwodny las."
@@ -3597,7 +3597,9 @@
         "fee": "Dorośli 15 €, dzieci w wieku 2–12 lat 7 €, niemowlęta bezpłatnie.",
         "observation": "Przy szybie pingwinów spójrz nad i pod powierzchnię wody. Ścieżki na zewnątrz zostaw na drugą część wizyty."
       }
-    }
+    },
+    "hoursSource": "https://protarasaquarium.com/opening-hours/",
+    "feeSource": "https://protarasaquarium.com/park-visit-tips/"
   },
   {
     "slug": "waterworld-waterpark",
@@ -3630,8 +3632,8 @@
         "context": "The park uses Greek mythology to tie together its slides and water attractions. Keep a meeting point in mind if your group splits up for different rides.",
         "walk": "Use the WaterWorld entrance at 18 Ayia Thekla Road. Check the seasonal timetable before setting out, then agree on an easy meeting point inside.",
         "transport": "Use the WaterWorld entrance at 18 Ayia Thekla Road. Check the seasonal timetable before setting out, then agree on an easy meeting point inside.",
-        "hours": "See visiting information before setting out.",
-        "fee": "",
+        "hours": "2027 season starts 26 March. April–May 10:00–17:00, June–August 10:00–18:00, September 10:00–17:30, October 10:00–17:00.",
+        "fee": "Choose the ticket category and date in the park’s booking calendar.",
         "notice": "Bring swimwear and check each ride’s height rules before queuing.",
         "observation": "Read the height rules before anyone joins a queue. Choose your shared meeting spot near a pool your whole group can identify."
       },
@@ -3642,8 +3644,8 @@
         "context": "园内滑道和水上设施以希腊神话为主题。同行者分开玩不同项目时，可以先约好集合的位置。",
         "walk": "从圣特克拉路 18 号的水世界入口进园。出发前查看当季开放时间，入园后先约一个好找的集合点。",
         "transport": "从圣特克拉路 18 号的水世界入口进园。出发前查看当季开放时间，入园后先约一个好找的集合点。",
-        "hours": "出发前查看场馆开放安排。",
-        "fee": "",
+        "hours": "2027 年 3 月 26 日开园。4–5 月 10:00–17:00，6–8 月 10:00–18:00，9 月 10:00–17:30，10 月 10:00–17:00。",
+        "fee": "购票时在园方页面选择日期及对应年龄票种。",
         "notice": "带泳衣，排队前先查看各项设施的身高要求。",
         "observation": "排队前先看各项目的身高规定。把集合点定在大家都认得出的一个泳池旁。"
       },
@@ -3654,8 +3656,8 @@
         "context": "Η ελληνική μυθολογία συνδέει τις νεροτσουλήθρες και τα παιχνίδια του πάρκου. Ορίστε σημείο συνάντησης αν χωριστείτε για διαφορετικές δραστηριότητες.",
         "walk": "Η είσοδος είναι στην οδό Αγίας Θέκλας 18. Δες το εποχικό ωράριο πριν φύγεις και ορίστε ένα ευδιάκριτο σημείο συνάντησης.",
         "transport": "Η είσοδος είναι στην οδό Αγίας Θέκλας 18. Δες το εποχικό ωράριο πριν φύγεις και ορίστε ένα ευδιάκριτο σημείο συνάντησης.",
-        "hours": "Δες τις πληροφορίες επίσκεψης πριν ξεκινήσεις.",
-        "fee": "",
+        "hours": "Η σεζόν του 2027 αρχίζει στις 26 Μαρτίου. Απρ.–Μάιος 10:00–17:00, Ιούν.–Αύγ. 10:00–18:00, Σεπτ. 10:00–17:30, Οκτ. 10:00–17:00.",
+        "fee": "Διάλεξε ημερομηνία και κατηγορία εισιτηρίου στην πλατφόρμα του πάρκου.",
         "notice": "Πάρε μαγιό και δες τους περιορισμούς ύψους πριν μπεις στην ουρά.",
         "observation": "Διάβασε τους περιορισμούς ύψους πριν μπεις στην ουρά. Ορίστε σημείο συνάντησης δίπλα σε πισίνα που αναγνωρίζει όλη η παρέα."
       },
@@ -3666,8 +3668,8 @@
         "context": "Parkın kaydırak ve su oyunlarının ortak teması Yunan mitolojisidir. Farklı etkinliklere ayrılacaksanız bir buluşma noktası belirleyin.",
         "walk": "Agia Thekla Yolu 18 numaradaki WaterWorld girişini kullan. Yola çıkmadan sezon saatlerine bak ve içeride kolay bulunan bir buluşma yeri seç.",
         "transport": "Agia Thekla Yolu 18 numaradaki WaterWorld girişini kullan. Yola çıkmadan sezon saatlerine bak ve içeride kolay bulunan bir buluşma yeri seç.",
-        "hours": "Yola çıkmadan ziyaret bilgilerine bak.",
-        "fee": "",
+        "hours": "2027 sezonu 26 Mart’ta başlar. Nisan–Mayıs 10.00–17.00, Haziran–Ağustos 10.00–18.00, Eylül 10.00–17.30, Ekim 10.00–17.00.",
+        "fee": "Tesisin rezervasyon sayfasında tarih ve bilet kategorisini seç.",
         "notice": "Mayo getir ve sıraya girmeden önce boy sınırlarına bak.",
         "observation": "Sıraya girmeden boy sınırlarına bak. Grubun herkesinin tanıyacağı bir havuzun yanında buluşma noktası seç."
       },
@@ -3678,8 +3680,8 @@
         "context": "Die griechische Mythologie verbindet die Rutschen und Wasserattraktionen des Parks. Vereinbart einen Treffpunkt, wenn sich eure Gruppe aufteilt.",
         "walk": "Nimm den Eingang an der Agia Thekla Road 18. Sieh vor der Abfahrt in den saisonalen Kalender und vereinbare drinnen einen gut sichtbaren Treffpunkt.",
         "transport": "Nimm den Eingang an der Agia Thekla Road 18. Sieh vor der Abfahrt in den saisonalen Kalender und vereinbare drinnen einen gut sichtbaren Treffpunkt.",
-        "hours": "Prüfe vor der Abfahrt die Besuchsinformationen.",
-        "fee": "",
+        "hours": "Die Saison 2027 beginnt am 26. März. April–Mai 10:00–17:00, Juni–August 10:00–18:00, September 10:00–17:30, Oktober 10:00–17:00 Uhr.",
+        "fee": "Wähle Datum und Ticketkategorie auf der Buchungsseite des Parks.",
         "notice": "Bring Badekleidung mit und prüfe vor dem Anstehen die Größenbeschränkungen.",
         "observation": "Lies die Größenregeln vor dem Anstehen. Vereinbart einen Treffpunkt an einem Becken, das alle leicht erkennen."
       },
@@ -3690,12 +3692,14 @@
         "context": "Motywy mitologii greckiej łączą zjeżdżalnie i wodne atrakcje. Ustalcie miejsce spotkania, jeśli wybierzecie różne atrakcje.",
         "walk": "Skorzystaj z wejścia przy Agia Thekla Road 18. Sprawdź godziny na dany sezon i umów się na spotkanie w łatwo dostępnym miejscu.",
         "transport": "Skorzystaj z wejścia przy Agia Thekla Road 18. Sprawdź godziny na dany sezon i umów się na spotkanie w łatwo dostępnym miejscu.",
-        "hours": "Przed wyjazdem sprawdź informacje dla zwiedzających.",
-        "fee": "",
+        "hours": "Sezon 2027 zaczyna się 26 marca. Kwiecień–maj 10:00–17:00, czerwiec–sierpień 10:00–18:00, wrzesień 10:00–17:30, październik 10:00–17:00.",
+        "fee": "Wybierz datę i kategorię biletu w systemie rezerwacji parku.",
         "notice": "Zabierz strój kąpielowy i przed wejściem do kolejki sprawdź ograniczenia wzrostu.",
         "observation": "Sprawdź ograniczenia wzrostu przed wejściem do kolejki. Wybierzcie punkt spotkania przy basenie, który każdy rozpozna."
       }
-    }
+    },
+    "hoursSource": "https://waterworldwaterpark.com/2026-opening-hours/",
+    "feeSource": "https://waterworldwaterpark.com/prices/"
   },
   {
     "slug": "potami-beach",
@@ -4430,7 +4434,7 @@
       "tr": {
         "name": "Panagiotissa Şapeli",
         "tagline": "Paralimni’nin iç kesiminde küçük bir şapel",
-        "body": "Yapının küçük ölçeğini görmek için giriş yolunda dur. Kapıyı açık tutmak için dışarıdan fotoğrafını patikanın kenarından çek.",
+        "body": "Yapının küçük ölçeğini görmek için giriş yolunda dur. Girişi kapatmamak için dışarıdan fotoğrafını patikanın kenarından çek.",
         "context": "Şapel 20. yüzyılın başlarında yapıldı. Yenileme sırasında Helenistik döneme ait buluntular ortaya çıktı.",
         "walk": "Paralimni’deki Panagiotissa Şapeli’ne git. Önce dışını gör, sonra kapıdaki ziyaret veya ayin saatlerine bak.",
         "transport": "Paralimni’deki Panagiotissa Şapeli’ne git. Önce dışını gör, sonra kapıdaki ziyaret veya ayin saatlerine bak.",
