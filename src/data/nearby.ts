@@ -38,6 +38,7 @@ export type Place = {
     fee: string;
     transport?: string;
     notice?: string;
+    observation?: string;
   }>;
 };
 export type Label = keyof typeof copy.en;
@@ -64,7 +65,7 @@ export function maps(place: Place) {
   const entrance = place.trailhead.length === 2 ? place.trailhead : place.mapUrl ? place.coordinates : [];
   const destination = entrance.length === 2 ? encodeURIComponent(entrance.join(',')) : query;
   return {
-    place: place.mapUrl || `https://www.google.com/maps/search/?api=1&query=${query}`,
+    place: `https://www.google.com/maps/search/?api=1&query=${query}`,
     directions: `https://www.google.com/maps/dir/?api=1&destination=${destination}`,
   };
 }

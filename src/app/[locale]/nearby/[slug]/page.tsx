@@ -43,7 +43,7 @@ export default async function GuidePage({ params }: Props) {
   const text = copy[locale];
   if (!place || !text) notFound();
   setRequestLocale(locale);
-  const { name, body, context, tagline, walk, notice, hours: postedHours, fee: postedFee } = place.text[locale];
+  const { name, body, context, tagline, walk, notice, observation, hours: postedHours, fee: postedFee } = place.text[locale];
   const map = maps(place);
   const related = place.related.flatMap(slug => places.filter(record => record.slug === slug));
   const kind = text[place.kind as Label];
@@ -51,6 +51,7 @@ export default async function GuidePage({ params }: Props) {
   const areaAddress = place.address || place.region;
   const manager = text[place.manager as Label] || place.manager;
   const management = place.localAuthority ? text.authority : text.management;
+  const managementSentence = (place.localAuthority ? text.authoritySentence : text.managementSentence).replace('{manager}', () => manager);
   const route = access(place, locale);
   const beach = place.kind === 'beach';
   const chapel = place.kind === 'church';
@@ -72,6 +73,7 @@ export default async function GuidePage({ params }: Props) {
   const photoBreak = body.search(/[.!?](?=\s+[A-ZΑ-ΩŁŚŻŹĆĘÓŃÜÖÇŞĞİ])|。/u);
   const lead = photoBreak >= 0 ? body.slice(0, photoBreak + 1) : body;
   const camera = photoBreak >= 0 ? body.slice(photoBreak + 1).trim() : walk;
+  const walkSteps = observation ? walk.split(/(?<=[.!?])\s+(?=\p{Lu})|(?<=。)(?=.)/u) : [walk, camera];
   const linkTo = (p: Place) => <a className="underline" href={path(locale, p.slug)}>{p.text[locale].name}</a>;
   const more = <ul className="space-y-2">{related.map(p => <li key={p.slug}>{linkTo(p)}</li>)}</ul>;
   const facts: [string, ReactNode][] = [
@@ -89,10 +91,11 @@ export default async function GuidePage({ params }: Props) {
   if (facilities.length) facts.push([text.amenities, facilities.join(' · ')]);
   if (place.phone) facts.push([text.contact, <a key="phone" className="underline" href={`tel:${place.phone.replaceAll(' ', '')}`}>{place.phone}</a>]);
   const questions: [string, ReactNode][] = [
-    [text.q1, walk], [text.q2, prep], [text.q3, more], [text.q4, postedHours || time],
+    [text.q1, walk], [text.q2, prep], [text.q3, more], [text.q4, hours],
     [text.q5, route], [text.q6, camera], [text.q7, fee],
   ];
   if (facilities.length) questions.push([text.q8, facilities.join(' · ')]);
+  if (observation) questions.push([text.q9, observation]);
   const url = base + path(locale, slug);
   const schema = {
     '@context': 'https://schema.org',
@@ -134,19 +137,19 @@ export default async function GuidePage({ params }: Props) {
         </div>
         <div className="section-padding">
           <div className="max-w-5xl mx-auto space-y-10">
-            <div className="bg-[var(--bg-secondary)] rounded-2xl p-6 space-y-6">
-              <Section title={`${text.explore} · ${name}`}><p>{lead}</p></Section>
-              <p className="font-semibold">{management} · {manager}</p>
+            <div className="bg-[var(--bg-secondary)] rounded-2xl p-6">
+              <Section title={text.aboutPlace.replace('{name}', name)}>
+                <p className="font-semibold">{managementSentence}</p>
+                <p>{context}</p>
+                <p>{sourceLink}</p>
+              </Section>
             </div>
+            <Section title={`${text.explore} · ${name}`}><p>{lead}</p></Section>
             <Section title={text.tips}><p>{time}</p></Section>
             <Section title={text.features}>
               <p>{tagline}</p>
               {place.length > 0 && <p>{text.length} · {length}{place.duration > 0 && ` · ${place.duration} ${text.minutes}`}</p>}
               {facilities.length > 0 && <p>{facilities.join(' · ')}</p>}
-            </Section>
-            <Section title={`${text.about} · ${name}`}>
-              <p>{management} · {manager}</p>
-              <p>{sourceLink}</p>
             </Section>
             <Section title={text.facts}>
               <dl className="grid sm:grid-cols-2 gap-4 rounded-2xl bg-[var(--bg-secondary)] p-5">
@@ -165,11 +168,10 @@ export default async function GuidePage({ params }: Props) {
                 <a className="underline" href="https://osea.com.cy/en/bus-routes/">{text.schedule}</a>
               </div>
             </Section>
-            <Section title={text.discover}><p>{context}</p></Section>
+            <Section title={text.discover}><p>{observation || context}</p></Section>
             <Section title={text.walk}>
               <ol className="list-decimal pl-6 space-y-3">
-                <li>{walk}</li>
-                <li>{camera}</li>
+                {walkSteps.map((step, index) => <li key={index}>{step}</li>)}
                 <li>{text.next} · {related[0] && linkTo(related[0])}</li>
               </ol>
             </Section>
@@ -182,12 +184,13 @@ export default async function GuidePage({ params }: Props) {
               </figure>
             </Section>
             <Section title={text.stay}><p>{text[lodging[place.area as keyof typeof lodging]]}</p></Section>
-            <Section title={text.rating} id="reviews"><a className="underline" href={map.place}>{text.reviewsLink}</a></Section>
+            <Section title={text.rating} id="reviews"><a className="underline" href={place.mapUrl || map.place}>{text.reviewsLink}</a></Section>
             <Section title={text.arrival}>
               <p>{areaAddress} · <span lang="en">{place.query}</span></p>
               {coords.length > 0 && <p>{coordsLabel} · {coords.join(', ')}</p>}
               <p className="flex flex-wrap gap-x-5 gap-y-2">
                 <a className="underline" href={map.place}>{text.map}</a>
+                {place.mapUrl && <a className="underline" href={place.mapUrl}>{text.exactMap}</a>}
                 <a className="underline" href={map.directions}>{text.directions}</a>
               </p>
             </Section>

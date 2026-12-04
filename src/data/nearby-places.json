@@ -2891,7 +2891,8 @@
         "context": "The bay lies between central Protaras and the approaches to Konnos, with its own beach access and seasonal facilities.",
         "walk": "Start at the Nisia beach access and look for the posted swimming flags. Walk the sand before picking a place to stop.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Walk the curve of the sand before choosing a place to stop. From the dry edge, look for the change in colour where the shallow water deepens."
       },
       "zh": {
         "name": "尼西亚海滩",
@@ -2900,7 +2901,8 @@
         "context": "海湾位于普罗塔拉斯中心与康诺斯湾之间，有独立的下滩入口和季节性设施。",
         "walk": "从尼西亚海滩入口下到沙地，先看泳区旗帜，再沿沙岸走一段选落脚处。",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "先沿沙湾的弧线走一小段，再挑位置休息。站在干沙上，能看见浅水转深时的颜色变化。"
       },
       "el": {
         "name": "Παραλία Νησιά",
@@ -2909,7 +2911,8 @@
         "context": "Ο όρμος βρίσκεται ανάμεσα στο κέντρο του Πρωταρά και τον Κόννο, με δική του πρόσβαση και εποχικές παροχές.",
         "walk": "Μπες από την πρόσβαση της παραλίας Νησιά, δες τις σημαίες κολύμβησης και περπάτησε στην άμμο πριν διαλέξεις σημείο.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Περπάτησε πρώτα στην καμπύλη της αμμουδιάς. Από τη στεγνή άμμο δες πού αλλάζει το χρώμα καθώς βαθαίνει το νερό."
       },
       "tr": {
         "name": "Nisia Plajı",
@@ -2918,7 +2921,8 @@
         "context": "Koy, Protaras merkeziyle Konnos arasında kendi plaj girişi ve mevsimlik tesisleri olan bir durak.",
         "walk": "Nisia girişinden kuma in, yüzme bayraklarına bak ve yer seçmeden önce kıyı boyunca yürü.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Yer seçmeden önce kumsalın kavisini yürü. Kuru kumdan, su derinleştikçe rengin nasıl değiştiğine bak."
       },
       "de": {
         "name": "Strand Nisia",
@@ -2927,7 +2931,8 @@
         "context": "Die Bucht liegt zwischen dem Zentrum von Protaras und Konnos und hat einen eigenen Strandzugang mit saisonalen Einrichtungen.",
         "walk": "Geh am Zugang von Nisia zum Strand, achte auf die Badeflaggen und geh ein Stück am Wasser entlang, bevor du einen Platz wählst.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Geh zuerst am Sandbogen entlang. Vom trockenen Sand aus siehst du den Farbwechsel am Übergang ins tiefere Wasser."
       },
       "pl": {
         "name": "Plaża Nisia",
@@ -2936,7 +2941,8 @@
         "context": "Zatoka leży między centrum Protaras a Konnos, ma własne wejście na plażę i sezonowe udogodnienia.",
         "walk": "Zejdź wejściem na plażę Nisia, sprawdź flagi kąpielowe i przejdź kawałek po piasku, zanim wybierzesz miejsce.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Przejdź łukiem plaży, zanim wybierzesz miejsce. Z suchego piasku wypatrz zmianę koloru tam, gdzie woda robi się głębsza."
       }
     }
   },
@@ -2978,7 +2984,8 @@
         "context": "Vrysi C is a signed stretch of the main Protaras waterfront with a SeaTrac unit for assisted water entry.",
         "walk": "Follow the central Protaras seafront toward the Vrysi C access. Ask at the lifeguard station about SeaTrac before getting changed.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Find the SeaTrac entry before heading onto the sand if assisted access matters to your group. The promenade gives you a useful viewpoint over the beach layout."
       },
       "zh": {
         "name": "弗里西 C 海滩",
@@ -2987,7 +2994,8 @@
         "context": "弗里西 C 是普罗塔拉斯中心海滨有标志的一段，设有 SeaTrac 辅助下水设备。",
         "walk": "沿普罗塔拉斯中心海滨走到弗里西 C 入口。需要使用 SeaTrac，可以先到救生站询问，再去换衣。",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "同行者需要辅助下水时，先在步道上找 SeaTrac 入口。从这里也能看清沙滩与步道怎样相接。"
       },
       "el": {
         "name": "Παραλία Βρυσί Γ΄",
@@ -2996,7 +3004,8 @@
         "context": "Το Βρυσί Γ΄ είναι σηματοδοτημένο τμήμα της κεντρικής ακτής του Πρωταρά, με σύστημα SeaTrac για πρόσβαση στο νερό.",
         "walk": "Περπάτησε στην κεντρική παραλία του Πρωταρά ως την πρόσβαση στο Βρυσί Γ΄. Ρώτησε στον ναυαγοσωστικό σταθμό για το SeaTrac πριν αλλάξεις.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Αν χρειάζεστε υποβοηθούμενη πρόσβαση, εντοπίστε πρώτα το SeaTrac. Από τον παραλιακό πεζόδρομο φαίνεται καλά η διάταξη της παραλίας."
       },
       "tr": {
         "name": "Vrysi C Plajı",
@@ -3005,7 +3014,8 @@
         "context": "Vrysi C, Protaras merkez sahilinin işaretli bir kesimi. Suya destekli giriş için SeaTrac bulunuyor.",
         "walk": "Protaras merkezindeki sahil yolundan Vrysi C girişine ilerle. Üstünü değiştirmeden önce cankurtaran noktasında SeaTrac hakkında bilgi al.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Destekli erişim gerekiyorsa önce SeaTrac girişini bul. Sahil yolundan kumsalın düzeni iyi görünür."
       },
       "de": {
         "name": "Strand Vrysi C",
@@ -3014,7 +3024,8 @@
         "context": "Vrysi C ist ein ausgeschilderter Abschnitt an der zentralen Küste von Protaras mit einem SeaTrac-System für den unterstützten Einstieg ins Wasser.",
         "walk": "Folge der zentralen Uferpromenade bis zum Zugang Vrysi C. Frag vor dem Umziehen bei der Rettungsstation nach SeaTrac.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Wenn ihr einen unterstützten Einstieg braucht, sucht auf der Promenade zuerst den SeaTrac-Zugang. Von dort überblickt ihr den Strand."
       },
       "pl": {
         "name": "Plaża Vrysi C",
@@ -3023,7 +3034,8 @@
         "context": "Vrysi C to oznaczony odcinek centrum wybrzeża Protaras z urządzeniem SeaTrac ułatwiającym wejście do wody.",
         "walk": "Idź główną promenadą do wejścia na Vrysi C. Przed przebraniem zapytaj w punkcie ratowników o SeaTrac.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Jeśli potrzebujecie wspomaganego wejścia do wody, najpierw znajdźcie SeaTrac. Z promenady dobrze widać układ plaży."
       }
     }
   },
@@ -3064,7 +3076,8 @@
         "context": "The shoreline path through Loukkos tou Mandi links the fishing harbour to Vathia Gonia. Beach facilities are available along this section of coast.",
         "walk": "Start at Ayia Napa harbour and head west along the pedestrian path. Pause at the beach access, then keep going west for Vathia Gonia.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Use the shore path as the main route. Look for the rocky shelves at the water’s edge from the public path before continuing toward Vathia Gonia."
       },
       "zh": {
         "name": "卢科斯图曼迪海滩",
@@ -3073,7 +3086,8 @@
         "context": "途经卢科斯图曼迪的海滨小路连接渔港与瓦西亚戈尼亚海滩，这段岸边设有海滩设施。",
         "walk": "从阿依纳帕渔港沿人行步道向西，到海滩入口停一停，再继续往瓦西亚戈尼亚方向走。",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "沿公共海滨步道往瓦西亚戈尼亚走。途中从步道上看水边的岩石台地，再继续前行。"
       },
       "el": {
         "name": "Παραλία Λούκκος του Μάντη",
@@ -3082,7 +3096,8 @@
         "context": "Ο πεζόδρομος περνά από τον Λούκκο του Μάντη και συνδέει το αλιευτικό καταφύγιο με τη Βαθειά Γωνιά. Σε αυτό το τμήμα της ακτής υπάρχουν υποδομές παραλίας.",
         "walk": "Ξεκίνα από το λιμάνι της Αγίας Νάπας και πήγαινε δυτικά στον πεζόδρομο. Κάνε στάση στην πρόσβαση της παραλίας και συνέχισε προς τη Βαθειά Γωνιά.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Χρησιμοποίησε τον παραλιακό πεζόδρομο. Δες από εκεί τις βραχώδεις πλάκες δίπλα στο νερό πριν συνεχίσεις προς τη Βαθειά Γωνιά."
       },
       "tr": {
         "name": "Loukkos tou Mandi Plajı",
@@ -3091,7 +3106,8 @@
         "context": "Loukkos tou Mandi'den geçen kıyı yolu balıkçı limanını Vathia Gonia'ya bağlıyor. Kıyının bu kesiminde plaj tesisleri var.",
         "walk": "Ayia Napa limanından yaya yolunu batıya doğru izle. Plaj girişinde mola verdikten sonra Vathia Gonia yönünde devam et.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Sahil yolunu izle. Vathia Gonia’ya devam etmeden önce su kenarındaki kaya düzlüklerine yoldan bak."
       },
       "de": {
         "name": "Strand Loukkos tou Mandi",
@@ -3100,7 +3116,8 @@
         "context": "Der Uferweg über Loukkos tou Mandi verbindet den Fischerhafen mit Vathia Gonia. An diesem Küstenabschnitt gibt es Strandeinrichtungen.",
         "walk": "Geh vom Hafen von Ayia Napa westwärts auf dem Fußweg. Mach am Strandzugang Halt und geh dann weiter Richtung Vathia Gonia.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Folge dem Uferweg. Schau von dort auf die flachen Felsplatten am Wasser, bevor du Richtung Vathia Gonia weitergehst."
       },
       "pl": {
         "name": "Plaża Loukkos tou Mandi",
@@ -3109,7 +3126,8 @@
         "context": "Trasa nad brzegiem przez Loukkos tou Mandi łączy port rybacki z Vathia Gonia. Na tym odcinku wybrzeża są udogodnienia plażowe.",
         "walk": "Z portu w Ayia Napa idź na zachód ścieżką dla pieszych. Zatrzymaj się przy wejściu na plażę, a potem rusz w stronę Vathia Gonia.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Idź nadmorską ścieżką. Przed dalszym spacerem w stronę Vathia Gonia przyjrzyj się skalnym półkom przy wodzie."
       }
     }
   },
@@ -3145,7 +3163,8 @@
         "walk": "Set directions to Ayia Napa Marina on Agia Thekla Road. At the marina, look for the Commercial Village and follow the pedestrian waterfront back toward the shops.",
         "hours": "Check visiting times with the venue before leaving.",
         "fee": "Public promenade access is free.",
-        "transport": "Set directions to Ayia Napa Marina on Agia Thekla Road."
+        "transport": "Set directions to Ayia Napa Marina on Agia Thekla Road.",
+        "observation": "Follow the curve of the Commercial Village promenade to see how the basin frames the yacht berths. Watch from the public side of the waterfront."
       },
       "zh": {
         "name": "阿依纳帕游艇码头",
@@ -3155,7 +3174,8 @@
         "walk": "导航设为圣特克拉路上的阿依纳帕游艇码头。到达后找商业村，从公共步道沿水边走，再回到商店一侧。",
         "hours": "出发前向场馆查询开放时间。",
         "fee": "公共海滨步道免费通行。",
-        "transport": "导航设为圣特克拉路上的阿依纳帕游艇码头。"
+        "transport": "导航设为圣特克拉路上的阿依纳帕游艇码头。",
+        "observation": "沿商业村的弧形步道走，看港池轮廓怎样围住一排排游艇泊位。全程在公共岸边取景即可。"
       },
       "el": {
         "name": "Μαρίνα Αγίας Νάπας",
@@ -3165,7 +3185,8 @@
         "walk": "Βάλε προορισμό τη μαρίνα στην οδό Αγίας Θέκλας. Βρες το Commercial Village και ακολούθησε τον πεζόδρομο κατά μήκος του νερού προς τα καταστήματα.",
         "hours": "Ρώτησε τον χώρο για το ωράριο πριν ξεκινήσεις.",
         "fee": "Η πρόσβαση στον δημόσιο πεζόδρομο είναι δωρεάν.",
-        "transport": "Βάλε προορισμό τη μαρίνα στην οδό Αγίας Θέκλας."
+        "transport": "Βάλε προορισμό τη μαρίνα στην οδό Αγίας Θέκλας.",
+        "observation": "Ακολούθησε την καμπύλη του πεζόδρομου στο Commercial Village και δες πώς η λεκάνη αγκαλιάζει τις θέσεις των σκαφών. Μείνε στη δημόσια πλευρά."
       },
       "tr": {
         "name": "Ayia Napa Marinası",
@@ -3175,7 +3196,8 @@
         "walk": "Rotayı Agia Thekla Yolu üzerindeki Ayia Napa Marinası'na ayarla. Commercial Village tabelalarını izle ve kıyı yolundan dükkânlara dön.",
         "hours": "Yola çıkmadan ziyaret saatlerini işletmeye sor.",
         "fee": "Halka açık sahil yoluna giriş ücretsiz.",
-        "transport": "Rotayı Agia Thekla Yolu üzerindeki Ayia Napa Marinası'na ayarla."
+        "transport": "Rotayı Agia Thekla Yolu üzerindeki Ayia Napa Marinası'na ayarla.",
+        "observation": "Commercial Village yürüyüş yolunun kavisini izle ve havzanın yat bağlama yerlerini nasıl çevrelediğine bak. Halka açık kıyıda kal."
       },
       "de": {
         "name": "Marina Ayia Napa",
@@ -3185,7 +3207,8 @@
         "walk": "Navigiere zur Marina an der Agia Thekla Road. Suche das Commercial Village und folge der Uferpromenade zurück zu den Geschäften.",
         "hours": "Erfrage vor der Abfahrt die Besuchszeiten beim Betreiber.",
         "fee": "Die öffentliche Promenade ist kostenfrei zugänglich.",
-        "transport": "Navigiere zur Marina an der Agia Thekla Road."
+        "transport": "Navigiere zur Marina an der Agia Thekla Road.",
+        "observation": "Folge dem Bogen der Promenade im Commercial Village und sieh, wie das Hafenbecken die Liegeplätze umschließt. Bleib auf der öffentlichen Uferseite."
       },
       "pl": {
         "name": "Marina w Ayia Napa",
@@ -3195,7 +3218,8 @@
         "walk": "Ustaw nawigację na marinę przy Agia Thekla Road. Znajdź Commercial Village i idź wzdłuż wody w stronę sklepów.",
         "hours": "Przed wyjazdem zapytaj obiekt o godziny zwiedzania.",
         "fee": "Wstęp na publiczną promenadę jest bezpłatny.",
-        "transport": "Ustaw nawigację na marinę przy Agia Thekla Road."
+        "transport": "Ustaw nawigację na marinę przy Agia Thekla Road.",
+        "observation": "Idź łukiem promenady Commercial Village. Z publicznego nabrzeża zobaczysz, jak basen otacza miejsca cumowania jachtów."
       }
     }
   },
@@ -3231,7 +3255,8 @@
         "walk": "Use the CyHerbia entrance off E311. By bus, get off at Soinikismos Avgorou and follow directions for about 1 km on foot. Buy tickets at the entrance.",
         "hours": "Tue–Sun 09:00–17:00. Last ticket at 16:00. Closed Mondays.",
         "fee": "General admission: €6 ages 13+, €4 ages 5–12, free ages 0–4.",
-        "transport": "Use the CyHerbia entrance off E311. By bus, get off at Soinikismos Avgorou and follow directions for about 1 km on foot. Buy tickets at the entrance."
+        "transport": "Use the CyHerbia entrance off E311. By bus, get off at Soinikismos Avgorou and follow directions for about 1 km on foot. Buy tickets at the entrance.",
+        "observation": "Compare the clipped walls of the maze with the looser woodland planting. If you use a wheelchair, prioritise the broad paths and skip the narrow lavender spiral."
       },
       "zh": {
         "name": "塞赫比亚植物园与迷宫",
@@ -3241,7 +3266,8 @@
         "walk": "从 E311 公路转进塞赫比亚入口。乘公交可在 Soinikismos Avgorou 下车，按导航步行约 1 公里，到入口购票。",
         "hours": "周二至周日 09:00–17:00，16:00 停止售票，周一休园。",
         "fee": "普通门票：13 岁及以上 €6，5–12 岁 €4，0–4 岁免费。",
-        "transport": "从 E311 公路转进塞赫比亚入口。乘公交可在 Soinikismos Avgorou 下车，按导航步行约 1 公里，到入口购票。"
+        "transport": "从 E311 公路转进塞赫比亚入口。乘公交可在 Soinikismos Avgorou 下车，按导航步行约 1 公里，到入口购票。",
+        "observation": "走完树篱迷宫再看林地，规整的绿篱与林间种植很不一样。使用轮椅时优先走宽路，绕开狭窄的薰衣草小径。"
       },
       "el": {
         "name": "Βοτανικό Πάρκο CyHerbia και λαβύρινθος",
@@ -3251,7 +3277,8 @@
         "walk": "Μπες από την είσοδο του CyHerbia δίπλα στην E311. Με λεωφορείο, κατέβα στη στάση Soinikismos Avgorou και περπάτησε περίπου 1 χλμ. Αγόρασε εισιτήριο στην είσοδο.",
         "hours": "Τρίτη–Κυριακή 09:00–17:00. Τελευταίο εισιτήριο στις 16:00. Κλειστά τη Δευτέρα.",
         "fee": "Γενική είσοδος: €6 από 13 ετών, €4 για 5–12 ετών, δωρεάν έως 4 ετών.",
-        "transport": "Μπες από την είσοδο του CyHerbia δίπλα στην E311. Με λεωφορείο, κατέβα στη στάση Soinikismos Avgorou και περπάτησε περίπου 1 χλμ. Αγόρασε εισιτήριο στην είσοδο."
+        "transport": "Μπες από την είσοδο του CyHerbia δίπλα στην E311. Με λεωφορείο, κατέβα στη στάση Soinikismos Avgorou και περπάτησε περίπου 1 χλμ. Αγόρασε εισιτήριο στην είσοδο.",
+        "observation": "Σύγκρινε τους κλαδεμένους φράχτες του λαβυρίνθου με το δασάκι. Με αμαξίδιο προτίμησε τα πλατιά μονοπάτια και παράκαμψε το στενό μονοπάτι της λεβάντας."
       },
       "tr": {
         "name": "CyHerbia Botanik Parkı ve Labirenti",
@@ -3261,7 +3288,8 @@
         "walk": "E311 üzerinden CyHerbia girişine ulaş. Otobüsle Soinikismos Avgorou durağında inip yaklaşık 1 km yürü. Bileti girişte al.",
         "hours": "Salı–Pazar 09.00–17.00. Son bilet 16.00’da. Pazartesi kapalı.",
         "fee": "Genel giriş: 13 yaş ve üzeri €6, 5–12 yaş €4, 0–4 yaş ücretsiz.",
-        "transport": "E311 üzerinden CyHerbia girişine ulaş. Otobüsle Soinikismos Avgorou durağında inip yaklaşık 1 km yürü. Bileti girişte al."
+        "transport": "E311 üzerinden CyHerbia girişine ulaş. Otobüsle Soinikismos Avgorou durağında inip yaklaşık 1 km yürü. Bileti girişte al.",
+        "observation": "Labirentin budanmış çitlerini korudaki daha serbest dikimle karşılaştır. Tekerlekli sandalyeyle geniş yolları seç ve dar lavanta yolunu atla."
       },
       "de": {
         "name": "CyHerbia-Botanikpark mit Labyrinth",
@@ -3271,7 +3299,8 @@
         "walk": "Nimm die Zufahrt von der E311. Mit dem Bus steigst du bei Soinikismos Avgorou aus und gehst etwa 1 km zu Fuß. Kauf das Ticket am Eingang.",
         "hours": "Di–So 09:00–17:00. Letzter Ticketverkauf um 16:00 Uhr. Montags geschlossen.",
         "fee": "Regulärer Eintritt: ab 13 Jahren 6 €, 5–12 Jahre 4 €, bis 4 Jahre frei.",
-        "transport": "Nimm die Zufahrt von der E311. Mit dem Bus steigst du bei Soinikismos Avgorou aus und gehst etwa 1 km zu Fuß. Kauf das Ticket am Eingang."
+        "transport": "Nimm die Zufahrt von der E311. Mit dem Bus steigst du bei Soinikismos Avgorou aus und gehst etwa 1 km zu Fuß. Kauf das Ticket am Eingang.",
+        "observation": "Vergleiche die geschnittenen Hecken des Labyrinths mit der lockeren Bepflanzung im Wäldchen. Mit Rollstuhl eignen sich die breiten Wege besser als die enge Lavendelspirale."
       },
       "pl": {
         "name": "Park Botaniczny CyHerbia i labirynt",
@@ -3281,7 +3310,8 @@
         "walk": "Wjedź od drogi E311. Jadąc autobusem, wysiądź na Soinikismos Avgorou i przejdź około 1 km pieszo. Bilet kupisz przy wejściu.",
         "hours": "Wt.–niedz. 09:00–17:00. Ostatni bilet o 16:00. W poniedziałki nieczynne.",
         "fee": "Bilet zwykły: 6 € od 13 lat, 4 € dla dzieci w wieku 5–12 lat, do 4 lat wstęp wolny.",
-        "transport": "Wjedź od drogi E311. Jadąc autobusem, wysiądź na Soinikismos Avgorou i przejdź około 1 km pieszo. Bilet kupisz przy wejściu."
+        "transport": "Wjedź od drogi E311. Jadąc autobusem, wysiądź na Soinikismos Avgorou i przejdź około 1 km pieszo. Bilet kupisz przy wejściu.",
+        "observation": "Porównaj strzyżone żywopłoty labiryntu z luźniej obsadzonym zagajnikiem. Na wózku wybierz szerokie ścieżki i omiń wąską alejkę lawendową."
       }
     }
   },
@@ -3317,7 +3347,8 @@
         "walk": "Navigate to the Hadjigiorkis Flourmill Museum in Frenaros. Contact the museum before setting off for admission and workshop times, then follow the displays from wheat to milling and bread.",
         "hours": "Check visiting times with the venue before leaving.",
         "fee": "",
-        "transport": "Navigate to the Hadjigiorkis Flourmill Museum in Frenaros."
+        "transport": "Navigate to the Hadjigiorkis Flourmill Museum in Frenaros.",
+        "observation": "Compare the hand mill with the larger stone mill to see how the scale of grinding changed. Ask about workshop times if handling the tools is important to your visit."
       },
       "zh": {
         "name": "哈吉约尔基斯面粉厂博物馆",
@@ -3327,7 +3358,8 @@
         "walk": "导航搜索弗雷纳罗斯的哈吉约尔基斯面粉厂博物馆。出发前联系馆方了解入场和工作坊时间，入馆后按麦粒、研磨、面包的顺序看展。",
         "hours": "出发前向场馆查询开放时间。",
         "fee": "",
-        "transport": "导航搜索弗雷纳罗斯的哈吉约尔基斯面粉厂博物馆。"
+        "transport": "导航搜索弗雷纳罗斯的哈吉约尔基斯面粉厂博物馆。",
+        "observation": "把手磨与较大的石磨放在一起看，能看出研磨规模怎样变化。想动手体验，先向馆方问工作坊时间。"
       },
       "el": {
         "name": "Μουσείο Αλευρόμυλου Χατζηγιώρκη",
@@ -3337,7 +3369,8 @@
         "walk": "Βάλε προορισμό το μουσείο στο Φρέναρος. Ρώτησε το μουσείο για την είσοδο και τις ώρες των εργαστηρίων πριν ξεκινήσεις, έπειτα δες τα εκθέματα από τον κόκκο ως το ψωμί.",
         "hours": "Ρώτησε τον χώρο για το ωράριο πριν ξεκινήσεις.",
         "fee": "",
-        "transport": "Βάλε προορισμό το μουσείο στο Φρέναρος."
+        "transport": "Βάλε προορισμό το μουσείο στο Φρέναρος.",
+        "observation": "Σύγκρινε τον χειρόμυλο με τον μεγαλύτερο πετρόμυλο για να δεις πώς άλλαξε η κλίμακα του αλέσματος. Ρώτησε για τα εργαστήρια αν θέλεις να δοκιμάσεις τα εργαλεία."
       },
       "tr": {
         "name": "Hadjigiorkis Un Değirmeni Müzesi",
@@ -3347,7 +3380,8 @@
         "walk": "Frenaros'taki Hadjigiorkis Un Değirmeni Müzesi'ne navigasyon aç. Yola çıkmadan giriş ve atölye saatlerini müzeye sor, ardından buğdaydan una ve ekmeğe uzanan sergiyi izle.",
         "hours": "Yola çıkmadan ziyaret saatlerini işletmeye sor.",
         "fee": "",
-        "transport": "Frenaros'taki Hadjigiorkis Un Değirmeni Müzesi'ne navigasyon aç."
+        "transport": "Frenaros'taki Hadjigiorkis Un Değirmeni Müzesi'ne navigasyon aç.",
+        "observation": "Öğütme ölçeğinin nasıl değiştiğini görmek için el değirmeniyle büyük taş değirmeni karşılaştır. Aletleri denemek istiyorsan atölye saatlerini sor."
       },
       "de": {
         "name": "Hadjigiorkis-Mehlmühlenmuseum",
@@ -3357,7 +3391,8 @@
         "walk": "Navigiere zum Hadjigiorkis-Mehlmühlenmuseum in Frenaros. Erfrage vorab Einlass und Workshopzeiten und folge dann der Ausstellung vom Korn zum Brot.",
         "hours": "Erfrage vor der Abfahrt die Besuchszeiten beim Betreiber.",
         "fee": "",
-        "transport": "Navigiere zum Hadjigiorkis-Mehlmühlenmuseum in Frenaros."
+        "transport": "Navigiere zum Hadjigiorkis-Mehlmühlenmuseum in Frenaros.",
+        "observation": "Vergleiche Handmühle und größere Steinmühle, um den Maßstab des Mahlens zu verstehen. Wenn du Werkzeuge ausprobieren willst, frag nach Workshopzeiten."
       },
       "pl": {
         "name": "Muzeum Młyna Hadjigiorkis",
@@ -3367,7 +3402,8 @@
         "walk": "Ustaw nawigację na Muzeum Młyna Hadjigiorkis w Frenaros. Przed wyjazdem zapytaj o wejście i terminy warsztatów, a na miejscu obejrzyj wystawę od ziarna do chleba.",
         "hours": "Przed wyjazdem zapytaj obiekt o godziny zwiedzania.",
         "fee": "",
-        "transport": "Ustaw nawigację na Muzeum Młyna Hadjigiorkis w Frenaros."
+        "transport": "Ustaw nawigację na Muzeum Młyna Hadjigiorkis w Frenaros.",
+        "observation": "Porównaj ręczny młynek z większym kamiennym młynem, by zobaczyć zmianę skali mielenia. Jeśli chcesz użyć narzędzi, zapytaj o godziny warsztatów."
       }
     }
   },
@@ -3404,7 +3440,8 @@
         "transport": "Start at the sandy access beside the MUSAN visitor centre. Ask there about sea conditions and how to arrange a guided visit before entering the water.",
         "hours": "See visiting information before setting out.",
         "fee": "Free museum access. Dive schools charge separately for their services.",
-        "notice": "Visit with a registered dive school and keep your hands off the sculptures."
+        "notice": "Visit with a registered dive school and keep your hands off the sculptures.",
+        "observation": "Look for open spaces between the human figures and tree forms along the marked route. A wide shot taken from a distance shows how the works form a submerged forest."
       },
       "zh": {
         "name": "MUSAN 水下雕塑博物馆",
@@ -3415,7 +3452,8 @@
         "transport": "先到 MUSAN 游客中心旁的沙滩入口。下水前向中心了解海况和导览安排。",
         "hours": "出发前查看场馆开放安排。",
         "fee": "博物馆免费开放，潜水学校的服务另行收费。",
-        "notice": "通过注册潜水学校安排游览，水下请勿触碰雕塑。"
+        "notice": "通过注册潜水学校安排游览，水下请勿触碰雕塑。",
+        "observation": "沿指定路线看人物与树形雕塑之间留出的空间。从稍远处拍广角，更容易看出它们怎样组成海底森林。"
       },
       "el": {
         "name": "Υποβρύχιο Μουσείο Γλυπτικής MUSAN",
@@ -3426,7 +3464,8 @@
         "transport": "Ξεκίνα από την αμμώδη πρόσβαση δίπλα στο κέντρο επισκεπτών MUSAN. Ρώτησε για τις συνθήκες στη θάλασσα και τις ξεναγήσεις πριν μπεις στο νερό.",
         "hours": "Δες τις πληροφορίες επίσκεψης πριν ξεκινήσεις.",
         "fee": "Δωρεάν είσοδος στο μουσείο. Οι σχολές καταδύσεων χρεώνουν ξεχωριστά τις υπηρεσίες τους.",
-        "notice": "Κανόνισε την επίσκεψη με εγγεγραμμένη σχολή καταδύσεων και μην αγγίζεις τα γλυπτά."
+        "notice": "Κανόνισε την επίσκεψη με εγγεγραμμένη σχολή καταδύσεων και μην αγγίζεις τα γλυπτά.",
+        "observation": "Στη διαδρομή δες τα κενά ανάμεσα στις μορφές και τα δέντρα. Ένα ευρυγώνιο πλάνο από απόσταση δείχνει το υποβρύχιο δάσος."
       },
       "tr": {
         "name": "MUSAN Su Altı Heykel Müzesi",
@@ -3437,7 +3476,8 @@
         "transport": "MUSAN ziyaretçi merkezinin yanındaki kumlu girişten başla. Suya girmeden önce deniz koşullarını ve rehberli ziyaret seçeneklerini sor.",
         "hours": "Yola çıkmadan ziyaret bilgilerine bak.",
         "fee": "Müzeye giriş ücretsizdir. Dalış okulları hizmetleri için ayrıca ücret alır.",
-        "notice": "Ziyareti kayıtlı bir dalış okuluyla düzenle ve heykellere dokunma."
+        "notice": "Ziyareti kayıtlı bir dalış okuluyla düzenle ve heykellere dokunma.",
+        "observation": "İşaretli rotada insan figürleriyle ağaç biçimleri arasındaki açıklıklara bak. Uzaktan geniş açı, su altı ormanını bir arada gösterir."
       },
       "de": {
         "name": "Unterwasser-Skulpturenmuseum MUSAN",
@@ -3448,7 +3488,8 @@
         "transport": "Beginne am sandigen Zugang neben dem Besucherzentrum. Erkundige dich dort vor dem Einstieg nach den Bedingungen und einer geführten Tour.",
         "hours": "Prüfe vor der Abfahrt die Besuchsinformationen.",
         "fee": "Der Museumsbesuch ist kostenlos. Tauchschulen berechnen ihre Leistungen separat.",
-        "notice": "Plane den Besuch mit einer registrierten Tauchschule und berühre die Skulpturen nicht."
+        "notice": "Plane den Besuch mit einer registrierten Tauchschule und berühre die Skulpturen nicht.",
+        "observation": "Achte entlang der Route auf die Zwischenräume zwischen Figuren und Bäumen. Eine weite Aufnahme aus Abstand zeigt den Unterwasserwald als Ganzes."
       },
       "pl": {
         "name": "Podwodne Muzeum Rzeźb MUSAN",
@@ -3459,7 +3500,8 @@
         "transport": "Zacznij przy piaszczystym wejściu obok centrum MUSAN. Przed wejściem do wody zapytaj o warunki i zwiedzanie z przewodnikiem.",
         "hours": "Przed wyjazdem sprawdź informacje dla zwiedzających.",
         "fee": "Wstęp do muzeum jest bezpłatny. Szkoły nurkowania pobierają osobne opłaty za swoje usługi.",
-        "notice": "Umów wizytę w zarejestrowanej szkole nurkowania i nie dotykaj rzeźb."
+        "notice": "Umów wizytę w zarejestrowanej szkole nurkowania i nie dotykaj rzeźb.",
+        "observation": "Na wyznaczonej trasie przyjrzyj się przestrzeni między postaciami i drzewami. Szerokie ujęcie z dystansu pokaże cały podwodny las."
       }
     }
   },
@@ -3497,7 +3539,8 @@
         "walk": "Navigate to Protaras Ocean Aquarium in Paralimni and use the visitor car park. Start at the entrance, then follow the grounds toward the outdoor kiosk by the fountains.",
         "transport": "Navigate to Protaras Ocean Aquarium in Paralimni and use the visitor car park. Start at the entrance, then follow the grounds toward the outdoor kiosk by the fountains.",
         "hours": "Apr–Oct 10:00–17:30. Nov–Mar 09:00–16:00.",
-        "fee": "Adults €15. Ages 2–12 €7. Infants free."
+        "fee": "Adults €15. Ages 2–12 €7. Infants free.",
+        "observation": "At the penguin window, look below the waterline as well as above it. Save the outdoor paths for a second part of the visit so your group can set its own pace."
       },
       "zh": {
         "name": "普罗塔拉斯海洋水族馆",
@@ -3507,7 +3550,8 @@
         "walk": "导航至帕拉利姆尼的普罗塔拉斯海洋水族馆，停在游客停车场。由入口进园，再往喷泉旁的户外小卖部方向走。",
         "transport": "导航至帕拉利姆尼的普罗塔拉斯海洋水族馆，停在游客停车场。由入口进园，再往喷泉旁的户外小卖部方向走。",
         "hours": "4–10 月 10:00–17:30，11 月至次年 3 月 09:00–16:00。",
-        "fee": "成人 €15，2–12 岁 €7，婴儿免费。"
+        "fee": "成人 €15，2–12 岁 €7，婴儿免费。",
+        "observation": "在企鹅观察窗，水面上方和水下都值得看。可以把户外步道留作第二段，让同行的人按自己的节奏走。"
       },
       "el": {
         "name": "Ωκεάνιο Ενυδρείο Πρωταρά",
@@ -3517,7 +3561,8 @@
         "walk": "Βάλε προορισμό το ενυδρείο στο Παραλίμνι και χρησιμοποίησε τον χώρο στάθμευσης επισκεπτών. Από την είσοδο προχώρησε προς το υπαίθριο περίπτερο δίπλα στα σιντριβάνια.",
         "transport": "Βάλε προορισμό το ενυδρείο στο Παραλίμνι και χρησιμοποίησε τον χώρο στάθμευσης επισκεπτών. Από την είσοδο προχώρησε προς το υπαίθριο περίπτερο δίπλα στα σιντριβάνια.",
         "hours": "Απρ.–Οκτ. 10:00–17:30. Νοέ.–Μάρ. 09:00–16:00.",
-        "fee": "Ενήλικες €15, παιδιά 2–12 ετών €7, βρέφη δωρεάν."
+        "fee": "Ενήλικες €15, παιδιά 2–12 ετών €7, βρέφη δωρεάν.",
+        "observation": "Στο παράθυρο των πιγκουίνων κοίτα πάνω και κάτω από τη στάθμη του νερού. Άφησε τα υπαίθρια μονοπάτια για το δεύτερο μέρος της επίσκεψης."
       },
       "tr": {
         "name": "Protaras Okyanus Akvaryumu",
@@ -3527,7 +3572,8 @@
         "walk": "Paralimni’deki Protaras Okyanus Akvaryumu’na git ve ziyaretçi otoparkını kullan. Girişten sonra fıskiyelerin yanındaki açık hava büfesine doğru ilerle.",
         "transport": "Paralimni’deki Protaras Okyanus Akvaryumu’na git ve ziyaretçi otoparkını kullan. Girişten sonra fıskiyelerin yanındaki açık hava büfesine doğru ilerle.",
         "hours": "Nisan–Ekim 10.00–17.30. Kasım–Mart 09.00–16.00.",
-        "fee": "Yetişkin €15, 2–12 yaş €7, bebekler ücretsiz."
+        "fee": "Yetişkin €15, 2–12 yaş €7, bebekler ücretsiz.",
+        "observation": "Penguen penceresinde su çizgisinin hem üstüne hem altına bak. Açık hava yollarını ziyaretin ikinci bölümüne bırak."
       },
       "de": {
         "name": "Ocean Aquarium Protaras",
@@ -3537,7 +3583,8 @@
         "walk": "Fahre zum Ocean Aquarium in Paralimni und nutze den Besucherparkplatz. Geh vom Eingang in Richtung des Außenkiosks an den Springbrunnen.",
         "transport": "Fahre zum Ocean Aquarium in Paralimni und nutze den Besucherparkplatz. Geh vom Eingang in Richtung des Außenkiosks an den Springbrunnen.",
         "hours": "Apr.–Okt. 10:00–17:30 Uhr. Nov.–März 09:00–16:00 Uhr.",
-        "fee": "Erwachsene 15 €, Kinder von 2–12 Jahren 7 €, Kleinkinder kostenlos."
+        "fee": "Erwachsene 15 €, Kinder von 2–12 Jahren 7 €, Kleinkinder kostenlos.",
+        "observation": "Schau am Pinguinfenster oberhalb und unterhalb der Wasserlinie. Heb dir die Außenwege für den zweiten Teil des Besuchs auf."
       },
       "pl": {
         "name": "Ocean Aquarium w Protaras",
@@ -3547,7 +3594,8 @@
         "walk": "Jedź do Ocean Aquarium w Paralimni i skorzystaj z parkingu dla gości. Od wejścia kieruj się do kiosku przy fontannach.",
         "transport": "Jedź do Ocean Aquarium w Paralimni i skorzystaj z parkingu dla gości. Od wejścia kieruj się do kiosku przy fontannach.",
         "hours": "Kwiecień–październik 10:00–17:30, listopad–marzec 09:00–16:00.",
-        "fee": "Dorośli 15 €, dzieci w wieku 2–12 lat 7 €, niemowlęta bezpłatnie."
+        "fee": "Dorośli 15 €, dzieci w wieku 2–12 lat 7 €, niemowlęta bezpłatnie.",
+        "observation": "Przy szybie pingwinów spójrz nad i pod powierzchnię wody. Ścieżki na zewnątrz zostaw na drugą część wizyty."
       }
     }
   },
@@ -3584,7 +3632,8 @@
         "transport": "Use the WaterWorld entrance at 18 Ayia Thekla Road. Check the seasonal timetable before setting out, then agree on an easy meeting point inside.",
         "hours": "See visiting information before setting out.",
         "fee": "",
-        "notice": "Bring swimwear and check each ride’s height rules before queuing."
+        "notice": "Bring swimwear and check each ride’s height rules before queuing.",
+        "observation": "Read the height rules before anyone joins a queue. Choose your shared meeting spot near a pool your whole group can identify."
       },
       "zh": {
         "name": "水世界主题水上乐园",
@@ -3595,7 +3644,8 @@
         "transport": "从圣特克拉路 18 号的水世界入口进园。出发前查看当季开放时间，入园后先约一个好找的集合点。",
         "hours": "出发前查看场馆开放安排。",
         "fee": "",
-        "notice": "带泳衣，排队前先查看各项设施的身高要求。"
+        "notice": "带泳衣，排队前先查看各项设施的身高要求。",
+        "observation": "排队前先看各项目的身高规定。把集合点定在大家都认得出的一个泳池旁。"
       },
       "el": {
         "name": "Θεματικό Υδάτινο Πάρκο WaterWorld",
@@ -3606,7 +3656,8 @@
         "transport": "Η είσοδος είναι στην οδό Αγίας Θέκλας 18. Δες το εποχικό ωράριο πριν φύγεις και ορίστε ένα ευδιάκριτο σημείο συνάντησης.",
         "hours": "Δες τις πληροφορίες επίσκεψης πριν ξεκινήσεις.",
         "fee": "",
-        "notice": "Πάρε μαγιό και δες τους περιορισμούς ύψους πριν μπεις στην ουρά."
+        "notice": "Πάρε μαγιό και δες τους περιορισμούς ύψους πριν μπεις στην ουρά.",
+        "observation": "Διάβασε τους περιορισμούς ύψους πριν μπεις στην ουρά. Ορίστε σημείο συνάντησης δίπλα σε πισίνα που αναγνωρίζει όλη η παρέα."
       },
       "tr": {
         "name": "WaterWorld Temalı Su Parkı",
@@ -3617,7 +3668,8 @@
         "transport": "Agia Thekla Yolu 18 numaradaki WaterWorld girişini kullan. Yola çıkmadan sezon saatlerine bak ve içeride kolay bulunan bir buluşma yeri seç.",
         "hours": "Yola çıkmadan ziyaret bilgilerine bak.",
         "fee": "",
-        "notice": "Mayo getir ve sıraya girmeden önce boy sınırlarına bak."
+        "notice": "Mayo getir ve sıraya girmeden önce boy sınırlarına bak.",
+        "observation": "Sıraya girmeden boy sınırlarına bak. Grubun herkesinin tanıyacağı bir havuzun yanında buluşma noktası seç."
       },
       "de": {
         "name": "WaterWorld-Themenwasserpark",
@@ -3628,7 +3680,8 @@
         "transport": "Nimm den Eingang an der Agia Thekla Road 18. Sieh vor der Abfahrt in den saisonalen Kalender und vereinbare drinnen einen gut sichtbaren Treffpunkt.",
         "hours": "Prüfe vor der Abfahrt die Besuchsinformationen.",
         "fee": "",
-        "notice": "Bring Badekleidung mit und prüfe vor dem Anstehen die Größenbeschränkungen."
+        "notice": "Bring Badekleidung mit und prüfe vor dem Anstehen die Größenbeschränkungen.",
+        "observation": "Lies die Größenregeln vor dem Anstehen. Vereinbart einen Treffpunkt an einem Becken, das alle leicht erkennen."
       },
       "pl": {
         "name": "Park Wodny WaterWorld",
@@ -3639,7 +3692,8 @@
         "transport": "Skorzystaj z wejścia przy Agia Thekla Road 18. Sprawdź godziny na dany sezon i umów się na spotkanie w łatwo dostępnym miejscu.",
         "hours": "Przed wyjazdem sprawdź informacje dla zwiedzających.",
         "fee": "",
-        "notice": "Zabierz strój kąpielowy i przed wejściem do kolejki sprawdź ograniczenia wzrostu."
+        "notice": "Zabierz strój kąpielowy i przed wejściem do kolejki sprawdź ograniczenia wzrostu.",
+        "observation": "Sprawdź ograniczenia wzrostu przed wejściem do kolejki. Wybierzcie punkt spotkania przy basenie, który każdy rozpozna."
       }
     }
   },
@@ -3681,7 +3735,8 @@
         "walk": "Use the Potami access from the coastal path, or enter from the visitor parking area. Walk the shore to choose a spot before settling down.",
         "transport": "Use the Potami access from the coastal path, or enter from the visitor parking area. Walk the shore to choose a spot before settling down.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Look at where the sand gives way to pebbles before choosing your route into the water. From the promenade, you can compare both surfaces without crossing the beach."
       },
       "zh": {
         "name": "波塔米海滩",
@@ -3691,7 +3746,8 @@
         "walk": "沿海滨步道找波塔米入口，自驾也可从游客停车区下滩。先沿水边走一段，再挑休息的位置。",
         "transport": "沿海滨步道找波塔米入口，自驾也可从游客停车区下滩。先沿水边走一段，再挑休息的位置。",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "下水前先看清沙地在哪里变成卵石。从海滨步道上就能比较两种岸面，走到合适的位置再下滩。"
       },
       "el": {
         "name": "Παραλία Ποτάμι",
@@ -3701,7 +3757,8 @@
         "walk": "Μπες από τον παραλιακό πεζόδρομο ή από τον χώρο στάθμευσης. Περπάτησε στην ακτή πριν διαλέξεις πού θα καθίσεις.",
         "transport": "Μπες από τον παραλιακό πεζόδρομο ή από τον χώρο στάθμευσης. Περπάτησε στην ακτή πριν διαλέξεις πού θα καθίσεις.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Δες πού η άμμος γίνεται βότσαλο πριν μπεις στο νερό. Από τον πεζόδρομο μπορείς να συγκρίνεις τις δύο επιφάνειες."
       },
       "tr": {
         "name": "Potami Plajı",
@@ -3711,7 +3768,8 @@
         "walk": "Sahil yolundaki Potami girişinden veya ziyaretçi otoparkından plaja in. Yer seçmeden önce kıyı boyunca biraz yürü.",
         "transport": "Sahil yolundaki Potami girişinden veya ziyaretçi otoparkından plaja in. Yer seçmeden önce kıyı boyunca biraz yürü.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Suya girmeden kumun çakıla döndüğü yeri gör. Sahil yolundan plaja inmeden iki zemini karşılaştırabilirsin."
       },
       "de": {
         "name": "Strand Potami",
@@ -3721,7 +3779,8 @@
         "walk": "Nutze den Zugang vom Küstenweg oder komm vom Besucherparkplatz. Geh erst ein Stück am Wasser entlang und suche dir dann einen Platz.",
         "transport": "Nutze den Zugang vom Küstenweg oder komm vom Besucherparkplatz. Geh erst ein Stück am Wasser entlang und suche dir dann einen Platz.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Schau vor dem Baden, wo der Sand in Kies übergeht. Von der Promenade siehst du beide Untergründe ohne den Strand zu queren."
       },
       "pl": {
         "name": "Plaża Potami",
@@ -3731,7 +3790,8 @@
         "walk": "Wejdź od strony nadmorskiej ścieżki lub parkingu dla gości. Przejdź kawałek brzegiem, zanim wybierzesz miejsce.",
         "transport": "Wejdź od strony nadmorskiej ścieżki lub parkingu dla gości. Przejdź kawałek brzegiem, zanim wybierzesz miejsce.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Przed wejściem do wody sprawdź, gdzie piasek przechodzi w kamyki. Z promenady porównasz oba odcinki bez przechodzenia po plaży."
       }
     }
   },
@@ -3769,7 +3829,8 @@
         "walk": "Navigate to 35 Evagorou Street in Deryneia. Start at the centre and pair it with Deryneia’s Folk Museum for a second stop in town.",
         "transport": "Navigate to 35 Evagorou Street in Deryneia. Start at the centre and pair it with Deryneia’s Folk Museum for a second stop in town.",
         "hours": "Mon–Sat from 07:30. Closes at 15:00 in winter and on Saturdays, at 17:00 on summer weekdays. Closed public holidays.",
-        "fee": "Free admission"
+        "fee": "Free admission",
+        "observation": "Begin with the exhibition before looking out toward Famagusta from the centre. Use the photographs to put the view and the history of displacement in context."
       },
       "zh": {
         "name": "法马古斯塔市立文化中心",
@@ -3779,7 +3840,8 @@
         "walk": "导航至德里尼亚埃瓦戈鲁街 35 号。可以先看文化中心，再去镇上的德里尼亚民俗博物馆。",
         "transport": "导航至德里尼亚埃瓦戈鲁街 35 号。可以先看文化中心，再去镇上的德里尼亚民俗博物馆。",
         "hours": "周一至周六 07:30 开门。冬季及周六 15:00 闭馆，夏季工作日 17:00 闭馆。公众假日休馆。",
-        "fee": "免费入场"
+        "fee": "免费入场",
+        "observation": "先看展厅里的照片，再从文化中心望向法马古斯塔。把眼前地理和展览讲述的迁离历史对照起来。"
       },
       "el": {
         "name": "Πολιτιστικό Κέντρο Δήμου Αμμοχώστου",
@@ -3789,7 +3851,8 @@
         "walk": "Βάλε προορισμό την Ευαγόρου 35 στη Δερύνεια. Ξεκίνα από το κέντρο και συνέχισε στο Λαογραφικό Μουσείο της Δερύνειας.",
         "transport": "Βάλε προορισμό την Ευαγόρου 35 στη Δερύνεια. Ξεκίνα από το κέντρο και συνέχισε στο Λαογραφικό Μουσείο της Δερύνειας.",
         "hours": "Δευτέρα–Σάββατο από 07:30. Κλείνει στις 15:00 τον χειμώνα και τα Σάββατα, στις 17:00 τις καθημερινές το καλοκαίρι. Κλειστά στις αργίες.",
-        "fee": "Δωρεάν είσοδος"
+        "fee": "Δωρεάν είσοδος",
+        "observation": "Ξεκίνα από την έκθεση και μετά κοίτα προς την Αμμόχωστο από το κέντρο. Οι φωτογραφίες συνδέουν τη θέα με την ιστορία του εκτοπισμού."
       },
       "tr": {
         "name": "Gazimağusa Belediye Kültür Merkezi",
@@ -3799,7 +3862,8 @@
         "walk": "Derinya’da Evagorou 35’e git. Kültür merkezinden sonra kasabadaki Derinya Halk Müzesi’ne uğra.",
         "transport": "Derinya’da Evagorou 35’e git. Kültür merkezinden sonra kasabadaki Derinya Halk Müzesi’ne uğra.",
         "hours": "Pazartesi–Cumartesi 07.30’da açılır. Kışın ve cumartesi 15.00’te, yazın hafta içi 17.00’de kapanır. Resmî tatillerde kapalıdır.",
-        "fee": "Ücretsiz giriş"
+        "fee": "Ücretsiz giriş",
+        "observation": "Merkezden Gazimağusa’ya bakmadan önce sergiyi gez. Fotoğraflar manzarayı ve yerinden edilme tarihini birlikte anlamaya yardım eder."
       },
       "de": {
         "name": "Städtisches Kulturzentrum Famagusta",
@@ -3809,7 +3873,8 @@
         "walk": "Navigiere zur Evagorou-Straße 35 in Deryneia. Verbinde den Besuch mit dem Volkskundemuseum in Deryneia.",
         "transport": "Navigiere zur Evagorou-Straße 35 in Deryneia. Verbinde den Besuch mit dem Volkskundemuseum in Deryneia.",
         "hours": "Mo.–Sa. ab 07:30 Uhr. Im Winter und samstags bis 15:00 Uhr, im Sommer werktags Mo.–Fr. bis 17:00 Uhr. Feiertags geschlossen.",
-        "fee": "Freier Eintritt"
+        "fee": "Freier Eintritt",
+        "observation": "Beginne mit der Ausstellung und schau anschließend vom Zentrum Richtung Famagusta. Die Fotos helfen, den Blick und die Geschichte der Vertreibung einzuordnen."
       },
       "pl": {
         "name": "Miejskie Centrum Kultury Famagusty",
@@ -3819,7 +3884,8 @@
         "walk": "Ustaw nawigację na Evagorou 35 w Derynei. Po wizycie w centrum zajrzyj do miejscowego muzeum folkloru.",
         "transport": "Ustaw nawigację na Evagorou 35 w Derynei. Po wizycie w centrum zajrzyj do miejscowego muzeum folkloru.",
         "hours": "Pon.–sob. od 07:30. Zimą i w soboty do 15:00, latem od poniedziałku do piątku do 17:00. W święta nieczynne.",
-        "fee": "Wstęp bezpłatny"
+        "fee": "Wstęp bezpłatny",
+        "observation": "Zacznij od wystawy, a potem spójrz z centrum w stronę Famagusty. Fotografie pomagają połączyć widok z historią wysiedlenia."
       }
     }
   },
@@ -3856,7 +3922,8 @@
         "walk": "Set your destination to Agios Mamas Chapel in Sotira. Start with the exterior, then check the entrance notice before going inside.",
         "transport": "Set your destination to Agios Mamas Chapel in Sotira. Start with the exterior, then check the entrance notice before going inside.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Look up from the side wall to see how the dome rises from the compact stone building. If the church is open, give your eyes time to adjust before looking for the surviving paint."
       },
       "zh": {
         "name": "索蒂拉圣马马斯小教堂",
@@ -3866,7 +3933,8 @@
         "walk": "导航设为索蒂拉圣马马斯小教堂。先绕看外观，再到入口查看入内安排。",
         "transport": "导航设为索蒂拉圣马马斯小教堂。先绕看外观，再到入口查看入内安排。",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "从侧墙抬头看单穹顶怎样从紧凑的石砌建筑上抬起。若教堂开放，进门后先让眼睛适应光线，再找残存壁画。"
       },
       "el": {
         "name": "Παρεκκλήσι Αγίου Μάμαντος Σωτήρας",
@@ -3876,7 +3944,8 @@
         "walk": "Βάλε προορισμό το παρεκκλήσι του Αγίου Μάμαντος στη Σωτήρα. Δες πρώτα το εξωτερικό και έλεγξε την ενημέρωση στην είσοδο.",
         "transport": "Βάλε προορισμό το παρεκκλήσι του Αγίου Μάμαντος στη Σωτήρα. Δες πρώτα το εξωτερικό και έλεγξε την ενημέρωση στην είσοδο.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Από τον πλαϊνό τοίχο δες πώς υψώνεται ο τρούλος πάνω από τον μικρό πέτρινο ναό. Αν είναι ανοιχτός, άφησε τα μάτια σου να συνηθίσουν το φως πριν ψάξεις τις τοιχογραφίες."
       },
       "tr": {
         "name": "Sotira Agios Mamas Şapeli",
@@ -3886,7 +3955,8 @@
         "walk": "Sotira’daki Agios Mamas Şapeli’ni hedef olarak seç. Önce dışarıyı gez, içeri girmeden girişteki duyuruya bak.",
         "transport": "Sotira’daki Agios Mamas Şapeli’ni hedef olarak seç. Önce dışarıyı gez, içeri girmeden girişteki duyuruya bak.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Yan duvardan kubbenin küçük taş yapıdan nasıl yükseldiğine bak. İçerisi açıksa freskleri aramadan önce gözlerin ışığa alışsın."
       },
       "de": {
         "name": "Agios-Mamas-Kapelle in Sotira",
@@ -3896,7 +3966,8 @@
         "walk": "Wähle die Agios-Mamas-Kapelle in Sotira als Ziel. Beginne außen und beachte vor dem Eintreten den Hinweis am Eingang.",
         "transport": "Wähle die Agios-Mamas-Kapelle in Sotira als Ziel. Beginne außen und beachte vor dem Eintreten den Hinweis am Eingang.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Schau an der Seitenwand nach oben zur Kuppel über dem kompakten Steinbau. Ist die Kapelle geöffnet, lass deine Augen sich erst ans Licht gewöhnen."
       },
       "pl": {
         "name": "Kaplica Agios Mamas w Sotirze",
@@ -3906,7 +3977,8 @@
         "walk": "Ustaw cel na kaplicę Agios Mamas w Sotirze. Zacznij od obejścia budynku i przed wejściem przeczytaj informację przy drzwiach.",
         "transport": "Ustaw cel na kaplicę Agios Mamas w Sotirze. Zacznij od obejścia budynku i przed wejściem przeczytaj informację przy drzwiach.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Spójrz od bocznej ściany na kopułę nad zwartą kamienną budowlą. Jeśli kaplica jest otwarta, daj oczom przywyknąć do światła przed szukaniem malowideł."
       }
     }
   },
@@ -3945,7 +4017,8 @@
         "walk": "Use the signed chapel approach from Ayia Napa. Walk around the exterior and leave enough daylight for the return if you stay for sunset.",
         "transport": "Use the signed chapel approach from Ayia Napa. Walk around the exterior and leave enough daylight for the return if you stay for sunset.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Compare the uphill view of the chapel with the view back over Ayia Napa. Take the wider coast photograph from the approach while there is still daylight for the descent."
       },
       "zh": {
         "name": "圣埃皮法尼奥斯小教堂",
@@ -3955,7 +4028,8 @@
         "walk": "按路标从阿依纳帕前往教堂。先绕看外观，若留到日落，给返程留足天光。",
         "transport": "按路标从阿依纳帕前往教堂。先绕看外观，若留到日落，给返程留足天光。",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "先从坡下看教堂，再回头俯瞰阿依纳帕。想拍开阔海岸，从入口旁取景，并给下坡留够天光。"
       },
       "el": {
         "name": "Παρεκκλήσι Αγίου Επιφανίου",
@@ -3965,7 +4039,8 @@
         "walk": "Ακολούθησε τις πινακίδες από την Αγία Νάπα. Περπάτησε γύρω από τον ναό και κράτησε χρόνο με φως για την επιστροφή αν μείνεις για το ηλιοβασίλεμα.",
         "transport": "Ακολούθησε τις πινακίδες από την Αγία Νάπα. Περπάτησε γύρω από τον ναό και κράτησε χρόνο με φως για την επιστροφή αν μείνεις για το ηλιοβασίλεμα.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Σύγκρινε τη θέα του ναού στην ανηφόρα με τη θέα προς την Αγία Νάπα. Βγάλε την πανοραμική φωτογραφία από την πρόσβαση όσο έχει ακόμη φως για την κατάβαση."
       },
       "tr": {
         "name": "Agios Epiphanios Şapeli",
@@ -3975,7 +4050,8 @@
         "walk": "Ayia Napa’dan şapel tabelalarını izle. Dışını dolaş ve gün batımını beklersen dönüş için hava kararmadan zaman bırak.",
         "transport": "Ayia Napa’dan şapel tabelalarını izle. Dışını dolaş ve gün batımını beklersen dönüş için hava kararmadan zaman bırak.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Yokuştan şapele bak, sonra dönüp Ayia Napa’yı izle. İniş için hâlâ gün ışığı varken giriş yolundan geniş kıyı fotoğrafı çek."
       },
       "de": {
         "name": "Agios-Epiphanios-Kapelle",
@@ -3985,7 +4061,8 @@
         "walk": "Folge von Ayia Napa aus den Schildern zur Kapelle. Geh außen herum und plane für den Rückweg noch etwas Tageslicht ein, wenn du bis zum Sonnenuntergang bleibst.",
         "transport": "Folge von Ayia Napa aus den Schildern zur Kapelle. Geh außen herum und plane für den Rückweg noch etwas Tageslicht ein, wenn du bis zum Sonnenuntergang bleibst.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Vergleiche den Blick bergauf zur Kapelle mit dem Blick zurück über Ayia Napa. Mach die weite Küstenaufnahme am Zugang, solange für den Abstieg noch Licht bleibt."
       },
       "pl": {
         "name": "Kaplica Agios Epiphanios",
@@ -3995,7 +4072,8 @@
         "walk": "Podążaj za znakami z Ayia Napa. Obejdź kaplicę i zostaw sobie czas na powrót za dnia, jeśli czekasz na zachód słońca.",
         "transport": "Podążaj za znakami z Ayia Napa. Obejdź kaplicę i zostaw sobie czas na powrót za dnia, jeśli czekasz na zachód słońca.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Porównaj widok kaplicy z podejścia z panoramą Ayia Napa. Zrób szerokie zdjęcie wybrzeża, póki na zejście wystarcza światła."
       }
     },
     "mapUrl": "https://maps.app.goo.gl/kg2YeXbZfjh8sX4W6"
@@ -4035,7 +4113,8 @@
         "walk": "Head for the chapel east of Agia Thekla Beach. See the building from the upper path first and follow local notices around the lower rock.",
         "transport": "Head for the chapel east of Agia Thekla Beach. See the building from the upper path first and follow local notices around the lower rock.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "From the upper path, look for the change from the modern white chapel to the lower stonework around the catacomb. Keep to the marked approach on uneven rock."
       },
       "zh": {
         "name": "圣特克拉小教堂",
@@ -4045,7 +4124,8 @@
         "walk": "从圣特克拉海滩向东找教堂。先在上方步道看外观，到下方岩地时按现场指示行走。",
         "transport": "从圣特克拉海滩向东找教堂。先在上方步道看外观，到下方岩地时按现场指示行走。",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "从上方步道看白色教堂与地下墓穴附近较低的石砌遗迹。岩面不平，沿现场标示的通道走。"
       },
       "el": {
         "name": "Παρεκκλήσι Αγίας Θέκλας",
@@ -4055,7 +4135,8 @@
         "walk": "Κατευθύνσου ανατολικά της παραλίας Αγίας Θέκλας. Δες πρώτα το εξωτερικό από ψηλά και ακολούθησε τις επιτόπιες πινακίδες προς τα βράχια.",
         "transport": "Κατευθύνσου ανατολικά της παραλίας Αγίας Θέκλας. Δες πρώτα το εξωτερικό από ψηλά και ακολούθησε τις επιτόπιες πινακίδες προς τα βράχια.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Από το πάνω μονοπάτι δες τη διαφορά ανάμεσα στον λευκό ναό και την πέτρινη κατασκευή κοντά στην κατακόμβη. Μείνε στη σηματοδοτημένη πρόσβαση."
       },
       "tr": {
         "name": "Agia Thekla Şapeli",
@@ -4065,7 +4146,8 @@
         "walk": "Agia Thekla Plajı’nın doğusundaki şapele yönel. Önce yukarıdaki yoldan dışını gör, aşağıdaki kayalıklarda yerel işaretleri izle.",
         "transport": "Agia Thekla Plajı’nın doğusundaki şapele yönel. Önce yukarıdaki yoldan dışını gör, aşağıdaki kayalıklarda yerel işaretleri izle.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Üst yoldan beyaz şapel ile katakomp çevresindeki alçak taş duvarları karşılaştır. Düzensiz kayalarda işaretli yolu izle."
       },
       "de": {
         "name": "Agia-Thekla-Kapelle",
@@ -4075,7 +4157,8 @@
         "walk": "Geh zur Kapelle östlich des Strands Agia Thekla. Sieh dir den Bau zuerst vom oberen Weg an und beachte am unteren Fels die Hinweise vor Ort.",
         "transport": "Geh zur Kapelle östlich des Strands Agia Thekla. Sieh dir den Bau zuerst vom oberen Weg an und beachte am unteren Fels die Hinweise vor Ort.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Vergleiche vom oberen Weg die weiße Kapelle mit dem tieferen Mauerwerk an der Katakombe. Bleib auf dem markierten Zugang über den unebenen Fels."
       },
       "pl": {
         "name": "Kaplica Agia Thekla",
@@ -4085,7 +4168,8 @@
         "walk": "Kieruj się do kaplicy na wschód od plaży. Najpierw obejrzyj ją z górnej ścieżki i stosuj się do oznaczeń przy skałach.",
         "transport": "Kieruj się do kaplicy na wschód od plaży. Najpierw obejrzyj ją z górnej ścieżki i stosuj się do oznaczeń przy skałach.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Z górnej ścieżki porównaj białą kaplicę z niższymi kamiennymi pozostałościami przy katakumbie. Po nierównych skałach podążaj oznaczonym dojściem."
       }
     },
     "mapUrl": "https://maps.app.goo.gl/kZZPeDhjt6B9wFb97"
@@ -4125,7 +4209,8 @@
         "walk": "Navigate to the chapel in Pernera, Paralimni. Approach along the public waterfront path and leave the working quay clear.",
         "transport": "Navigate to the chapel in Pernera, Paralimni. Approach along the public waterfront path and leave the working quay clear.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Look back at the blue dome from the public side of the fishing shelter. This angle links the sailors’ chapel to the boats and leaves the working quay free."
       },
       "zh": {
         "name": "佩尔内拉圣尼古拉斯小教堂",
@@ -4135,7 +4220,8 @@
         "walk": "把导航设到帕拉利姆尼佩尔内拉的圣尼古拉斯小教堂。沿公共海滨步道靠近，给作业码头留出通道。",
         "transport": "把导航设到帕拉利姆尼佩尔内拉的圣尼古拉斯小教堂。沿公共海滨步道靠近，给作业码头留出通道。",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "从避风港的公共步道回望蓝穹顶。这个角度能把教堂和渔船一起拍下，也能给作业码头留出空间。"
       },
       "el": {
         "name": "Παρεκκλήσι Αγίου Νικολάου στην Περνέρα",
@@ -4145,7 +4231,8 @@
         "walk": "Βάλε προορισμό το παρεκκλήσι στην Περνέρα Παραλιμνίου. Ακολούθησε τον δημόσιο πεζόδρομο και κράτα την προβλήτα εργασίας ελεύθερη.",
         "transport": "Βάλε προορισμό το παρεκκλήσι στην Περνέρα Παραλιμνίου. Ακολούθησε τον δημόσιο πεζόδρομο και κράτα την προβλήτα εργασίας ελεύθερη.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Κοίτα τον μπλε τρούλο από τη δημόσια πλευρά του αλιευτικού καταφυγίου. Έτσι χωρούν μαζί ο ναός και τα σκάφη, με την προβλήτα εργασίας ελεύθερη."
       },
       "tr": {
         "name": "Pernera Agios Nikolaos Şapeli",
@@ -4155,7 +4242,8 @@
         "walk": "Hedefi Paralimni’nin Pernera bölgesindeki şapel olarak seç. Halka açık kıyı yolundan yaklaş ve çalışma iskelesini boş bırak.",
         "transport": "Hedefi Paralimni’nin Pernera bölgesindeki şapel olarak seç. Halka açık kıyı yolundan yaklaş ve çalışma iskelesini boş bırak.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Balıkçı barınağının halka açık tarafından mavi kubbeye bak. Bu açı şapeli teknelerle birlikte gösterir ve çalışma iskelesini boş bırakır."
       },
       "de": {
         "name": "Agios-Nikolaos-Kapelle in Pernera",
@@ -4165,7 +4253,8 @@
         "walk": "Navigiere zur Kapelle in Pernera bei Paralimni. Folge dem öffentlichen Uferweg und halte den Arbeitskai frei.",
         "transport": "Navigiere zur Kapelle in Pernera bei Paralimni. Folge dem öffentlichen Uferweg und halte den Arbeitskai frei.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Schau von der öffentlichen Seite des Fischerhafens auf die blaue Kuppel. So kommen Boote und Kapelle gemeinsam ins Bild, ohne den Arbeitskai zu blockieren."
       },
       "pl": {
         "name": "Kaplica Agios Nikolaos w Pernerze",
@@ -4175,7 +4264,8 @@
         "walk": "Ustaw cel na kaplicę w Pernerze koło Paralimni. Podejdź ścieżką publiczną i zostaw wolny dostęp do nabrzeża roboczego.",
         "transport": "Ustaw cel na kaplicę w Pernerze koło Paralimni. Podejdź ścieżką publiczną i zostaw wolny dostęp do nabrzeża roboczego.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Spójrz na niebieską kopułę z publicznej części przystani. Z tego miejsca uchwycisz kaplicę wraz z łodziami i zostawisz wolne nabrzeże robocze."
       }
     },
     "mapUrl": "https://maps.app.goo.gl/koev4KVoZi2yLfuo6"
@@ -4215,7 +4305,8 @@
         "walk": "Start at the church grounds in Sotira. See the exterior first, then follow the entrance notice for interior access.",
         "transport": "Start at the church grounds in Sotira. See the exterior first, then follow the entrance notice for interior access.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Begin with the arcade and stone walls. Inside, where access is open, look for how the pavement fragments and painted surfaces record different periods of the site."
       },
       "zh": {
         "name": "索蒂拉救主显圣容教堂",
@@ -4225,7 +4316,8 @@
         "walk": "从索蒂拉的教堂院区开始。先看外观，再按入口公告安排入内参观。",
         "transport": "从索蒂拉的教堂院区开始。先看外观，再按入口公告安排入内参观。",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "先看外廊拱券和石墙。开放入内时，再观察地面马赛克残片和墙上绘画，分辨它们记录的不同年代。"
       },
       "el": {
         "name": "Ναός Μεταμορφώσεως του Σωτήρος στη Σωτήρα",
@@ -4235,7 +4327,8 @@
         "walk": "Ξεκίνα στον περίβολο του ναού στη Σωτήρα. Δες πρώτα το εξωτερικό και ακολούθησε την ανακοίνωση της εισόδου για πρόσβαση στο εσωτερικό.",
         "transport": "Ξεκίνα στον περίβολο του ναού στη Σωτήρα. Δες πρώτα το εξωτερικό και ακολούθησε την ανακοίνωση της εισόδου για πρόσβαση στο εσωτερικό.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Ξεκίνα από τα τόξα και τους πέτρινους τοίχους. Όταν ο ναός είναι ανοιχτός, δες πώς τα θραύσματα του δαπέδου και οι τοιχογραφίες ανήκουν σε διαφορετικές εποχές."
       },
       "tr": {
         "name": "Sotira Başkalaşım Kilisesi",
@@ -4245,7 +4338,8 @@
         "walk": "Sotira’daki kilise avlusundan başla. Önce dışını gör, içeri girmek için kapıdaki duyuruyu izle.",
         "transport": "Sotira’daki kilise avlusundan başla. Önce dışını gör, içeri girmek için kapıdaki duyuruyu izle.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Önce kemerlere ve taş duvarlara bak. İçeriye giriş açıksa döşeme parçalarıyla duvar resimlerinin farklı dönemlere ait olduğuna dikkat et."
       },
       "de": {
         "name": "Verklärungskirche in Sotira",
@@ -4255,7 +4349,8 @@
         "walk": "Beginne am Kirchhof in Sotira. Sieh dir zuerst den Bau von außen an und beachte dann den Aushang am Eingang.",
         "transport": "Beginne am Kirchhof in Sotira. Sieh dir zuerst den Bau von außen an und beachte dann den Aushang am Eingang.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Beginne bei den Arkaden und den Steinwänden. Ist die Kirche offen, vergleiche die Bodenfragmente mit den Malereien aus verschiedenen Epochen."
       },
       "pl": {
         "name": "Kościół Przemienienia Pańskiego w Sotirze",
@@ -4265,7 +4360,8 @@
         "walk": "Zacznij na terenie kościoła w Sotirze. Najpierw obejrzyj budowlę od zewnątrz, a potem sprawdź informację przy wejściu.",
         "transport": "Zacznij na terenie kościoła w Sotirze. Najpierw obejrzyj budowlę od zewnątrz, a potem sprawdź informację przy wejściu.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Zacznij od arkad i kamiennych murów. Jeśli wnętrze jest otwarte, porównaj fragmenty posadzki z malowidłami z różnych okresów."
       }
     },
     "mapUrl": "https://maps.app.goo.gl/H4G6HiCLVFNTHdA49"
@@ -4306,7 +4402,8 @@
         "walk": "Navigate to Panagiotissa Chapel in Paralimni. Start outside and look for posted access or service times at the door.",
         "transport": "Navigate to Panagiotissa Chapel in Paralimni. Start outside and look for posted access or service times at the door.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Stand back from the entrance to compare the open porch with the small chapel behind it. Its early-20th-century fabric and the older finds belong to different phases of the site."
       },
       "zh": {
         "name": "帕纳约蒂萨小教堂",
@@ -4316,7 +4413,8 @@
         "walk": "导航至帕拉利姆尼的帕纳约蒂萨小教堂。先看外观，再留意门口张贴的开放或礼拜时间。",
         "transport": "导航至帕拉利姆尼的帕纳约蒂萨小教堂。先看外观，再留意门口张贴的开放或礼拜时间。",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "从入口退几步，对照前方开放式门廊与后方的小教堂。20 世纪初的建筑与修缮中发现的早期遗存属于不同阶段。"
       },
       "el": {
         "name": "Παρεκκλήσι Παναγιώτισσας",
@@ -4326,7 +4424,8 @@
         "walk": "Βάλε προορισμό την Παναγιώτισσα στο Παραλίμνι. Ξεκίνα από το εξωτερικό και δες στην πόρτα το ωράριο ή τις ώρες λειτουργίας.",
         "transport": "Βάλε προορισμό την Παναγιώτισσα στο Παραλίμνι. Ξεκίνα από το εξωτερικό και δες στην πόρτα το ωράριο ή τις ώρες λειτουργίας.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Κάνε λίγα βήματα πίσω και σύγκρινε την ανοιχτή στοά με τον μικρό ναό πίσω της. Ο ναός του 20ού αιώνα και τα παλαιότερα ευρήματα ανήκουν σε διαφορετικές φάσεις."
       },
       "tr": {
         "name": "Panagiotissa Şapeli",
@@ -4336,7 +4435,8 @@
         "walk": "Paralimni’deki Panagiotissa Şapeli’ne git. Önce dışını gör, sonra kapıdaki ziyaret veya ayin saatlerine bak.",
         "transport": "Paralimni’deki Panagiotissa Şapeli’ne git. Önce dışını gör, sonra kapıdaki ziyaret veya ayin saatlerine bak.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Girişten geri çekilip açık sundurmayla arkasındaki küçük şapeli karşılaştır. 20. yüzyıl başındaki yapı ve daha eski buluntular farklı evrelere aittir."
       },
       "de": {
         "name": "Panagiotissa-Kapelle",
@@ -4346,7 +4446,8 @@
         "walk": "Navigiere zur Panagiotissa-Kapelle in Paralimni. Beginne draußen und sieh an der Tür nach Besuchs- oder Gottesdienstzeiten.",
         "transport": "Navigiere zur Panagiotissa-Kapelle in Paralimni. Beginne draußen und sieh an der Tür nach Besuchs- oder Gottesdienstzeiten.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Tritt am Eingang zurück und vergleiche die offene Vorhalle mit der kleinen Kapelle dahinter. Der Bau vom frühen 20. Jahrhundert und die älteren Funde gehören zu unterschiedlichen Phasen."
       },
       "pl": {
         "name": "Kaplica Panagiotissa",
@@ -4356,7 +4457,8 @@
         "walk": "Ustaw cel na kaplicę Panagiotissa w Paralimni. Zacznij od zewnątrz i odczytaj przy drzwiach godziny wejścia lub nabożeństw.",
         "transport": "Ustaw cel na kaplicę Panagiotissa w Paralimni. Zacznij od zewnątrz i odczytaj przy drzwiach godziny wejścia lub nabożeństw.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Cofnij się od wejścia i porównaj otwarty ganek z małą kaplicą za nim. Budynek z początku XX wieku i starsze znaleziska należą do różnych etapów."
       }
     },
     "mapUrl": "https://maps.app.goo.gl/L9pA3QgG23opFqzT6"
@@ -4396,7 +4498,8 @@
         "walk": "Navigate to Saint George Square and use the entrance of the old church. Check the door notice and keep the doorway clear during services.",
         "transport": "Navigate to Saint George Square and use the entrance of the old church. Check the door notice and keep the doorway clear during services.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "From the square, line up the old church’s arcade and bell tower in one view. If the doors are open, look for the carved wooden screen and the icons of Saint George."
       },
       "zh": {
         "name": "帕拉利姆尼圣乔治老教堂",
@@ -4406,7 +4509,8 @@
         "walk": "导航至圣乔治广场，走老教堂的入口。先看门口公告，礼拜期间给信众留出通道。",
         "transport": "导航至圣乔治广场，走老教堂的入口。先看门口公告，礼拜期间给信众留出通道。",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "在广场上找一个角度，把老教堂的拱廊和钟楼收在同一个画面。开放时入内留意雕刻木制圣像屏和圣乔治圣像。"
       },
       "el": {
         "name": "Παλαιός Ναός Αγίου Γεωργίου Παραλιμνίου",
@@ -4416,7 +4520,8 @@
         "walk": "Πήγαινε στην πλατεία Αγίου Γεωργίου και χρησιμοποίησε την είσοδο του παλαιού ναού. Δες την ανακοίνωση στην πόρτα και άφησε ελεύθερη τη δίοδο κατά τη λειτουργία.",
         "transport": "Πήγαινε στην πλατεία Αγίου Γεωργίου και χρησιμοποίησε την είσοδο του παλαιού ναού. Δες την ανακοίνωση στην πόρτα και άφησε ελεύθερη τη δίοδο κατά τη λειτουργία.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Από την πλατεία βάλε στο ίδιο κάδρο τη στοά και το καμπαναριό του παλαιού ναού. Αν είναι ανοιχτά, δες το ξυλόγλυπτο τέμπλο και τις εικόνες του Αγίου Γεωργίου."
       },
       "tr": {
         "name": "Paralimni Eski Aziz Georgios Kilisesi",
@@ -4426,7 +4531,8 @@
         "walk": "Aziz Georgios Meydanı’na git ve eski kilisenin girişini kullan. Kapıdaki duyuruya bakıp ayin sırasında geçişi açık bırak.",
         "transport": "Aziz Georgios Meydanı’na git ve eski kilisenin girişini kullan. Kapıdaki duyuruya bakıp ayin sırasında geçişi açık bırak.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Meydandan eski kilisenin kemerlerini ve çan kulesini aynı kareye al. Kapılar açıksa oyma ahşap ikonostasise ve Aziz Georgios ikonalarına bak."
       },
       "de": {
         "name": "Alte Georgskirche in Paralimni",
@@ -4436,7 +4542,8 @@
         "walk": "Navigiere zum Georgsplatz und nimm den Eingang der alten Kirche. Beachte den Aushang und halte während des Gottesdienstes den Zugang frei.",
         "transport": "Navigiere zum Georgsplatz und nimm den Eingang der alten Kirche. Beachte den Aushang und halte während des Gottesdienstes den Zugang frei.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Fasse vom Platz aus Arkaden und Glockenturm der alten Kirche in einem Bild zusammen. Bei offenen Türen achte auf die geschnitzte Ikonostase und die Georgsikonen."
       },
       "pl": {
         "name": "Stary kościół św. Jerzego w Paralimni",
@@ -4446,7 +4553,8 @@
         "walk": "Ustaw cel na plac św. Jerzego i skorzystaj z wejścia do starego kościoła. Sprawdź informację na drzwiach i zostaw przejście podczas nabożeństw.",
         "transport": "Ustaw cel na plac św. Jerzego i skorzystaj z wejścia do starego kościoła. Sprawdź informację na drzwiach i zostaw przejście podczas nabożeństw.",
         "hours": "",
-        "fee": ""
+        "fee": "",
+        "observation": "Z placu uchwyć arkady i dzwonnicę starego kościoła w jednym kadrze. Gdy drzwi są otwarte, zwróć uwagę na rzeźbiony ikonostas i ikony św. Jerzego."
       }
     },
     "mapUrl": "https://maps.app.goo.gl/Z7QAA6zW6AwHk8aa7"

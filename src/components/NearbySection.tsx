@@ -1,6 +1,16 @@
 import { useTranslations, useMessages, useLocale } from 'next-intl';
 
 import labels from '@/data/nearby-labels.json';
+import { path, places } from '@/data/nearby';
+
+const featured = [
+  'nisia-beach',
+  'ayia-napa-marina',
+  'cyherbia-botanical-park',
+  'musan-underwater-museum',
+  'famagusta-cultural-centre',
+  'old-agios-georgios-church-paralimni',
+].flatMap(slug => places.filter(place => place.slug === slug));
 
 export default function NearbySection() {
   const locale = useLocale() as keyof typeof labels;
@@ -60,6 +70,15 @@ export default function NearbySection() {
             </div>
           ))}
         </div>
+        <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {featured.map(place => (
+            <li key={place.slug}>
+              <a className="block rounded-xl border border-[var(--border-color)] px-4 py-3 font-semibold underline underline-offset-4" href={path(locale, place.slug)}>
+                {place.text[locale].name}
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

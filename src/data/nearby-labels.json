@@ -98,7 +98,12 @@
     "marina": "Marina",
     "underwater": "Underwater museum",
     "aquarium": "Aquarium",
-    "waterpark": "Water park"
+    "waterpark": "Water park",
+    "aboutPlace": "About {name}",
+    "q9": "What details should I look for?",
+    "exactMap": "Open the exact map pin",
+    "authoritySentence": "The local authority for this site is {manager}.",
+    "managementSentence": "This site is managed by {manager}."
   },
   "zh": {
     "index": "卡沃格雷科角周边游览",
@@ -199,7 +204,12 @@
     "marina": "游艇码头",
     "underwater": "水下博物馆",
     "aquarium": "水族馆",
-    "waterpark": "水上乐园"
+    "waterpark": "水上乐园",
+    "aboutPlace": "关于{name}",
+    "q9": "现场有哪些细节值得留意？",
+    "exactMap": "打开已核对的地图标记",
+    "authoritySentence": "景点所在辖区由{manager}负责。",
+    "managementSentence": "景点由{manager}管理。"
   },
   "el": {
     "index": "Αξιοθέατα γύρω από το Κάβο Γκρέκο",
@@ -300,7 +310,12 @@
     "marina": "Μαρίνα",
     "underwater": "Υποβρύχιο μουσείο",
     "aquarium": "Ενυδρείο",
-    "waterpark": "Υδάτινο πάρκο"
+    "waterpark": "Υδάτινο πάρκο",
+    "aboutPlace": "Σχετικά με: {name}",
+    "q9": "Ποιες λεπτομέρειες αξίζει να προσέξω;",
+    "exactMap": "Άνοιξε το ακριβές σημείο στον χάρτη",
+    "authoritySentence": "Αρμόδια τοπική αρχή είναι ο φορέας {manager}.",
+    "managementSentence": "Τη διαχείριση του χώρου έχει ο φορέας {manager}."
   },
   "tr": {
     "index": "Cape Greco çevresinde gezilecek yerler",
@@ -401,7 +416,12 @@
     "marina": "Yat limanı",
     "underwater": "Su altı müzesi",
     "aquarium": "Akvaryum",
-    "waterpark": "Su parkı"
+    "waterpark": "Su parkı",
+    "aboutPlace": "{name} hakkında",
+    "q9": "Hangi ayrıntılara dikkat etmeliyim?",
+    "exactMap": "Haritada doğrulanmış konumu aç",
+    "authoritySentence": "Alan, {manager} yerel idaresinin yetki bölgesindedir.",
+    "managementSentence": "Alanı {manager} yönetir."
   },
   "de": {
     "index": "Ausflugsziele rund um Cape Greco",
@@ -502,7 +522,12 @@
     "marina": "Jachthafen",
     "underwater": "Unterwassermuseum",
     "aquarium": "Aquarium",
-    "waterpark": "Wasserpark"
+    "waterpark": "Wasserpark",
+    "aboutPlace": "Über {name}",
+    "q9": "Auf welche Details sollte ich achten?",
+    "exactMap": "Genauen Kartenpunkt öffnen",
+    "authoritySentence": "Für den Standort ist die örtliche Behörde {manager} zuständig.",
+    "managementSentence": "Die Anlage wird von {manager} betreut."
   },
   "pl": {
     "index": "Atrakcje wokół Cape Greco",
@@ -603,6 +628,11 @@
     "marina": "Marina",
     "underwater": "Muzeum podwodne",
     "aquarium": "Akwarium",
-    "waterpark": "Park wodny"
+    "waterpark": "Park wodny",
+    "aboutPlace": "O miejscu: {name}",
+    "q9": "Na jakie szczegóły warto zwrócić uwagę?",
+    "exactMap": "Otwórz dokładny punkt na mapie",
+    "authoritySentence": "Właściwym organem lokalnym jest {manager}.",
+    "managementSentence": "Obiektem zarządza {manager}."
   }
 }
