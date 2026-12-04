@@ -84,7 +84,7 @@ export default async function GuidePage({ params }: Props) {
     [text.siteName, <span key="map-name" lang="en">{place.query}</span>],
     [text.category, kind],
     [text.area, area],
-    [text.address, <span lang="en">{areaAddress}</span>],
+    [text.address, <span key="address" lang="en">{areaAddress}</span>],
     [management, manager],
     [text.hours, hours],
     [text.fee, fee],
