@@ -58,9 +58,10 @@ export function metadata(locale: Locale, title: string, description: string, pla
 
 export function maps(place: Place) {
   const query = encodeURIComponent(place.query);
+  const destination = place.trailhead.length === 2 ? encodeURIComponent(place.trailhead.join(',')) : query;
   return {
     place: `https://www.google.com/maps/search/?api=1&query=${query}`,
-    directions: `https://www.google.com/maps/dir/?api=1&destination=${query}`,
+    directions: `https://www.google.com/maps/dir/?api=1&destination=${destination}`,
   };
 }
 

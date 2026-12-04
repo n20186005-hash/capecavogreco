@@ -48,7 +48,7 @@ export default async function GuidePage({ params }: Props) {
   const related = place.related.flatMap(slug => places.filter(record => record.slug === slug));
   const kind = text[place.kind as Label];
   const area = text[place.area as Label];
-  const areaAddress = place.address || area;
+  const areaAddress = place.address || place.region;
   const manager = text[place.manager as Label];
   const management = place.localAuthority ? text.authority : text.management;
   const route = access(place, locale);
@@ -99,14 +99,24 @@ export default async function GuidePage({ params }: Props) {
     '@type': 'TouristAttraction',
     '@id': url + '#attraction',
     url, name, description: body, image: base + place.image, hasMap: map.place,
-    address: { '@type': 'PostalAddress', addressLocality: place.region, addressCountry: 'CY', ...(place.address ? { streetAddress: place.address } : {}) },
+    address: { '@type': 'PostalAddress', addressLocality: place.region, addressCountry: 'CY', ...(place.address && place.address !== place.region ? { streetAddress: place.address } : {}) },
     ...(place.coordinates.length === 2 ? { geo: { '@type': 'GeoCoordinates', latitude: place.coordinates[0], longitude: place.coordinates[1] } } : {}),
+  };
+  const breadcrumbs = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Cape Cavo Greco', item: `${base}/${locale}` },
+      { '@type': 'ListItem', position: 2, name: text.index, item: base + path(locale) },
+      { '@type': 'ListItem', position: 3, name, item: url },
+    ],
   };
   return (
     <>
       <Header />
       <main>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs).replace(/</g, '\\u003c') }} />
         <div className="relative isolate bg-slate-900 px-6 pt-28 pb-16 text-white">
           <img src={place.image} alt={name} className="absolute inset-0 -z-20 h-full w-full object-cover" fetchPriority="high" />
           <div className="absolute inset-0 -z-10 bg-slate-950/70" />
