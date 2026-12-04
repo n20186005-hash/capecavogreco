@@ -49,7 +49,7 @@ export default async function GuidePage({ params }: Props) {
   const kind = text[place.kind as Label];
   const area = text[place.area as Label];
   const areaAddress = place.address || place.region;
-  const manager = text[place.manager as Label];
+  const manager = text[place.manager as Label] || place.manager;
   const management = place.localAuthority ? text.authority : text.management;
   const route = access(place, locale);
   const beach = place.kind === 'beach';

@@ -1961,7 +1961,8 @@
     "image": "/nearby/agia-thekla-beach.webp",
     "related": [
       "makronissos-beach",
-      "makronissos-tombs"
+      "makronissos-tombs",
+      "ayia-napa-marina"
     ],
     "text": {
       "en": {
@@ -2774,7 +2775,9 @@
     "image": "/nearby/deryneia-folk-museum.webp",
     "related": [
       "skoutarospilioi-beach",
-      "kapparis-beach"
+      "kapparis-beach",
+      "cyherbia-botanical-park",
+      "hadjigiorkis-flourmill-museum"
     ],
     "text": {
       "en": {
@@ -3097,6 +3100,264 @@
         "walk": "Z portu w Ayia Napa idź na zachód ścieżką dla pieszych. Zatrzymaj się przy wejściu na plażę, a potem rusz w stronę Vathia Gonia.",
         "hours": "",
         "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "ayia-napa-marina",
+    "area": "west",
+    "kind": "marina",
+    "region": "Agia Thekla, Ayia Napa",
+    "manager": "Ayia Napa Marina",
+    "localAuthority": false,
+    "query": "Ayia Napa Marina Agia Thekla, Ayia Napa Cyprus",
+    "coordinates": [],
+    "trailhead": [],
+    "address": "Agia Thekla Road, Ayia Napa",
+    "source": "https://marinaayianapa.com/commercial-village/shopping-center/",
+    "photoSource": "https://marinaayianapa.com/wp-content/uploads/2025/11/DJI_0218-HDR-2-3-1536x1023.jpg",
+    "image": "/nearby/ayia-napa-marina.webp",
+    "related": [
+      "agia-thekla-beach",
+      "makronissos-beach"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "Ayia Napa Marina",
+        "tagline": "A waterfront walk around the yacht basin",
+        "body": "Follow the public promenade around the curved basin. From the public side, frame the rows of masts against the curve of the waterfront.",
+        "context": "The Commercial Village brings shops and places to eat to the edge of the yacht basin. Start here for a shore-side walk before continuing toward the beaches west of town.",
+        "walk": "Set directions to Ayia Napa Marina on Agia Thekla Road. At the marina, look for the Commercial Village and follow the pedestrian waterfront back toward the shops.",
+        "hours": "Check visiting times with the venue before leaving.",
+        "fee": "Public promenade access is free.",
+        "transport": "Set directions to Ayia Napa Marina on Agia Thekla Road."
+      },
+      "zh": {
+        "name": "阿依纳帕游艇码头",
+        "tagline": "沿弧形港池散步看帆船",
+        "body": "从公共海滨步道沿港池绕行。站在岸上，把成排桅杆和弧形岸线一起收入画面。",
+        "context": "商业村就在游艇港池边，步道旁有商店和餐饮。适合逛完码头再接着去镇西的海滩。",
+        "walk": "导航设为圣特克拉路上的阿依纳帕游艇码头。到达后找商业村，从公共步道沿水边走，再回到商店一侧。",
+        "hours": "出发前向场馆查询开放时间。",
+        "fee": "公共海滨步道免费通行。",
+        "transport": "导航设为圣特克拉路上的阿依纳帕游艇码头。"
+      },
+      "el": {
+        "name": "Μαρίνα Αγίας Νάπας",
+        "tagline": "Περίπατος γύρω από τη λεκάνη των σκαφών",
+        "body": "Ακολούθησε τον δημόσιο παραλιακό πεζόδρομο γύρω από την καμπύλη της μαρίνας. Από τη στεριά βάλε στο ίδιο κάδρο τα κατάρτια και την καμπύλη της προκυμαίας.",
+        "context": "Στο Commercial Village, τα καταστήματα και οι χώροι εστίασης βρίσκονται δίπλα στα σκάφη. Ξεκίνα με έναν περίπατο εδώ και συνέχισε στις παραλίες δυτικά της πόλης.",
+        "walk": "Βάλε προορισμό τη μαρίνα στην οδό Αγίας Θέκλας. Βρες το Commercial Village και ακολούθησε τον πεζόδρομο κατά μήκος του νερού προς τα καταστήματα.",
+        "hours": "Ρώτησε τον χώρο για το ωράριο πριν ξεκινήσεις.",
+        "fee": "Η πρόσβαση στον δημόσιο πεζόδρομο είναι δωρεάν.",
+        "transport": "Βάλε προορισμό τη μαρίνα στην οδό Αγίας Θέκλας."
+      },
+      "tr": {
+        "name": "Ayia Napa Marinası",
+        "tagline": "Yat havzasının çevresinde sahil yürüyüşü",
+        "body": "Kavisli yat havzasının çevresindeki halka açık yaya yolunu izle. Kıyıdan direk sıralarını kıvrımlı rıhtımla aynı kareye al.",
+        "context": "Commercial Village, yatların hemen yanında dükkânlar ve yemek molası için seçenekler sunar. Kıyıda yürüdükten sonra kasabanın batısındaki plajlara devam edebilirsin.",
+        "walk": "Rotayı Agia Thekla Yolu üzerindeki Ayia Napa Marinası'na ayarla. Commercial Village tabelalarını izle ve kıyı yolundan dükkânlara dön.",
+        "hours": "Yola çıkmadan ziyaret saatlerini işletmeye sor.",
+        "fee": "Halka açık sahil yoluna giriş ücretsiz.",
+        "transport": "Rotayı Agia Thekla Yolu üzerindeki Ayia Napa Marinası'na ayarla."
+      },
+      "de": {
+        "name": "Marina Ayia Napa",
+        "tagline": "Uferspaziergang um das Jachtbecken",
+        "body": "Folge der öffentlichen Promenade um das geschwungene Hafenbecken. Vom öffentlich zugänglichen Ufer aus passen die Masten und der Bogen der Promenade gemeinsam ins Bild.",
+        "context": "Das Commercial Village liegt direkt am Jachtbecken und bietet Geschäfte und Lokale. Geh erst am Wasser entlang und dann weiter zu den Stränden westlich der Stadt.",
+        "walk": "Navigiere zur Marina an der Agia Thekla Road. Suche das Commercial Village und folge der Uferpromenade zurück zu den Geschäften.",
+        "hours": "Erfrage vor der Abfahrt die Besuchszeiten beim Betreiber.",
+        "fee": "Die öffentliche Promenade ist kostenfrei zugänglich.",
+        "transport": "Navigiere zur Marina an der Agia Thekla Road."
+      },
+      "pl": {
+        "name": "Marina w Ayia Napa",
+        "tagline": "Spacer wokół basenu jachtowego",
+        "body": "Idź publiczną promenadą wokół łuku basenu. Od strony lądu sfotografuj rzędy masztów na tle zakrzywionego nabrzeża.",
+        "context": "Sklepy i lokale Commercial Village stoją tuż przy basenie jachtowym. Po spacerze przy wodzie wybierz się na plaże na zachód od miasta.",
+        "walk": "Ustaw nawigację na marinę przy Agia Thekla Road. Znajdź Commercial Village i idź wzdłuż wody w stronę sklepów.",
+        "hours": "Przed wyjazdem zapytaj obiekt o godziny zwiedzania.",
+        "fee": "Wstęp na publiczną promenadę jest bezpłatny.",
+        "transport": "Ustaw nawigację na marinę przy Agia Thekla Road."
+      }
+    }
+  },
+  {
+    "slug": "cyherbia-botanical-park",
+    "area": "inland",
+    "kind": "park",
+    "region": "Avgorou",
+    "manager": "CyHerbia Botanical Park Limited",
+    "localAuthority": false,
+    "query": "CyHerbia Botanical Park & Maze Avgorou Cyprus",
+    "coordinates": [],
+    "trailhead": [],
+    "address": "101 Levanta Street, 5510 Avgorou",
+    "source": "https://www.cyherbia.com/about-us/contact-us/",
+    "photoSource": "https://www.cyherbia.com/wp-content/uploads/2026/07/woodland-aerial-e1783602487913.jpg",
+    "image": "/nearby/cyherbia-botanical-park.webp",
+    "related": [
+      "deryneia-folk-museum",
+      "agia-thekla-beach"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "+357 99 915443",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "CyHerbia Botanical Park & Maze",
+        "tagline": "Herb gardens, a hedge maze and a woodland walk",
+        "body": "Start in the herb gardens, then take on the hedge maze. Photograph the paths between the garden beds from a junction without blocking the path.",
+        "context": "The park has separate herb gardens, a hedge maze and a woodland planted in the outline of Cyprus. The lavender meditation garden has especially narrow paths.",
+        "walk": "Use the CyHerbia entrance off E311. By bus, get off at Soinikismos Avgorou and follow directions for about 1 km on foot. Buy tickets at the entrance.",
+        "hours": "Tue–Sun 09:00–17:00. Last ticket at 16:00. Closed Mondays.",
+        "fee": "General admission: €6 ages 13+, €4 ages 5–12, free ages 0–4.",
+        "transport": "Use the CyHerbia entrance off E311. By bus, get off at Soinikismos Avgorou and follow directions for about 1 km on foot. Buy tickets at the entrance."
+      },
+      "zh": {
+        "name": "塞赫比亚植物园与迷宫",
+        "tagline": "逛香草园、树篱迷宫与林地",
+        "body": "从香草园开始，再去走树篱迷宫。想拍畦间小径，可以站在岔口一侧取景，给过路的人留出空间。",
+        "context": "园内有独立的香草花园、树篱迷宫，以及按塞浦路斯岛轮廓种植的林地。薰衣草冥想园的小径尤其窄。",
+        "walk": "从 E311 公路转进塞赫比亚入口。乘公交可在 Soinikismos Avgorou 下车，按导航步行约 1 公里，到入口购票。",
+        "hours": "周二至周日 09:00–17:00，16:00 停止售票，周一休园。",
+        "fee": "普通门票：13 岁及以上 €6，5–12 岁 €4，0–4 岁免费。",
+        "transport": "从 E311 公路转进塞赫比亚入口。乘公交可在 Soinikismos Avgorou 下车，按导航步行约 1 公里，到入口购票。"
+      },
+      "el": {
+        "name": "Βοτανικό Πάρκο CyHerbia και λαβύρινθος",
+        "tagline": "Κήποι βοτάνων, λαβύρινθος και δασικός περίπατος",
+        "body": "Ξεκίνα στους κήπους βοτάνων και μετά μπες στον λαβύρινθο. Φωτογράφισε τα μονοπάτια ανάμεσα στα παρτέρια από μια διασταύρωση, αφήνοντας χώρο στους περαστικούς.",
+        "context": "Το πάρκο έχει κήπους βοτάνων, λαβύρινθο από φυτικούς φράχτες και δασάκι φυτεμένο στο περίγραμμα της Κύπρου. Τα μονοπάτια στον κήπο λεβάντας είναι ιδιαίτερα στενά.",
+        "walk": "Μπες από την είσοδο του CyHerbia δίπλα στην E311. Με λεωφορείο, κατέβα στη στάση Soinikismos Avgorou και περπάτησε περίπου 1 χλμ. Αγόρασε εισιτήριο στην είσοδο.",
+        "hours": "Τρίτη–Κυριακή 09:00–17:00. Τελευταίο εισιτήριο στις 16:00. Κλειστά τη Δευτέρα.",
+        "fee": "Γενική είσοδος: €6 από 13 ετών, €4 για 5–12 ετών, δωρεάν έως 4 ετών.",
+        "transport": "Μπες από την είσοδο του CyHerbia δίπλα στην E311. Με λεωφορείο, κατέβα στη στάση Soinikismos Avgorou και περπάτησε περίπου 1 χλμ. Αγόρασε εισιτήριο στην είσοδο."
+      },
+      "tr": {
+        "name": "CyHerbia Botanik Parkı ve Labirenti",
+        "tagline": "Şifalı bitki bahçeleri, çit labirenti ve koru",
+        "body": "Önce bitki bahçelerini dolaş, ardından çit labirentine gir. Yolu kapatmadan bir kavşaktan bahçe tarhlarının arasındaki patikaları fotoğrafla.",
+        "context": "Parkta ayrı bitki bahçeleri, çit labirenti ve Kıbrıs'ın dış hatlarına göre dikilmiş bir koru var. Lavanta meditasyon bahçesinin patikaları özellikle dar.",
+        "walk": "E311 üzerinden CyHerbia girişine ulaş. Otobüsle Soinikismos Avgorou durağında inip yaklaşık 1 km yürü. Bileti girişte al.",
+        "hours": "Salı–Pazar 09.00–17.00. Son bilet 16.00’da. Pazartesi kapalı.",
+        "fee": "Genel giriş: 13 yaş ve üzeri €6, 5–12 yaş €4, 0–4 yaş ücretsiz.",
+        "transport": "E311 üzerinden CyHerbia girişine ulaş. Otobüsle Soinikismos Avgorou durağında inip yaklaşık 1 km yürü. Bileti girişte al."
+      },
+      "de": {
+        "name": "CyHerbia-Botanikpark mit Labyrinth",
+        "tagline": "Kräutergärten, Heckenlabyrinth und Waldspaziergang",
+        "body": "Beginne in den Kräutergärten und geh dann ins Heckenlabyrinth. Fotografiere die Wege zwischen den Beeten von einer Kreuzung aus und halte den Durchgang frei.",
+        "context": "Neben den Kräutergärten und dem Heckenlabyrinth gibt es ein Wäldchen in Form der Insel Zypern. Die Wege im Lavendel-Meditationsgarten sind besonders schmal.",
+        "walk": "Nimm die Zufahrt von der E311. Mit dem Bus steigst du bei Soinikismos Avgorou aus und gehst etwa 1 km zu Fuß. Kauf das Ticket am Eingang.",
+        "hours": "Di–So 09:00–17:00. Letzter Ticketverkauf um 16:00 Uhr. Montags geschlossen.",
+        "fee": "Regulärer Eintritt: ab 13 Jahren 6 €, 5–12 Jahre 4 €, bis 4 Jahre frei.",
+        "transport": "Nimm die Zufahrt von der E311. Mit dem Bus steigst du bei Soinikismos Avgorou aus und gehst etwa 1 km zu Fuß. Kauf das Ticket am Eingang."
+      },
+      "pl": {
+        "name": "Park Botaniczny CyHerbia i labirynt",
+        "tagline": "Ogrody ziołowe, labirynt i spacer po lesie",
+        "body": "Zacznij w ogrodach ziołowych, a potem przejdź do labiryntu. Sfotografuj ścieżki między grządkami z rozwidlenia, zostawiając wolne przejście.",
+        "context": "Oprócz ogrodów i labiryntu z żywopłotu jest tu zagajnik obsadzony w kształcie Cypru. Ścieżki w lawendowym ogrodzie medytacyjnym są wyjątkowo wąskie.",
+        "walk": "Wjedź od drogi E311. Jadąc autobusem, wysiądź na Soinikismos Avgorou i przejdź około 1 km pieszo. Bilet kupisz przy wejściu.",
+        "hours": "Wt.–niedz. 09:00–17:00. Ostatni bilet o 16:00. W poniedziałki nieczynne.",
+        "fee": "Bilet zwykły: 6 € od 13 lat, 4 € dla dzieci w wieku 5–12 lat, do 4 lat wstęp wolny.",
+        "transport": "Wjedź od drogi E311. Jadąc autobusem, wysiądź na Soinikismos Avgorou i przejdź około 1 km pieszo. Bilet kupisz przy wejściu."
+      }
+    }
+  },
+  {
+    "slug": "hadjigiorkis-flourmill-museum",
+    "area": "inland",
+    "kind": "museum",
+    "region": "Frenaros",
+    "manager": "Cyprus Millers by Hadjigiorkis",
+    "localAuthority": false,
+    "query": "Hadjigiorkis Flourmill Museum Frenaros Cyprus",
+    "coordinates": [],
+    "trailhead": [],
+    "address": "Frenaros",
+    "source": "https://www.cyprusmillers.com/museum",
+    "photoSource": "https://static.wixstatic.com/media/300d34_a0abcb18163847449c07aba850b27af4~mv2.jpg",
+    "image": "/nearby/hadjigiorkis-flourmill-museum.webp",
+    "related": [
+      "deryneia-folk-museum",
+      "cyherbia-botanical-park"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "Hadjigiorkis Flourmill Museum",
+        "tagline": "Follow wheat from millstone to bread",
+        "body": "Look for the hand mills and the stone mill used by the Hadjigiorkis family in the 1940s. When photography is permitted, frame the working surface and handle together to show how grain was ground.",
+        "context": "Cyprus Millers opened the museum to explain how Cypriot wheat is grown, ground and turned into bread. The handling activities connect the old tools to the process of making sourdough.",
+        "walk": "Navigate to the Hadjigiorkis Flourmill Museum in Frenaros. Contact the museum before setting off for admission and workshop times, then follow the displays from wheat to milling and bread.",
+        "hours": "Check visiting times with the venue before leaving.",
+        "fee": "",
+        "transport": "Navigate to the Hadjigiorkis Flourmill Museum in Frenaros."
+      },
+      "zh": {
+        "name": "哈吉约尔基斯面粉厂博物馆",
+        "tagline": "从麦粒、石磨看到面包",
+        "body": "进馆找找手磨，以及哈吉约尔基斯家族在 1940 年代使用的石磨。馆内允许拍照时，把磨面和手柄拍进同一张照片，能看清麦粒怎样磨成粉。",
+        "context": "博物馆由 Cyprus Millers 创办，沿着种麦、磨粉和烤面包的顺序讲塞浦路斯饮食史。动手活动把旧工具与酸种面包做法连在一起。",
+        "walk": "导航搜索弗雷纳罗斯的哈吉约尔基斯面粉厂博物馆。出发前联系馆方了解入场和工作坊时间，入馆后按麦粒、研磨、面包的顺序看展。",
+        "hours": "出发前向场馆查询开放时间。",
+        "fee": "",
+        "transport": "导航搜索弗雷纳罗斯的哈吉约尔基斯面粉厂博物馆。"
+      },
+      "el": {
+        "name": "Μουσείο Αλευρόμυλου Χατζηγιώρκη",
+        "tagline": "Από το σιτάρι στη μυλόπετρα και στο ψωμί",
+        "body": "Αναζήτησε τους χειρόμυλους και τον πετρόμυλο που χρησιμοποίησε η οικογένεια Χατζηγιώρκη τη δεκαετία του 1940. Αν επιτρέπεται η φωτογράφιση, βάλε στο ίδιο κάδρο την επιφάνεια και τη λαβή του μύλου.",
+        "context": "Η Cyprus Millers δημιούργησε το μουσείο για να παρουσιάσει την καλλιέργεια του σιταριού, το άλεσμα και το ψήσιμο του ψωμιού στην Κύπρο. Οι δραστηριότητες συνδέουν τα παλιά εργαλεία με το προζυμένιο ψωμί.",
+        "walk": "Βάλε προορισμό το μουσείο στο Φρέναρος. Ρώτησε το μουσείο για την είσοδο και τις ώρες των εργαστηρίων πριν ξεκινήσεις, έπειτα δες τα εκθέματα από τον κόκκο ως το ψωμί.",
+        "hours": "Ρώτησε τον χώρο για το ωράριο πριν ξεκινήσεις.",
+        "fee": "",
+        "transport": "Βάλε προορισμό το μουσείο στο Φρέναρος."
+      },
+      "tr": {
+        "name": "Hadjigiorkis Un Değirmeni Müzesi",
+        "tagline": "Buğdaydan değirmen taşına ve ekmeğe",
+        "body": "El değirmenlerini ve Hadjigiorkis ailesinin 1940'larda kullandığı taş değirmeni bul. Fotoğraf çekimine izin veriliyorsa öğütme yüzeyiyle kolu aynı kareye al.",
+        "context": "Cyprus Millers müzeyi Kıbrıs'ta buğdayın nasıl yetiştirilip öğütüldüğünü ve ekmeğe dönüştüğünü anlatmak için kurdu. Uygulamalı etkinlikler eski aletlerle ekşi mayalı ekmek yapımını bir araya getiriyor.",
+        "walk": "Frenaros'taki Hadjigiorkis Un Değirmeni Müzesi'ne navigasyon aç. Yola çıkmadan giriş ve atölye saatlerini müzeye sor, ardından buğdaydan una ve ekmeğe uzanan sergiyi izle.",
+        "hours": "Yola çıkmadan ziyaret saatlerini işletmeye sor.",
+        "fee": "",
+        "transport": "Frenaros'taki Hadjigiorkis Un Değirmeni Müzesi'ne navigasyon aç."
+      },
+      "de": {
+        "name": "Hadjigiorkis-Mehlmühlenmuseum",
+        "tagline": "Vom Weizenkorn über den Mahlstein zum Brot",
+        "body": "Such nach den Handmühlen und der Steinmühle der Familie Hadjigiorkis aus den 1940er-Jahren. Wo Fotografieren erlaubt ist, zeig Mahlfläche und Griff gemeinsam im Bild.",
+        "context": "Cyprus Millers gründete das Museum, um Weizenanbau, Mahlen und Brotbacken auf Zypern zu erklären. Die Mitmachangebote verbinden alte Werkzeuge mit dem Backen von Sauerteigbrot.",
+        "walk": "Navigiere zum Hadjigiorkis-Mehlmühlenmuseum in Frenaros. Erfrage vorab Einlass und Workshopzeiten und folge dann der Ausstellung vom Korn zum Brot.",
+        "hours": "Erfrage vor der Abfahrt die Besuchszeiten beim Betreiber.",
+        "fee": "",
+        "transport": "Navigiere zum Hadjigiorkis-Mehlmühlenmuseum in Frenaros."
+      },
+      "pl": {
+        "name": "Muzeum Młyna Hadjigiorkis",
+        "tagline": "Od ziarna i kamienia młyńskiego do chleba",
+        "body": "Odszukaj ręczne młynki i kamienny młyn, którego rodzina Hadjigiorkis używała w latach 40. XX wieku. Gdy wolno robić zdjęcia, uchwyć powierzchnię mielącą i uchwyt w jednym kadrze.",
+        "context": "Cyprus Millers założyło muzeum, aby pokazać uprawę pszenicy, mielenie i wypiek chleba na Cyprze. Zajęcia łączą dawne narzędzia z przygotowaniem chleba na zakwasie.",
+        "walk": "Ustaw nawigację na Muzeum Młyna Hadjigiorkis w Frenaros. Przed wyjazdem zapytaj o wejście i terminy warsztatów, a na miejscu obejrzyj wystawę od ziarna do chleba.",
+        "hours": "Przed wyjazdem zapytaj obiekt o godziny zwiedzania.",
+        "fee": "",
+        "transport": "Ustaw nawigację na Muzeum Młyna Hadjigiorkis w Frenaros."
       }
     }
   }

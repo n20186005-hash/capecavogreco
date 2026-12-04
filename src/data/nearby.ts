@@ -35,6 +35,7 @@ export type Place = {
     walk: string;
     hours: string;
     fee: string;
+    transport?: string;
   }>;
 };
 export type Label = keyof typeof copy.en;
@@ -67,6 +68,8 @@ export function maps(place: Place) {
 
 export function access(place: Place, locale: Locale) {
   const text = copy[locale];
+  const transport = place.text[locale].transport;
+  if (transport) return transport;
   if (['vathia-gonia', 'nissi-beach', 'landa-beach', 'makronissos-beach', 'makronissos-tombs'].includes(place.slug)) return text.westBus;
   if (place.area === 'cape' || place.area === 'protaras') return text.eastBus;
   return text.town;

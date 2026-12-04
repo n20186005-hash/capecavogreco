@@ -6,7 +6,7 @@
     "napa": "Ayia Napa",
     "protaras": "Protaras and Paralimni",
     "west": "Agia Thekla coast",
-    "inland": "Deryneia",
+    "inland": "Inland villages",
     "beach": "Beach",
     "natural": "Natural landmark",
     "trail": "Nature trail",
@@ -94,7 +94,8 @@
     "q6": "Where is the best place to pause for photos?",
     "q7": "What does entry cost?",
     "q8": "Which facilities can I plan around?",
-    "reviewsLink": "See current ratings and reviews on Google Maps"
+    "reviewsLink": "See current ratings and reviews on Google Maps",
+    "marina": "Marina"
   },
   "zh": {
     "index": "卡沃格雷科角周边游览",
@@ -103,7 +104,7 @@
     "napa": "阿依纳帕",
     "protaras": "普罗塔拉斯与帕拉利姆尼",
     "west": "圣塞克拉海岸",
-    "inland": "德里尼亚",
+    "inland": "内陆村镇",
     "beach": "海滩",
     "natural": "自然地标",
     "trail": "自然步道",
@@ -191,7 +192,8 @@
     "q6": "在哪停下来拍照最合适？",
     "q7": "参观需要买票吗？",
     "q8": "附近有哪些设施？",
-    "reviewsLink": "在 Google 地图看实时评分和游客评论"
+    "reviewsLink": "在 Google 地图看实时评分和游客评论",
+    "marina": "游艇码头"
   },
   "el": {
     "index": "Αξιοθέατα γύρω από το Κάβο Γκρέκο",
@@ -200,7 +202,7 @@
     "napa": "Αγία Νάπα",
     "protaras": "Πρωταράς και Παραλίμνι",
     "west": "Ακτή Αγίας Θέκλας",
-    "inland": "Δερύνεια",
+    "inland": "Χωριά της ενδοχώρας",
     "beach": "Παραλία",
     "natural": "Φυσικό αξιοθέατο",
     "trail": "Μονοπάτι της φύσης",
@@ -288,7 +290,8 @@
     "q6": "Πού να σταματήσω για φωτογραφίες;",
     "q7": "Πόσο κοστίζει η είσοδος;",
     "q8": "Ποιες εγκαταστάσεις υπάρχουν;",
-    "reviewsLink": "Τρέχουσες αξιολογήσεις και κριτικές στους Χάρτες Google"
+    "reviewsLink": "Τρέχουσες αξιολογήσεις και κριτικές στους Χάρτες Google",
+    "marina": "Μαρίνα"
   },
   "tr": {
     "index": "Cape Greco çevresinde gezilecek yerler",
@@ -297,7 +300,7 @@
     "napa": "Ayia Napa",
     "protaras": "Protaras ve Paralimni",
     "west": "Agia Thekla kıyısı",
-    "inland": "Deryneia",
+    "inland": "İç kesimdeki köyler",
     "beach": "Plaj",
     "natural": "Doğal oluşum",
     "trail": "Doğa parkuru",
@@ -385,7 +388,8 @@
     "q6": "Fotoğraf için nerede durmalıyım?",
     "q7": "Giriş ücreti nedir?",
     "q8": "Hangi olanaklar var?",
-    "reviewsLink": "Google Haritalar'da güncel puanlar ve yorumlar"
+    "reviewsLink": "Google Haritalar'da güncel puanlar ve yorumlar",
+    "marina": "Yat limanı"
   },
   "de": {
     "index": "Ausflugsziele rund um Cape Greco",
@@ -394,7 +398,7 @@
     "napa": "Agia Napa",
     "protaras": "Protaras und Paralimni",
     "west": "Küste von Agia Thekla",
-    "inland": "Deryneia",
+    "inland": "Dörfer im Landesinneren",
     "beach": "Strand",
     "natural": "Natursehenswürdigkeit",
     "trail": "Naturpfad",
@@ -482,7 +486,8 @@
     "q6": "Wo halte ich für Fotos an?",
     "q7": "Was kostet der Eintritt?",
     "q8": "Welche Ausstattung gibt es?",
-    "reviewsLink": "Aktuelle Bewertungen und Rezensionen in Google Maps"
+    "reviewsLink": "Aktuelle Bewertungen und Rezensionen in Google Maps",
+    "marina": "Jachthafen"
   },
   "pl": {
     "index": "Atrakcje wokół Cape Greco",
@@ -491,7 +496,7 @@
     "napa": "Ayia Napa",
     "protaras": "Protaras i Paralimni",
     "west": "Wybrzeże Agia Thekla",
-    "inland": "Deryneia",
+    "inland": "Miejscowości w głębi lądu",
     "beach": "Plaża",
     "natural": "Atrakcja przyrodnicza",
     "trail": "Szlak przyrodniczy",
@@ -579,6 +584,7 @@
     "q6": "Gdzie zatrzymać się na zdjęcia?",
     "q7": "Ile kosztuje wstęp?",
     "q8": "Jakie są udogodnienia?",
-    "reviewsLink": "Aktualne oceny i opinie w Mapach Google"
+    "reviewsLink": "Aktualne oceny i opinie w Mapach Google",
+    "marina": "Marina"
   }
 }
