@@ -1619,7 +1619,8 @@
     "image": "/nearby/pernera-beach.webp",
     "related": [
       "agioi-saranta",
-      "louma-beach"
+      "louma-beach",
+      "potami-beach"
     ],
     "text": {
       "en": {
@@ -1965,7 +1966,8 @@
     "related": [
       "makronissos-beach",
       "makronissos-tombs",
-      "ayia-napa-marina"
+      "ayia-napa-marina",
+      "agios-mamas-chapel-sotira"
     ],
     "text": {
       "en": {
@@ -2780,7 +2782,8 @@
       "skoutarospilioi-beach",
       "kapparis-beach",
       "cyherbia-botanical-park",
-      "hadjigiorkis-flourmill-museum"
+      "hadjigiorkis-flourmill-museum",
+      "famagusta-cultural-centre"
     ],
     "text": {
       "en": {
@@ -3633,6 +3636,272 @@
         "hours": "Przed wyjazdem sprawdź informacje dla zwiedzających.",
         "fee": "",
         "notice": "Zabierz strój kąpielowy i przed wejściem do kolejki sprawdź ograniczenia wzrostu."
+      }
+    }
+  },
+  {
+    "slug": "potami-beach",
+    "area": "protaras",
+    "kind": "beach",
+    "region": "Protaras, Paralimni",
+    "manager": "para",
+    "localAuthority": true,
+    "query": "Potami Beach Pernera Paralimni Cyprus",
+    "coordinates": [
+      35.028611,
+      34.04666
+    ],
+    "trailhead": [],
+    "address": "Protaras, Paralimni",
+    "source": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/potami-beach-blue-flag/",
+    "photoSource": "https://www.visitcyprus.com/wp-content/uploads/2019/06/79152182058df43a0bee313920022dcf.jpg",
+    "image": "/nearby/potami-beach.webp",
+    "related": [
+      "pernera-beach",
+      "vrysi-c-beach"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [
+      "parking",
+      "toilets"
+    ],
+    "lifeguard": true,
+    "text": {
+      "en": {
+        "name": "Potami Beach",
+        "tagline": "Sand and pebbles on the Pernera waterfront",
+        "body": "The shore alternates between sand and pebbles. Photograph the transition from the dry beach with the waterline in the background.",
+        "context": "Showers and changing rooms make Potami a practical stop on the coast. Assess the water at the beach and follow the posted flags.",
+        "walk": "Use the Potami access from the coastal path, or enter from the visitor parking area. Walk the shore to choose a spot before settling down.",
+        "transport": "Use the Potami access from the coastal path, or enter from the visitor parking area. Walk the shore to choose a spot before settling down.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "波塔米海滩",
+        "tagline": "佩尔内拉海岸上的沙石海滩",
+        "body": "岸边沙地与卵石交错。站在干燥的沙地上，把沙石交界与水线一起拍下来。",
+        "context": "海滩设有淋浴和更衣设施，适合在沿海散步途中停留。下水前先看浪况和现场旗帜。",
+        "walk": "沿海滨步道找波塔米入口，自驾也可从游客停车区下滩。先沿水边走一段，再挑休息的位置。",
+        "transport": "沿海滨步道找波塔米入口，自驾也可从游客停车区下滩。先沿水边走一段，再挑休息的位置。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παραλία Ποτάμι",
+        "tagline": "Άμμος και βότσαλα στην ακτή της Περνέρας",
+        "body": "Στην ακτή εναλλάσσονται άμμος και βότσαλα. Από τη στεγνή παραλία φωτογράφισε την αλλαγή του εδάφους με φόντο τη γραμμή του νερού.",
+        "context": "Τα ντους και τα αποδυτήρια κάνουν το Ποτάμι πρακτική στάση στην ακτή. Πριν μπεις στο νερό, δες τις συνθήκες και τις σημαίες.",
+        "walk": "Μπες από τον παραλιακό πεζόδρομο ή από τον χώρο στάθμευσης. Περπάτησε στην ακτή πριν διαλέξεις πού θα καθίσεις.",
+        "transport": "Μπες από τον παραλιακό πεζόδρομο ή από τον χώρο στάθμευσης. Περπάτησε στην ακτή πριν διαλέξεις πού θα καθίσεις.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Potami Plajı",
+        "tagline": "Pernera kıyısında kum ve çakıl",
+        "body": "Kıyıda kum ve çakıl yer değiştirir. Kuru kıyıdan bu geçişi su çizgisiyle aynı kareye al.",
+        "context": "Duşlar ve soyunma kabinleri Potami’yi kıyıda elverişli bir mola noktası yapar. Suya girmeden önce dalgaları ve bayrakları kontrol et.",
+        "walk": "Sahil yolundaki Potami girişinden veya ziyaretçi otoparkından plaja in. Yer seçmeden önce kıyı boyunca biraz yürü.",
+        "transport": "Sahil yolundaki Potami girişinden veya ziyaretçi otoparkından plaja in. Yer seçmeden önce kıyı boyunca biraz yürü.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Strand Potami",
+        "tagline": "Sand und Kies an der Küste von Pernera",
+        "body": "Am Ufer wechseln sich Sand und Kies ab. Fotografiere den Übergang vom trockenen Strand aus mit der Wasserlinie im Hintergrund.",
+        "context": "Duschen und Umkleiden machen Potami zu einem praktischen Zwischenstopp. Achte vor dem Baden auf die Wellen und die Flaggen.",
+        "walk": "Nutze den Zugang vom Küstenweg oder komm vom Besucherparkplatz. Geh erst ein Stück am Wasser entlang und suche dir dann einen Platz.",
+        "transport": "Nutze den Zugang vom Küstenweg oder komm vom Besucherparkplatz. Geh erst ein Stück am Wasser entlang und suche dir dann einen Platz.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Plaża Potami",
+        "tagline": "Piasek i kamyki na wybrzeżu Pernera",
+        "body": "Na brzegu piasek przeplata się z kamykami. Z suchego odcinka plaży sfotografuj ich styk z linią wody w tle.",
+        "context": "Prysznice i przebieralnie ułatwiają postój na trasie wzdłuż wybrzeża. Przed kąpielą sprawdź fale i flagi.",
+        "walk": "Wejdź od strony nadmorskiej ścieżki lub parkingu dla gości. Przejdź kawałek brzegiem, zanim wybierzesz miejsce.",
+        "transport": "Wejdź od strony nadmorskiej ścieżki lub parkingu dla gości. Przejdź kawałek brzegiem, zanim wybierzesz miejsce.",
+        "hours": "",
+        "fee": ""
+      }
+    }
+  },
+  {
+    "slug": "famagusta-cultural-centre",
+    "area": "inland",
+    "kind": "museum",
+    "region": "Deryneia",
+    "manager": "Famagusta Municipality",
+    "localAuthority": false,
+    "query": "Famagusta Cultural Centre 35 Evagorou Deryneia Cyprus",
+    "coordinates": [],
+    "trailhead": [],
+    "address": "35 Evagorou Street, Deryneia",
+    "source": "https://www.visitcyprus.com/discover-cyprus/rural/museums-galleries-rural/cultural-centre-of-famagusta-ammochostos-municipality-2/",
+    "photoSource": "https://culturespot.cy/museums/ammochostos/cultural-centre-of-famagusta-ammochostos-municipality-rural/",
+    "image": "/nearby/famagusta-cultural-centre.webp",
+    "related": [
+      "deryneia-folk-museum",
+      "hadjigiorkis-flourmill-museum"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "+357 23 740 860",
+    "facilities": [
+      "accessible"
+    ],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "Famagusta Municipal Cultural Centre",
+        "tagline": "A local perspective on Famagusta and the division of Cyprus",
+        "body": "Start at the centre’s visitor entrance on Evagorou Street. Its presentations explain the events behind the island’s division and put the geography of Famagusta in context.",
+        "context": "The municipality created the centre to host briefings and presentations. Call in advance to arrange a guided group visit.",
+        "walk": "Navigate to 35 Evagorou Street in Deryneia. Start at the centre and pair it with Deryneia’s Folk Museum for a second stop in town.",
+        "transport": "Navigate to 35 Evagorou Street in Deryneia. Start at the centre and pair it with Deryneia’s Folk Museum for a second stop in town.",
+        "hours": "Mon–Sat from 07:30. Closes at 15:00 in winter and on Saturdays, at 17:00 on summer weekdays. Closed public holidays.",
+        "fee": "Free admission"
+      },
+      "zh": {
+        "name": "法马古斯塔市立文化中心",
+        "tagline": "从德里尼亚了解法马古斯塔与塞浦路斯的分隔",
+        "body": "从埃瓦戈鲁街的访客入口进馆。馆内介绍岛屿分隔的历史，也帮助你弄清法马古斯塔与周边城镇的地理关系。",
+        "context": "市政府设立这里举办讲解和专题介绍。团体如需导览，可提前致电联系。",
+        "walk": "导航至德里尼亚埃瓦戈鲁街 35 号。可以先看文化中心，再去镇上的德里尼亚民俗博物馆。",
+        "transport": "导航至德里尼亚埃瓦戈鲁街 35 号。可以先看文化中心，再去镇上的德里尼亚民俗博物馆。",
+        "hours": "周一至周六 07:30 开门。冬季及周六 15:00 闭馆，夏季工作日 17:00 闭馆。公众假日休馆。",
+        "fee": "免费入场"
+      },
+      "el": {
+        "name": "Πολιτιστικό Κέντρο Δήμου Αμμοχώστου",
+        "tagline": "Η Αμμόχωστος και η διαίρεση της Κύπρου από τοπική σκοπιά",
+        "body": "Μπες από την είσοδο επισκεπτών στην οδό Ευαγόρου. Οι παρουσιάσεις εξηγούν τα γεγονότα της διαίρεσης του νησιού και τη γεωγραφία της Αμμοχώστου.",
+        "context": "Ο δήμος δημιούργησε το κέντρο για ενημερώσεις και παρουσιάσεις. Για ομαδική ξενάγηση, τηλεφώνησε εκ των προτέρων.",
+        "walk": "Βάλε προορισμό την Ευαγόρου 35 στη Δερύνεια. Ξεκίνα από το κέντρο και συνέχισε στο Λαογραφικό Μουσείο της Δερύνειας.",
+        "transport": "Βάλε προορισμό την Ευαγόρου 35 στη Δερύνεια. Ξεκίνα από το κέντρο και συνέχισε στο Λαογραφικό Μουσείο της Δερύνειας.",
+        "hours": "Δευτέρα–Σάββατο από 07:30. Κλείνει στις 15:00 τον χειμώνα και τα Σάββατα, στις 17:00 τις καθημερινές το καλοκαίρι. Κλειστά στις αργίες.",
+        "fee": "Δωρεάν είσοδος"
+      },
+      "tr": {
+        "name": "Gazimağusa Belediye Kültür Merkezi",
+        "tagline": "Gazimağusa ve Kıbrıs’ın bölünmesine yerel bakış",
+        "body": "Evagorou Caddesi’ndeki ziyaretçi girişinden başla. Sunumlar adanın bölünmesine yol açan olayları ve Gazimağusa’nın bölgedeki konumunu anlatır.",
+        "context": "Belediye, merkezi bilgilendirme toplantıları ve sunumlar için kurdu. Rehberli grup ziyareti için önceden telefon et.",
+        "walk": "Derinya’da Evagorou 35’e git. Kültür merkezinden sonra kasabadaki Derinya Halk Müzesi’ne uğra.",
+        "transport": "Derinya’da Evagorou 35’e git. Kültür merkezinden sonra kasabadaki Derinya Halk Müzesi’ne uğra.",
+        "hours": "Pazartesi–Cumartesi 07.30’da açılır. Kışın ve cumartesi 15.00’te, yazın hafta içi 17.00’de kapanır. Resmî tatillerde kapalıdır.",
+        "fee": "Ücretsiz giriş"
+      },
+      "de": {
+        "name": "Städtisches Kulturzentrum Famagusta",
+        "tagline": "Famagusta und die Teilung Zyperns aus lokaler Sicht",
+        "body": "Beginne am Besuchereingang in der Evagorou-Straße. Die Präsentationen erläutern die Teilung der Insel und ordnen Famagusta geografisch ein.",
+        "context": "Die Stadt richtete das Zentrum für Informationsveranstaltungen ein. Für eine geführte Gruppenbesichtigung kannst du vorher anrufen.",
+        "walk": "Navigiere zur Evagorou-Straße 35 in Deryneia. Verbinde den Besuch mit dem Volkskundemuseum in Deryneia.",
+        "transport": "Navigiere zur Evagorou-Straße 35 in Deryneia. Verbinde den Besuch mit dem Volkskundemuseum in Deryneia.",
+        "hours": "Mo.–Sa. ab 07:30 Uhr. Im Winter und samstags bis 15:00 Uhr, im Sommer werktags Mo.–Fr. bis 17:00 Uhr. Feiertags geschlossen.",
+        "fee": "Freier Eintritt"
+      },
+      "pl": {
+        "name": "Miejskie Centrum Kultury Famagusty",
+        "tagline": "Lokalne spojrzenie na Famagustę i podział Cypru",
+        "body": "Zacznij przy wejściu dla zwiedzających od ulicy Evagorou. Prezentacje wyjaśniają wydarzenia związane z podziałem wyspy i położenie Famagusty.",
+        "context": "Władze miasta utworzyły centrum na potrzeby spotkań i prezentacji. Zwiedzanie grupowe z przewodnikiem umów wcześniej telefonicznie.",
+        "walk": "Ustaw nawigację na Evagorou 35 w Derynei. Po wizycie w centrum zajrzyj do miejscowego muzeum folkloru.",
+        "transport": "Ustaw nawigację na Evagorou 35 w Derynei. Po wizycie w centrum zajrzyj do miejscowego muzeum folkloru.",
+        "hours": "Pon.–sob. od 07:30. Zimą i w soboty do 15:00, latem od poniedziałku do piątku do 17:00. W święta nieczynne.",
+        "fee": "Wstęp bezpłatny"
+      }
+    }
+  },
+  {
+    "slug": "agios-mamas-chapel-sotira",
+    "area": "west",
+    "kind": "church",
+    "region": "Sotira",
+    "manager": "metropolis",
+    "localAuthority": false,
+    "query": "Agios Mamas Chapel Sotira Famagusta Cyprus",
+    "coordinates": [],
+    "trailhead": [],
+    "address": "Sotira",
+    "source": "https://visitfamagusta.com.cy/sotira-famagusta-region/",
+    "photoSource": "https://visitfamagusta.com.cy/wp-content/uploads/2023/02/2-Agios-Mamas-Chapel.jpg",
+    "image": "/nearby/agios-mamas-chapel-sotira.webp",
+    "related": [
+      "agia-thekla-beach",
+      "ayia-napa-marina"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "Agios Mamas Chapel in Sotira",
+        "tagline": "A small domed chapel from the Venetian era",
+        "body": "Walk around the chapel to see the compact single dome and masonry. Take a wide photo from the approach so the building’s scale is clear.",
+        "context": "The chapel dates to the 16th century and retains frescoes from that period. If the interior is open, look at the surviving painted surfaces without using flash.",
+        "walk": "Set your destination to Agios Mamas Chapel in Sotira. Start with the exterior, then check the entrance notice before going inside.",
+        "transport": "Set your destination to Agios Mamas Chapel in Sotira. Start with the exterior, then check the entrance notice before going inside.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "索蒂拉圣马马斯小教堂",
+        "tagline": "威尼斯时期的一座单穹顶小教堂",
+        "body": "沿教堂外侧走一圈，看看低矮墙身上的单穹顶与石砌细节。从入口方向拉远一点拍，更容易看出建筑的尺度。",
+        "context": "小教堂建于 16 世纪，保留了同一时期的壁画。开放时可入内看残存的绘画，拍照时关掉闪光灯。",
+        "walk": "导航设为索蒂拉圣马马斯小教堂。先绕看外观，再到入口查看入内安排。",
+        "transport": "导航设为索蒂拉圣马马斯小教堂。先绕看外观，再到入口查看入内安排。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παρεκκλήσι Αγίου Μάμαντος Σωτήρας",
+        "tagline": "Μικρός τρουλαίος ναός της Ενετοκρατίας",
+        "body": "Περπάτησε γύρω από το παρεκκλήσι για να δεις τον μονό τρούλο και την τοιχοποιία. Βγάλε μια γενική φωτογραφία από την προσέγγιση για να φανεί η κλίμακα του κτιρίου.",
+        "context": "Ο ναός χρονολογείται στον 16ο αιώνα και διατηρεί τοιχογραφίες της ίδιας περιόδου. Αν είναι ανοιχτός, παρατήρησε τα σωζόμενα ζωγραφικά τμήματα χωρίς φλας.",
+        "walk": "Βάλε προορισμό το παρεκκλήσι του Αγίου Μάμαντος στη Σωτήρα. Δες πρώτα το εξωτερικό και έλεγξε την ενημέρωση στην είσοδο.",
+        "transport": "Βάλε προορισμό το παρεκκλήσι του Αγίου Μάμαντος στη Σωτήρα. Δες πρώτα το εξωτερικό και έλεγξε την ενημέρωση στην είσοδο.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Sotira Agios Mamas Şapeli",
+        "tagline": "Venedik döneminden küçük kubbeli şapel",
+        "body": "Şapelin çevresini dolaşıp tek kubbeyi ve taş işçiliğini gör. Yapının ölçeğini göstermek için yaklaşım yolundan geniş açıyla fotoğraf çek.",
+        "context": "Şapel 16. yüzyıldan kalmadır ve aynı döneme ait freskleri korur. İçeriye giriş açıksa resimlerin kalan kısımlarına bak ve flaş kullanma.",
+        "walk": "Sotira’daki Agios Mamas Şapeli’ni hedef olarak seç. Önce dışarıyı gez, içeri girmeden girişteki duyuruya bak.",
+        "transport": "Sotira’daki Agios Mamas Şapeli’ni hedef olarak seç. Önce dışarıyı gez, içeri girmeden girişteki duyuruya bak.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Agios-Mamas-Kapelle in Sotira",
+        "tagline": "Eine kleine Kuppelkapelle aus venezianischer Zeit",
+        "body": "Geh um die Kapelle und achte auf die einzelne Kuppel und das Mauerwerk. Mit einer Gesamtaufnahme vom Zugang aus lässt sich die Größe des Baus gut zeigen.",
+        "context": "Die Kapelle stammt aus dem 16. Jahrhundert und bewahrt Fresken aus dieser Zeit. Ist der Innenraum geöffnet, sieh dir die erhaltenen Malereien ohne Blitz an.",
+        "walk": "Wähle die Agios-Mamas-Kapelle in Sotira als Ziel. Beginne außen und beachte vor dem Eintreten den Hinweis am Eingang.",
+        "transport": "Wähle die Agios-Mamas-Kapelle in Sotira als Ziel. Beginne außen und beachte vor dem Eintreten den Hinweis am Eingang.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Kaplica Agios Mamas w Sotirze",
+        "tagline": "Niewielka kaplica kopułowa z czasów weneckich",
+        "body": "Obejdź kaplicę, zwracając uwagę na pojedynczą kopułę i kamienne mury. Z drogi dojściowej zrób szerokie ujęcie, aby pokazać skalę budynku.",
+        "context": "Kaplica pochodzi z XVI wieku i zachowała freski z tego okresu. Gdy wnętrze jest otwarte, obejrzyj ocalałe malowidła bez używania lampy błyskowej.",
+        "walk": "Ustaw cel na kaplicę Agios Mamas w Sotirze. Zacznij od obejścia budynku i przed wejściem przeczytaj informację przy drzwiach.",
+        "transport": "Ustaw cel na kaplicę Agios Mamas w Sotirze. Zacznij od obejścia budynku i przed wejściem przeczytaj informację przy drzwiach.",
+        "hours": "",
+        "fee": ""
       }
     }
   }
