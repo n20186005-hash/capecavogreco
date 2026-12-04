@@ -15,10 +15,13 @@ export type Place = {
   manager: string;
   localAuthority: boolean;
   query: string;
+  mapUrl?: string;
   coordinates: number[];
   trailhead: number[];
   address: string;
   source: string;
+  hoursSource?: string;
+  feeSource?: string;
   photoSource: string;
   image: string;
   related: string[];
@@ -35,6 +38,9 @@ export type Place = {
     walk: string;
     hours: string;
     fee: string;
+    transport?: string;
+    notice?: string;
+    observation?: string;
   }>;
 };
 export type Label = keyof typeof copy.en;
@@ -58,15 +64,19 @@ export function metadata(locale: Locale, title: string, description: string, pla
 
 export function maps(place: Place) {
   const query = encodeURIComponent(place.query);
+  const entrance = place.trailhead.length === 2 ? place.trailhead : place.mapUrl ? place.coordinates : [];
+  const destination = entrance.length === 2 ? encodeURIComponent(entrance.join(',')) : query;
   return {
     place: `https://www.google.com/maps/search/?api=1&query=${query}`,
-    directions: `https://www.google.com/maps/dir/?api=1&destination=${query}`,
+    directions: `https://www.google.com/maps/dir/?api=1&destination=${destination}`,
   };
 }
 
 export function access(place: Place, locale: Locale) {
   const text = copy[locale];
-  if (['vathia-gonia', 'nissi-beach', 'landa-beach', 'makronissos-beach', 'makronissos-tombs'].includes(place.slug)) return text.westBus;
-  if (place.area === 'cape' || place.area === 'protaras') return text.eastBus;
-  return text.town;
+  const transport = place.text[locale].transport;
+  const westStops = ['vathia-gonia', 'nissi-beach', 'landa-beach', 'makronissos-beach', 'makronissos-tombs', 'ayia-napa-marina', 'waterworld-waterpark', 'musan-underwater-museum'];
+  if (westStops.includes(place.slug)) return [transport, text.westBus].filter(Boolean).join(' ');
+  if (place.area === 'cape' || place.area === 'protaras') return [transport, text.eastBus].filter(Boolean).join(' ');
+  return transport || text.town;
 }
