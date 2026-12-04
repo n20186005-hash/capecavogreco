@@ -15,6 +15,7 @@ export type Place = {
   manager: string;
   localAuthority: boolean;
   query: string;
+  mapUrl?: string;
   coordinates: number[];
   trailhead: number[];
   address: string;
@@ -60,9 +61,10 @@ export function metadata(locale: Locale, title: string, description: string, pla
 
 export function maps(place: Place) {
   const query = encodeURIComponent(place.query);
-  const destination = place.trailhead.length === 2 ? encodeURIComponent(place.trailhead.join(',')) : query;
+  const entrance = place.trailhead.length === 2 ? place.trailhead : place.mapUrl ? place.coordinates : [];
+  const destination = entrance.length === 2 ? encodeURIComponent(entrance.join(',')) : query;
   return {
-    place: `https://www.google.com/maps/search/?api=1&query=${query}`,
+    place: place.mapUrl || `https://www.google.com/maps/search/?api=1&query=${query}`,
     directions: `https://www.google.com/maps/dir/?api=1&destination=${destination}`,
   };
 }

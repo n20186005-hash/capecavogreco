@@ -1533,7 +1533,8 @@
     "image": "/nearby/louma-beach.webp",
     "related": [
       "pernera-beach",
-      "agia-triada-beach"
+      "agia-triada-beach",
+      "agios-nikolaos-chapel-pernera"
     ],
     "text": {
       "en": {
@@ -1967,7 +1968,8 @@
       "makronissos-beach",
       "makronissos-tombs",
       "ayia-napa-marina",
-      "agios-mamas-chapel-sotira"
+      "agios-mamas-chapel-sotira",
+      "agia-thekla-chapel"
     ],
     "text": {
       "en": {
@@ -2139,7 +2141,8 @@
     "image": "/nearby/ayia-napa-monastery.webp",
     "related": [
       "thalassa-museum",
-      "ayia-napa-aqueduct"
+      "ayia-napa-aqueduct",
+      "agios-epiphanios-chapel"
     ],
     "text": {
       "en": {
@@ -3904,5 +3907,275 @@
         "fee": ""
       }
     }
+  },
+  {
+    "slug": "agios-epiphanios-chapel",
+    "area": "napa",
+    "kind": "church",
+    "region": "Ayia Napa",
+    "manager": "metropolis",
+    "localAuthority": false,
+    "query": "Agios Epiphanios Chapel Ayia Napa Cyprus",
+    "coordinates": [
+      34.988845,
+      34.0130327
+    ],
+    "trailhead": [],
+    "address": "Ayia Napa",
+    "source": "https://visitfamagusta.com.cy/culture-and-history-monasteries-and-picturesque-chapels/",
+    "photoSource": "https://visitfamagusta.com.cy/wp-content/uploads/2024/11/Agia-Napa-Protaras-Virtual-Guide2-1024x463.png",
+    "image": "/nearby/agios-epiphanios-chapel.webp",
+    "related": [
+      "ayia-napa-monastery",
+      "sculpture-park"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "Agios Epiphanios Chapel",
+        "tagline": "A hilltop chapel above Ayia Napa",
+        "body": "The chapel sits on high ground with a broad view over town. From the chapel approach, frame the roof and distant coast together.",
+        "context": "The present chapel stands on the remains of an earlier church above Paliochori, a Byzantine settlement. The hillside makes a good contrast with the busy town centre below.",
+        "walk": "Use the signed chapel approach from Ayia Napa. Walk around the exterior and leave enough daylight for the return if you stay for sunset.",
+        "transport": "Use the signed chapel approach from Ayia Napa. Walk around the exterior and leave enough daylight for the return if you stay for sunset.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "圣埃皮法尼奥斯小教堂",
+        "tagline": "俯瞰阿依纳帕的山坡教堂",
+        "body": "教堂建在高处，视线越过镇区望向海岸。从入口一侧取景，可以把屋顶和远处海岸放在同一个画面里。",
+        "context": "现有教堂建在早期教堂遗址上，山坡下方是拜占庭时期聚落帕利奥霍里所在的区域。这里和热闹的镇中心是两种景致。",
+        "walk": "按路标从阿依纳帕前往教堂。先绕看外观，若留到日落，给返程留足天光。",
+        "transport": "按路标从阿依纳帕前往教堂。先绕看外观，若留到日落，给返程留足天光。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παρεκκλήσι Αγίου Επιφανίου",
+        "tagline": "Παρεκκλήσι στον λόφο πάνω από την Αγία Νάπα",
+        "body": "Το παρεκκλήσι έχει ανοιχτή θέα προς την πόλη. Από την πρόσβαση βάλε στο ίδιο κάδρο τη στέγη και τη μακρινή ακτή.",
+        "context": "Ο σημερινός ναός βρίσκεται πάνω στα κατάλοιπα παλαιότερης εκκλησίας, πάνω από τον βυζαντινό οικισμό του Παλιοχωριού. Η πλαγιά προσφέρει διαφορετική εικόνα από το κέντρο της πόλης.",
+        "walk": "Ακολούθησε τις πινακίδες από την Αγία Νάπα. Περπάτησε γύρω από τον ναό και κράτησε χρόνο με φως για την επιστροφή αν μείνεις για το ηλιοβασίλεμα.",
+        "transport": "Ακολούθησε τις πινακίδες από την Αγία Νάπα. Περπάτησε γύρω από τον ναό και κράτησε χρόνο με φως για την επιστροφή αν μείνεις για το ηλιοβασίλεμα.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Agios Epiphanios Şapeli",
+        "tagline": "Ayia Napa’nın üzerindeki tepe şapeli",
+        "body": "Şapel kasabaya hâkim yüksek bir noktada. Yaklaşım yolundan çatıyı ve uzaktaki kıyıyı aynı kareye al.",
+        "context": "Bugünkü şapel, Bizans yerleşimi Paliochori’nin yukarısında eski bir kilisenin kalıntıları üzerinde duruyor. Yamaç, hareketli kasaba merkezinden farklı bir manzara sunuyor.",
+        "walk": "Ayia Napa’dan şapel tabelalarını izle. Dışını dolaş ve gün batımını beklersen dönüş için hava kararmadan zaman bırak.",
+        "transport": "Ayia Napa’dan şapel tabelalarını izle. Dışını dolaş ve gün batımını beklersen dönüş için hava kararmadan zaman bırak.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Agios-Epiphanios-Kapelle",
+        "tagline": "Eine Hügelkapelle über Ayia Napa",
+        "body": "Die Kapelle liegt erhöht mit weitem Blick über die Stadt. Vom Zugang aus lassen sich Dach und entfernte Küste gemeinsam fotografieren.",
+        "context": "Der heutige Bau steht auf den Resten einer älteren Kirche oberhalb der byzantinischen Siedlung Paliochori. Der Hang bietet eine andere Perspektive als das lebhafte Stadtzentrum.",
+        "walk": "Folge von Ayia Napa aus den Schildern zur Kapelle. Geh außen herum und plane für den Rückweg noch etwas Tageslicht ein, wenn du bis zum Sonnenuntergang bleibst.",
+        "transport": "Folge von Ayia Napa aus den Schildern zur Kapelle. Geh außen herum und plane für den Rückweg noch etwas Tageslicht ein, wenn du bis zum Sonnenuntergang bleibst.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Kaplica Agios Epiphanios",
+        "tagline": "Kaplica na wzgórzu nad Ayia Napa",
+        "body": "Z kaplicy na wzniesieniu rozciąga się widok na miasto. Z drogi dojściowej sfotografuj dach razem z odległym wybrzeżem.",
+        "context": "Dzisiejsza kaplica stoi na pozostałościach starszego kościoła nad bizantyjską osadą Paliochori. Zbocze pokazuje inną stronę miasta niż ruchliwe centrum.",
+        "walk": "Podążaj za znakami z Ayia Napa. Obejdź kaplicę i zostaw sobie czas na powrót za dnia, jeśli czekasz na zachód słońca.",
+        "transport": "Podążaj za znakami z Ayia Napa. Obejdź kaplicę i zostaw sobie czas na powrót za dnia, jeśli czekasz na zachód słońca.",
+        "hours": "",
+        "fee": ""
+      }
+    },
+    "mapUrl": "https://maps.app.goo.gl/kg2YeXbZfjh8sX4W6"
+  },
+  {
+    "slug": "agia-thekla-chapel",
+    "area": "west",
+    "kind": "church",
+    "region": "Sotira",
+    "manager": "metropolis",
+    "localAuthority": false,
+    "query": "Agia Thekla Chapel Sotira Cyprus",
+    "coordinates": [
+      34.9790105,
+      33.9371407
+    ],
+    "trailhead": [],
+    "address": "Sotira",
+    "source": "https://visitfamagusta.com.cy/culture-and-history-monasteries-and-picturesque-chapels/",
+    "photoSource": "https://visitfamagusta.com.cy/wp-content/uploads/2024/11/10-1024x683.jpg",
+    "image": "/nearby/agia-thekla-chapel.webp",
+    "related": [
+      "agia-thekla-beach",
+      "ayia-napa-marina"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "Agia Thekla Chapel",
+        "tagline": "A white coastal chapel east of Agia Thekla Beach",
+        "body": "The white walls and blue trim stand out above the shore. Step back on the upper approach for a view of the chapel and the coastline.",
+        "context": "The chapel stands above remains associated with an early Christian basilica. A nearby catacomb is traditionally associated with underground worship.",
+        "walk": "Head for the chapel east of Agia Thekla Beach. See the building from the upper path first and follow local notices around the lower rock.",
+        "transport": "Head for the chapel east of Agia Thekla Beach. See the building from the upper path first and follow local notices around the lower rock.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "圣特克拉小教堂",
+        "tagline": "圣特克拉海滩以东的白色海边教堂",
+        "body": "白墙和蓝色边饰在海岸上格外醒目。沿上方入口退几步，能把教堂和海岸线一起拍进去。",
+        "context": "教堂下方有早期基督教巴西利卡遗迹。附近的地下墓穴也曾与地下礼拜活动相连。",
+        "walk": "从圣特克拉海滩向东找教堂。先在上方步道看外观，到下方岩地时按现场指示行走。",
+        "transport": "从圣特克拉海滩向东找教堂。先在上方步道看外观，到下方岩地时按现场指示行走。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παρεκκλήσι Αγίας Θέκλας",
+        "tagline": "Λευκό παρεκκλήσι ανατολικά της παραλίας Αγίας Θέκλας",
+        "body": "Οι λευκοί τοίχοι και οι μπλε λεπτομέρειες ξεχωρίζουν πάνω από την ακτή. Κάνε λίγα βήματα πίσω στο πάνω μονοπάτι για να χωρέσουν στο κάδρο ο ναός και η ακτογραμμή.",
+        "context": "Το παρεκκλήσι βρίσκεται πάνω από κατάλοιπα παλαιοχριστιανικής βασιλικής. Κοντά του υπάρχει κατακόμβη που συνδέεται με υπόγεια λατρεία.",
+        "walk": "Κατευθύνσου ανατολικά της παραλίας Αγίας Θέκλας. Δες πρώτα το εξωτερικό από ψηλά και ακολούθησε τις επιτόπιες πινακίδες προς τα βράχια.",
+        "transport": "Κατευθύνσου ανατολικά της παραλίας Αγίας Θέκλας. Δες πρώτα το εξωτερικό από ψηλά και ακολούθησε τις επιτόπιες πινακίδες προς τα βράχια.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Agia Thekla Şapeli",
+        "tagline": "Agia Thekla Plajı’nın doğusundaki beyaz kıyı şapeli",
+        "body": "Beyaz duvarlar ve mavi ayrıntılar kıyıda hemen göze çarpar. Yukarıdaki giriş yolunda geriye çekilip şapeli sahille birlikte fotoğraflayabilirsin.",
+        "context": "Şapel, erken Hristiyanlık döneminden bir bazilikaya ait kalıntıların üzerinde yer alır. Yakındaki katakomp yer altı ibadetiyle ilişkilendirilir.",
+        "walk": "Agia Thekla Plajı’nın doğusundaki şapele yönel. Önce yukarıdaki yoldan dışını gör, aşağıdaki kayalıklarda yerel işaretleri izle.",
+        "transport": "Agia Thekla Plajı’nın doğusundaki şapele yönel. Önce yukarıdaki yoldan dışını gör, aşağıdaki kayalıklarda yerel işaretleri izle.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Agia-Thekla-Kapelle",
+        "tagline": "Weiße Küstenkapelle östlich des Strands Agia Thekla",
+        "body": "Die weißen Wände und blauen Details heben sich von der Küste ab. Auf dem oberen Zugang passen Kapelle und Uferlinie gemeinsam ins Bild.",
+        "context": "Die Kapelle liegt über Resten einer frühchristlichen Basilika. Eine nahe Katakombe wird mit unterirdischen Gottesdiensten in Verbindung gebracht.",
+        "walk": "Geh zur Kapelle östlich des Strands Agia Thekla. Sieh dir den Bau zuerst vom oberen Weg an und beachte am unteren Fels die Hinweise vor Ort.",
+        "transport": "Geh zur Kapelle östlich des Strands Agia Thekla. Sieh dir den Bau zuerst vom oberen Weg an und beachte am unteren Fels die Hinweise vor Ort.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Kaplica Agia Thekla",
+        "tagline": "Biała kaplica na wschód od plaży Agia Thekla",
+        "body": "Białe ściany i niebieskie detale wyróżniają się na tle brzegu. Cofnij się na górnej ścieżce, by ująć kaplicę razem z linią wybrzeża.",
+        "context": "Kaplica stoi nad pozostałościami wczesnochrześcijańskiej bazyliki. Pobliska katakumba wiąże się z tradycją podziemnych nabożeństw.",
+        "walk": "Kieruj się do kaplicy na wschód od plaży. Najpierw obejrzyj ją z górnej ścieżki i stosuj się do oznaczeń przy skałach.",
+        "transport": "Kieruj się do kaplicy na wschód od plaży. Najpierw obejrzyj ją z górnej ścieżki i stosuj się do oznaczeń przy skałach.",
+        "hours": "",
+        "fee": ""
+      }
+    },
+    "mapUrl": "https://maps.app.goo.gl/kZZPeDhjt6B9wFb97"
+  },
+  {
+    "slug": "agios-nikolaos-chapel-pernera",
+    "area": "protaras",
+    "kind": "church",
+    "region": "Pernera, Paralimni",
+    "manager": "metropolis",
+    "localAuthority": false,
+    "query": "Agios Nikolaos Chapel Pernera Paralimni Cyprus",
+    "coordinates": [
+      35.0379212,
+      34.0380792
+    ],
+    "trailhead": [],
+    "address": "Pernera, Paralimni",
+    "source": "https://visitfamagusta.com.cy/culture-and-history-monasteries-and-picturesque-chapels/",
+    "photoSource": "https://visitfamagusta.com.cy/wp-content/uploads/2024/11/%CE%BD%CE%B9%CE%BA%CE%BF%CE%BB%CE%B1%CE%BF%CF%82-763x1024.jpg",
+    "image": "/nearby/agios-nikolaos-chapel-pernera.webp",
+    "related": [
+      "louma-beach",
+      "pernera-beach"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "Agios Nikolaos Chapel in Pernera",
+        "tagline": "A blue-and-white chapel by the fishing shelter",
+        "body": "The white walls and blue dome are easy to spot from the harbour approach. Photograph from the public path to include both the chapel and water.",
+        "context": "The chapel is dedicated to Saint Nicholas, the patron saint of sailors. Its position beside the fishing shelter links that dedication to the working waterfront.",
+        "walk": "Navigate to the chapel in Pernera, Paralimni. Approach along the public waterfront path and leave the working quay clear.",
+        "transport": "Navigate to the chapel in Pernera, Paralimni. Approach along the public waterfront path and leave the working quay clear.",
+        "hours": "",
+        "fee": ""
+      },
+      "zh": {
+        "name": "佩尔内拉圣尼古拉斯小教堂",
+        "tagline": "渔船避风港旁的蓝白教堂",
+        "body": "从港边走来，很容易认出白墙与蓝穹顶。沿公共步道取景，可以把教堂和港池一起拍进去。",
+        "context": "教堂供奉航海者的守护圣人圣尼古拉斯。旁边就是渔船避风港，两者连在一起更能看懂选址。",
+        "walk": "把导航设到帕拉利姆尼佩尔内拉的圣尼古拉斯小教堂。沿公共海滨步道靠近，给作业码头留出通道。",
+        "transport": "把导航设到帕拉利姆尼佩尔内拉的圣尼古拉斯小教堂。沿公共海滨步道靠近，给作业码头留出通道。",
+        "hours": "",
+        "fee": ""
+      },
+      "el": {
+        "name": "Παρεκκλήσι Αγίου Νικολάου στην Περνέρα",
+        "tagline": "Γαλανόλευκο παρεκκλήσι δίπλα στο αλιευτικό καταφύγιο",
+        "body": "Οι λευκοί τοίχοι και ο μπλε τρούλος ξεχωρίζουν από την πρόσβαση του λιμανιού. Από τον δημόσιο πεζόδρομο βάλε στο ίδιο κάδρο τον ναό και το νερό.",
+        "context": "Το παρεκκλήσι είναι αφιερωμένο στον Άγιο Νικόλαο, προστάτη των ναυτικών. Η θέση του δίπλα στο αλιευτικό καταφύγιο συνδέει την αφιέρωση με τη ζωή του λιμανιού.",
+        "walk": "Βάλε προορισμό το παρεκκλήσι στην Περνέρα Παραλιμνίου. Ακολούθησε τον δημόσιο πεζόδρομο και κράτα την προβλήτα εργασίας ελεύθερη.",
+        "transport": "Βάλε προορισμό το παρεκκλήσι στην Περνέρα Παραλιμνίου. Ακολούθησε τον δημόσιο πεζόδρομο και κράτα την προβλήτα εργασίας ελεύθερη.",
+        "hours": "",
+        "fee": ""
+      },
+      "tr": {
+        "name": "Pernera Agios Nikolaos Şapeli",
+        "tagline": "Balıkçı barınağı yanında mavi beyaz şapel",
+        "body": "Liman yolundan beyaz duvarları ve mavi kubbeyi hemen seçebilirsin. Halka açık yoldan şapeli ve suyu birlikte fotoğrafla.",
+        "context": "Şapel denizcilerin koruyucu azizi Aziz Nikolaos’a adanmıştır. Balıkçı barınağının yanındaki konumu bu bağı görünür kılar.",
+        "walk": "Hedefi Paralimni’nin Pernera bölgesindeki şapel olarak seç. Halka açık kıyı yolundan yaklaş ve çalışma iskelesini boş bırak.",
+        "transport": "Hedefi Paralimni’nin Pernera bölgesindeki şapel olarak seç. Halka açık kıyı yolundan yaklaş ve çalışma iskelesini boş bırak.",
+        "hours": "",
+        "fee": ""
+      },
+      "de": {
+        "name": "Agios-Nikolaos-Kapelle in Pernera",
+        "tagline": "Blau-weiße Kapelle am Fischerhafen",
+        "body": "Auf dem Hafenzugang fallen die weißen Wände und die blaue Kuppel auf. Fotografiere vom öffentlichen Weg, damit Kapelle und Wasser gemeinsam ins Bild passen.",
+        "context": "Die Kapelle ist dem heiligen Nikolaus gewidmet, dem Schutzpatron der Seeleute. Direkt daneben liegt der Fischerhafen, der diese Verbindung sichtbar macht.",
+        "walk": "Navigiere zur Kapelle in Pernera bei Paralimni. Folge dem öffentlichen Uferweg und halte den Arbeitskai frei.",
+        "transport": "Navigiere zur Kapelle in Pernera bei Paralimni. Folge dem öffentlichen Uferweg und halte den Arbeitskai frei.",
+        "hours": "",
+        "fee": ""
+      },
+      "pl": {
+        "name": "Kaplica Agios Nikolaos w Pernerze",
+        "tagline": "Niebiesko-biała kaplica przy przystani rybackiej",
+        "body": "Od strony portu łatwo rozpoznać białe ściany i niebieską kopułę. Z publicznej ścieżki sfotografuj kaplicę razem z wodą.",
+        "context": "Kaplicę poświęcono świętemu Mikołajowi, patronowi żeglarzy. Położenie obok przystani rybackiej dobrze oddaje tę więź.",
+        "walk": "Ustaw cel na kaplicę w Pernerze koło Paralimni. Podejdź ścieżką publiczną i zostaw wolny dostęp do nabrzeża roboczego.",
+        "transport": "Ustaw cel na kaplicę w Pernerze koło Paralimni. Podejdź ścieżką publiczną i zostaw wolny dostęp do nabrzeża roboczego.",
+        "hours": "",
+        "fee": ""
+      }
+    },
+    "mapUrl": "https://maps.app.goo.gl/koev4KVoZi2yLfuo6"
   }
 ]
