@@ -95,7 +95,10 @@
     "q7": "What does entry cost?",
     "q8": "Which facilities can I plan around?",
     "reviewsLink": "See current ratings and reviews on Google Maps",
-    "marina": "Marina"
+    "marina": "Marina",
+    "underwater": "Underwater museum",
+    "aquarium": "Aquarium",
+    "waterpark": "Water park"
   },
   "zh": {
     "index": "卡沃格雷科角周边游览",
@@ -193,7 +196,10 @@
     "q7": "参观需要买票吗？",
     "q8": "附近有哪些设施？",
     "reviewsLink": "在 Google 地图看实时评分和游客评论",
-    "marina": "游艇码头"
+    "marina": "游艇码头",
+    "underwater": "水下博物馆",
+    "aquarium": "水族馆",
+    "waterpark": "水上乐园"
   },
   "el": {
     "index": "Αξιοθέατα γύρω από το Κάβο Γκρέκο",
@@ -291,7 +297,10 @@
     "q7": "Πόσο κοστίζει η είσοδος;",
     "q8": "Ποιες εγκαταστάσεις υπάρχουν;",
     "reviewsLink": "Τρέχουσες αξιολογήσεις και κριτικές στους Χάρτες Google",
-    "marina": "Μαρίνα"
+    "marina": "Μαρίνα",
+    "underwater": "Υποβρύχιο μουσείο",
+    "aquarium": "Ενυδρείο",
+    "waterpark": "Υδάτινο πάρκο"
   },
   "tr": {
     "index": "Cape Greco çevresinde gezilecek yerler",
@@ -389,7 +398,10 @@
     "q7": "Giriş ücreti nedir?",
     "q8": "Hangi olanaklar var?",
     "reviewsLink": "Google Haritalar'da güncel puanlar ve yorumlar",
-    "marina": "Yat limanı"
+    "marina": "Yat limanı",
+    "underwater": "Su altı müzesi",
+    "aquarium": "Akvaryum",
+    "waterpark": "Su parkı"
   },
   "de": {
     "index": "Ausflugsziele rund um Cape Greco",
@@ -487,7 +499,10 @@
     "q7": "Was kostet der Eintritt?",
     "q8": "Welche Ausstattung gibt es?",
     "reviewsLink": "Aktuelle Bewertungen und Rezensionen in Google Maps",
-    "marina": "Jachthafen"
+    "marina": "Jachthafen",
+    "underwater": "Unterwassermuseum",
+    "aquarium": "Aquarium",
+    "waterpark": "Wasserpark"
   },
   "pl": {
     "index": "Atrakcje wokół Cape Greco",
@@ -585,6 +600,9 @@
     "q7": "Ile kosztuje wstęp?",
     "q8": "Jakie są udogodnienia?",
     "reviewsLink": "Aktualne oceny i opinie w Mapach Google",
-    "marina": "Marina"
+    "marina": "Marina",
+    "underwater": "Muzeum podwodne",
+    "aquarium": "Akwarium",
+    "waterpark": "Park wodny"
   }
 }

@@ -934,7 +934,8 @@
     "image": "/nearby/makronissos-beach.webp",
     "related": [
       "landa-beach",
-      "makronissos-tombs"
+      "makronissos-tombs",
+      "waterworld-waterpark"
     ],
     "text": {
       "en": {
@@ -1020,7 +1021,8 @@
     "image": "/nearby/vathia-gonia.webp",
     "related": [
       "katsarka-beach",
-      "nissi-beach"
+      "nissi-beach",
+      "musan-underwater-museum"
     ],
     "text": {
       "en": {
@@ -1703,7 +1705,8 @@
     "image": "/nearby/agia-triada-beach.webp",
     "related": [
       "louma-beach",
-      "skoutarospilioi-beach"
+      "skoutarospilioi-beach",
+      "protaras-ocean-aquarium"
     ],
     "text": {
       "en": {
@@ -3358,6 +3361,278 @@
         "hours": "Przed wyjazdem zapytaj obiekt o godziny zwiedzania.",
         "fee": "",
         "transport": "Ustaw nawigację na Muzeum Młyna Hadjigiorkis w Frenaros."
+      }
+    }
+  },
+  {
+    "slug": "musan-underwater-museum",
+    "area": "napa",
+    "kind": "underwater",
+    "region": "Ayia Napa",
+    "manager": "MUSAN Visitor Centre",
+    "localAuthority": false,
+    "query": "MUSAN Visitor Centre Pernera Beach Ayia Napa Cyprus",
+    "coordinates": [],
+    "trailhead": [],
+    "address": "MUSAN Visitor Centre, Pernera Beach, Ayia Napa",
+    "source": "https://musan.com.cy/faq/",
+    "photoSource": "https://musan.com.cy/wp-content/uploads/2024/02/gallery-1.webp",
+    "image": "/nearby/musan-underwater-museum.webp",
+    "related": [
+      "vathia-gonia",
+      "ayia-napa-harbour"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "MUSAN Underwater Sculpture Museum",
+        "tagline": "An underwater forest off Pernera Beach",
+        "body": "The works by Jason deCaires Taylor form a submerged forest off Ayia Napa. Follow the designated route and leave space between your group and the artworks.",
+        "context": "The submerged figures and trees are designed to provide habitat for marine life. If you take an underwater camera, frame the figures from a distance and keep clear of the structures.",
+        "walk": "Start at the sandy access beside the MUSAN visitor centre. Ask there about sea conditions and how to arrange a guided visit before entering the water.",
+        "transport": "Start at the sandy access beside the MUSAN visitor centre. Ask there about sea conditions and how to arrange a guided visit before entering the water.",
+        "hours": "See visiting information before setting out.",
+        "fee": "Free museum access. Dive schools charge separately for their services.",
+        "notice": "Visit with a registered dive school and keep your hands off the sculptures."
+      },
+      "zh": {
+        "name": "MUSAN 水下雕塑博物馆",
+        "tagline": "佩尔内拉海滩外的海底森林",
+        "body": "杰森·德凯雷斯·泰勒的雕塑在阿依纳帕近海组成一片海底森林。沿指定路线游览，与雕塑和其他游客保持距离。",
+        "context": "海底的人像与树形雕塑也为海洋生物提供栖息空间。带水下相机时，从稍远处取景，把雕塑与周围水域一起拍进去。",
+        "walk": "先到 MUSAN 游客中心旁的沙滩入口。下水前向中心了解海况和导览安排。",
+        "transport": "先到 MUSAN 游客中心旁的沙滩入口。下水前向中心了解海况和导览安排。",
+        "hours": "出发前查看场馆开放安排。",
+        "fee": "博物馆免费开放，潜水学校的服务另行收费。",
+        "notice": "通过注册潜水学校安排游览，水下请勿触碰雕塑。"
+      },
+      "el": {
+        "name": "Υποβρύχιο Μουσείο Γλυπτικής MUSAN",
+        "tagline": "Υποβρύχιο δάσος ανοιχτά της παραλίας Περνέρα",
+        "body": "Τα έργα του Τζέισον ντε Κέιρες Τέιλορ σχηματίζουν ένα υποβρύχιο δάσος. Ακολούθησε τη σηματοδοτημένη διαδρομή και κράτησε απόσταση από τα γλυπτά.",
+        "context": "Οι ανθρώπινες μορφές και τα δέντρα προσφέρουν καταφύγιο στη θαλάσσια ζωή. Για υποβρύχιες φωτογραφίες, βάλε τα γλυπτά στο κάδρο από απόσταση.",
+        "walk": "Ξεκίνα από την αμμώδη πρόσβαση δίπλα στο κέντρο επισκεπτών MUSAN. Ρώτησε για τις συνθήκες στη θάλασσα και τις ξεναγήσεις πριν μπεις στο νερό.",
+        "transport": "Ξεκίνα από την αμμώδη πρόσβαση δίπλα στο κέντρο επισκεπτών MUSAN. Ρώτησε για τις συνθήκες στη θάλασσα και τις ξεναγήσεις πριν μπεις στο νερό.",
+        "hours": "Δες τις πληροφορίες επίσκεψης πριν ξεκινήσεις.",
+        "fee": "Δωρεάν είσοδος στο μουσείο. Οι σχολές καταδύσεων χρεώνουν ξεχωριστά τις υπηρεσίες τους.",
+        "notice": "Κανόνισε την επίσκεψη με εγγεγραμμένη σχολή καταδύσεων και μην αγγίζεις τα γλυπτά."
+      },
+      "tr": {
+        "name": "MUSAN Su Altı Heykel Müzesi",
+        "tagline": "Pernera Plajı açıklarında su altı ormanı",
+        "body": "Jason deCaires Taylor’ın eserleri Ayia Napa açıklarında su altı ormanı oluşturur. Belirlenmiş rotayı izle ve heykellere mesafe bırak.",
+        "context": "İnsan ve ağaç biçimindeki heykeller deniz canlılarına yaşam alanı sağlar. Su altı kameran varsa yapılara yaklaşmadan heykelleri kadraja al.",
+        "walk": "MUSAN ziyaretçi merkezinin yanındaki kumlu girişten başla. Suya girmeden önce deniz koşullarını ve rehberli ziyaret seçeneklerini sor.",
+        "transport": "MUSAN ziyaretçi merkezinin yanındaki kumlu girişten başla. Suya girmeden önce deniz koşullarını ve rehberli ziyaret seçeneklerini sor.",
+        "hours": "Yola çıkmadan ziyaret bilgilerine bak.",
+        "fee": "Müzeye giriş ücretsizdir. Dalış okulları hizmetleri için ayrıca ücret alır.",
+        "notice": "Ziyareti kayıtlı bir dalış okuluyla düzenle ve heykellere dokunma."
+      },
+      "de": {
+        "name": "Unterwasser-Skulpturenmuseum MUSAN",
+        "tagline": "Ein Unterwasserwald vor dem Strand Pernera",
+        "body": "Die Werke von Jason deCaires Taylor bilden vor Ayia Napa einen Unterwasserwald. Folge der vorgesehenen Route und halte Abstand zu den Skulpturen.",
+        "context": "Die Figuren und Bäume bieten Meereslebewesen einen Lebensraum. Fotografiere sie mit einer Unterwasserkamera aus etwas Entfernung.",
+        "walk": "Beginne am sandigen Zugang neben dem Besucherzentrum. Erkundige dich dort vor dem Einstieg nach den Bedingungen und einer geführten Tour.",
+        "transport": "Beginne am sandigen Zugang neben dem Besucherzentrum. Erkundige dich dort vor dem Einstieg nach den Bedingungen und einer geführten Tour.",
+        "hours": "Prüfe vor der Abfahrt die Besuchsinformationen.",
+        "fee": "Der Museumsbesuch ist kostenlos. Tauchschulen berechnen ihre Leistungen separat.",
+        "notice": "Plane den Besuch mit einer registrierten Tauchschule und berühre die Skulpturen nicht."
+      },
+      "pl": {
+        "name": "Podwodne Muzeum Rzeźb MUSAN",
+        "tagline": "Podwodny las przy plaży Pernera",
+        "body": "Prace Jasona deCairesa Taylora tworzą podwodny las u wybrzeży Ayia Napa. Płyń wyznaczoną trasą i zachowaj odstęp od rzeźb.",
+        "context": "Postacie i drzewa tworzą siedliska dla morskich organizmów. Fotografuj je z dystansu, tak by zachować odstęp od konstrukcji.",
+        "walk": "Zacznij przy piaszczystym wejściu obok centrum MUSAN. Przed wejściem do wody zapytaj o warunki i zwiedzanie z przewodnikiem.",
+        "transport": "Zacznij przy piaszczystym wejściu obok centrum MUSAN. Przed wejściem do wody zapytaj o warunki i zwiedzanie z przewodnikiem.",
+        "hours": "Przed wyjazdem sprawdź informacje dla zwiedzających.",
+        "fee": "Wstęp do muzeum jest bezpłatny. Szkoły nurkowania pobierają osobne opłaty za swoje usługi.",
+        "notice": "Umów wizytę w zarejestrowanej szkole nurkowania i nie dotykaj rzeźb."
+      }
+    }
+  },
+  {
+    "slug": "protaras-ocean-aquarium",
+    "area": "protaras",
+    "kind": "aquarium",
+    "region": "Paralimni",
+    "manager": "Protaras Ocean Aquarium",
+    "localAuthority": false,
+    "query": "Protaras Ocean Aquarium Paralimni Cyprus",
+    "coordinates": [],
+    "trailhead": [],
+    "address": "19 Cavo Greco Avenue, 5318 Protaras",
+    "source": "https://protarasaquarium.com/park-visit-tips/",
+    "photoSource": "https://protarasaquarium.com/wp-content/uploads/2019/02/penguins_underwater.jpg",
+    "image": "/nearby/protaras-ocean-aquarium.webp",
+    "related": [
+      "agia-triada-beach",
+      "kapparis-beach"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "",
+    "facilities": [
+      "parking"
+    ],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "Protaras Ocean Aquarium",
+        "tagline": "Aquarium displays and an outdoor garden walk",
+        "body": "Set aside time for the tanks and the outdoor paths. At the penguin viewing window, stand to one side and wait for a quiet moment to take a photo through the glass.",
+        "context": "The aquarium combines indoor exhibits and outdoor animal enclosures. Most of the grounds are accessible with a stroller or wheelchair.",
+        "walk": "Navigate to Protaras Ocean Aquarium in Paralimni and use the visitor car park. Start at the entrance, then follow the grounds toward the outdoor kiosk by the fountains.",
+        "transport": "Navigate to Protaras Ocean Aquarium in Paralimni and use the visitor car park. Start at the entrance, then follow the grounds toward the outdoor kiosk by the fountains.",
+        "hours": "Apr–Oct 10:00–17:30. Nov–Mar 09:00–16:00.",
+        "fee": "Adults €15. Ages 2–12 €7. Infants free."
+      },
+      "zh": {
+        "name": "普罗塔拉斯海洋水族馆",
+        "tagline": "看水族展缸，再逛户外园区",
+        "body": "留点时间分别逛室内展缸和户外步道。在企鹅观察窗侧边等一会儿，人少时隔着玻璃拍照更方便。",
+        "context": "馆内有室内展区和户外动物围栏。大部分园区可推婴儿车或轮椅通行。",
+        "walk": "导航至帕拉利姆尼的普罗塔拉斯海洋水族馆，停在游客停车场。由入口进园，再往喷泉旁的户外小卖部方向走。",
+        "transport": "导航至帕拉利姆尼的普罗塔拉斯海洋水族馆，停在游客停车场。由入口进园，再往喷泉旁的户外小卖部方向走。",
+        "hours": "4–10 月 10:00–17:30，11 月至次年 3 月 09:00–16:00。",
+        "fee": "成人 €15，2–12 岁 €7，婴儿免费。"
+      },
+      "el": {
+        "name": "Ωκεάνιο Ενυδρείο Πρωταρά",
+        "tagline": "Ενυδρεία και περίπατος στον υπαίθριο χώρο",
+        "body": "Υπολόγισε χρόνο για τις δεξαμενές και τα υπαίθρια μονοπάτια. Στάσου στο πλάι του παραθύρου με τους πιγκουίνους και περίμενε να ελευθερωθεί η θέα για φωτογραφία.",
+        "context": "Ο χώρος συνδυάζει εσωτερικά εκθέματα και υπαίθριους χώρους ζώων. Το μεγαλύτερο μέρος είναι προσβάσιμο με καρότσι ή αναπηρικό αμαξίδιο.",
+        "walk": "Βάλε προορισμό το ενυδρείο στο Παραλίμνι και χρησιμοποίησε τον χώρο στάθμευσης επισκεπτών. Από την είσοδο προχώρησε προς το υπαίθριο περίπτερο δίπλα στα σιντριβάνια.",
+        "transport": "Βάλε προορισμό το ενυδρείο στο Παραλίμνι και χρησιμοποίησε τον χώρο στάθμευσης επισκεπτών. Από την είσοδο προχώρησε προς το υπαίθριο περίπτερο δίπλα στα σιντριβάνια.",
+        "hours": "Απρ.–Οκτ. 10:00–17:30. Νοέ.–Μάρ. 09:00–16:00.",
+        "fee": "Ενήλικες €15, παιδιά 2–12 ετών €7, βρέφη δωρεάν."
+      },
+      "tr": {
+        "name": "Protaras Okyanus Akvaryumu",
+        "tagline": "Akvaryum sergileri ve açık hava gezisi",
+        "body": "Tanklara ve açık hava yollarına ayrı ayrı zaman ayır. Penguen seyir camının yanında durup fotoğraf için sakin bir an bekle.",
+        "context": "Tesiste kapalı sergilerle birlikte açık hava hayvan alanları bulunur. Alanın büyük bölümünde bebek arabası ve tekerlekli sandalye kullanılabilir.",
+        "walk": "Paralimni’deki Protaras Okyanus Akvaryumu’na git ve ziyaretçi otoparkını kullan. Girişten sonra fıskiyelerin yanındaki açık hava büfesine doğru ilerle.",
+        "transport": "Paralimni’deki Protaras Okyanus Akvaryumu’na git ve ziyaretçi otoparkını kullan. Girişten sonra fıskiyelerin yanındaki açık hava büfesine doğru ilerle.",
+        "hours": "Nisan–Ekim 10.00–17.30. Kasım–Mart 09.00–16.00.",
+        "fee": "Yetişkin €15, 2–12 yaş €7, bebekler ücretsiz."
+      },
+      "de": {
+        "name": "Ocean Aquarium Protaras",
+        "tagline": "Aquarien und ein Rundgang im Freien",
+        "body": "Plane Zeit für die Becken und die Außenwege ein. Stell dich seitlich ans Pinguinfenster und warte für ein Foto durch die Scheibe auf einen ruhigen Moment.",
+        "context": "Die Anlage verbindet Innenausstellungen mit Außengehegen. Der größte Teil ist mit Kinderwagen oder Rollstuhl zugänglich.",
+        "walk": "Fahre zum Ocean Aquarium in Paralimni und nutze den Besucherparkplatz. Geh vom Eingang in Richtung des Außenkiosks an den Springbrunnen.",
+        "transport": "Fahre zum Ocean Aquarium in Paralimni und nutze den Besucherparkplatz. Geh vom Eingang in Richtung des Außenkiosks an den Springbrunnen.",
+        "hours": "Apr.–Okt. 10:00–17:30 Uhr. Nov.–März 09:00–16:00 Uhr.",
+        "fee": "Erwachsene 15 €, Kinder von 2–12 Jahren 7 €, Kleinkinder kostenlos."
+      },
+      "pl": {
+        "name": "Ocean Aquarium w Protaras",
+        "tagline": "Akwaria i spacer po ogrodzie",
+        "body": "Zostaw czas na zbiorniki i ścieżki na zewnątrz. Stań z boku szyby przy pingwinach i poczekaj na spokojny moment do zdjęcia.",
+        "context": "Obiekt łączy wystawy w budynkach z wybiegami na zewnątrz. Po większości terenu można poruszać się z wózkiem dziecięcym lub inwalidzkim.",
+        "walk": "Jedź do Ocean Aquarium w Paralimni i skorzystaj z parkingu dla gości. Od wejścia kieruj się do kiosku przy fontannach.",
+        "transport": "Jedź do Ocean Aquarium w Paralimni i skorzystaj z parkingu dla gości. Od wejścia kieruj się do kiosku przy fontannach.",
+        "hours": "Kwiecień–październik 10:00–17:30, listopad–marzec 09:00–16:00.",
+        "fee": "Dorośli 15 €, dzieci w wieku 2–12 lat 7 €, niemowlęta bezpłatnie."
+      }
+    }
+  },
+  {
+    "slug": "waterworld-waterpark",
+    "area": "west",
+    "kind": "waterpark",
+    "region": "Ayia Napa",
+    "manager": "WaterWorld Themed Waterpark",
+    "localAuthority": false,
+    "query": "WaterWorld Themed Waterpark Ayia Napa Cyprus",
+    "coordinates": [],
+    "trailhead": [],
+    "address": "18 Ayia Thekla Road, Ayia Napa",
+    "source": "https://waterworldwaterpark.com/prices/",
+    "photoSource": "https://waterworldwaterpark.com/wp-content/uploads/2025/02/rides-attractions-2-1500x1000.jpg",
+    "image": "/nearby/waterworld-waterpark.webp",
+    "related": [
+      "makronissos-beach",
+      "ayia-napa-marina"
+    ],
+    "length": 0,
+    "duration": 0,
+    "phone": "+357 23 724444",
+    "facilities": [],
+    "lifeguard": false,
+    "text": {
+      "en": {
+        "name": "WaterWorld Themed Waterpark",
+        "tagline": "Greek mythology on the slides and pools",
+        "body": "Start by reading the ride signs near the entrance and choose a pool or slide that suits your group. Take photos from the pedestrian areas around the pools.",
+        "context": "The park uses Greek mythology to tie together its slides and water attractions. Keep a meeting point in mind if your group splits up for different rides.",
+        "walk": "Use the WaterWorld entrance at 18 Ayia Thekla Road. Check the seasonal timetable before setting out, then agree on an easy meeting point inside.",
+        "transport": "Use the WaterWorld entrance at 18 Ayia Thekla Road. Check the seasonal timetable before setting out, then agree on an easy meeting point inside.",
+        "hours": "See visiting information before setting out.",
+        "fee": "",
+        "notice": "Bring swimwear and check each ride’s height rules before queuing."
+      },
+      "zh": {
+        "name": "水世界主题水上乐园",
+        "tagline": "把希腊神话搬进滑道和泳池",
+        "body": "进园先读设施入口的说明，再选适合同行者的泳池或滑道。想拍照，可以站在泳池周围的人行区取景。",
+        "context": "园内滑道和水上设施以希腊神话为主题。同行者分开玩不同项目时，可以先约好集合的位置。",
+        "walk": "从圣特克拉路 18 号的水世界入口进园。出发前查看当季开放时间，入园后先约一个好找的集合点。",
+        "transport": "从圣特克拉路 18 号的水世界入口进园。出发前查看当季开放时间，入园后先约一个好找的集合点。",
+        "hours": "出发前查看场馆开放安排。",
+        "fee": "",
+        "notice": "带泳衣，排队前先查看各项设施的身高要求。"
+      },
+      "el": {
+        "name": "Θεματικό Υδάτινο Πάρκο WaterWorld",
+        "tagline": "Ελληνική μυθολογία σε νεροτσουλήθρες και πισίνες",
+        "body": "Διάβασε τις πινακίδες των δραστηριοτήτων και διάλεξε πισίνα ή νεροτσουλήθρα για την παρέα σου. Βγάλε φωτογραφίες από τους πεζόδρομους γύρω από τις πισίνες.",
+        "context": "Η ελληνική μυθολογία συνδέει τις νεροτσουλήθρες και τα παιχνίδια του πάρκου. Ορίστε σημείο συνάντησης αν χωριστείτε για διαφορετικές δραστηριότητες.",
+        "walk": "Η είσοδος είναι στην οδό Αγίας Θέκλας 18. Δες το εποχικό ωράριο πριν φύγεις και ορίστε ένα ευδιάκριτο σημείο συνάντησης.",
+        "transport": "Η είσοδος είναι στην οδό Αγίας Θέκλας 18. Δες το εποχικό ωράριο πριν φύγεις και ορίστε ένα ευδιάκριτο σημείο συνάντησης.",
+        "hours": "Δες τις πληροφορίες επίσκεψης πριν ξεκινήσεις.",
+        "fee": "",
+        "notice": "Πάρε μαγιό και δες τους περιορισμούς ύψους πριν μπεις στην ουρά."
+      },
+      "tr": {
+        "name": "WaterWorld Temalı Su Parkı",
+        "tagline": "Kaydırak ve havuzlarda Yunan mitolojisi",
+        "body": "Girişteki kullanım tabelalarını oku ve grubuna uygun havuz ya da kaydırağı seç. Fotoğraf için havuzların çevresindeki yaya alanlarını kullan.",
+        "context": "Parkın kaydırak ve su oyunlarının ortak teması Yunan mitolojisidir. Farklı etkinliklere ayrılacaksanız bir buluşma noktası belirleyin.",
+        "walk": "Agia Thekla Yolu 18 numaradaki WaterWorld girişini kullan. Yola çıkmadan sezon saatlerine bak ve içeride kolay bulunan bir buluşma yeri seç.",
+        "transport": "Agia Thekla Yolu 18 numaradaki WaterWorld girişini kullan. Yola çıkmadan sezon saatlerine bak ve içeride kolay bulunan bir buluşma yeri seç.",
+        "hours": "Yola çıkmadan ziyaret bilgilerine bak.",
+        "fee": "",
+        "notice": "Mayo getir ve sıraya girmeden önce boy sınırlarına bak."
+      },
+      "de": {
+        "name": "WaterWorld-Themenwasserpark",
+        "tagline": "Griechische Mythologie zwischen Rutschen und Becken",
+        "body": "Lies die Hinweise an den Attraktionen und wähle ein passendes Becken oder eine Rutsche. Fotografiere von den Fußwegen rund um die Becken aus.",
+        "context": "Die griechische Mythologie verbindet die Rutschen und Wasserattraktionen des Parks. Vereinbart einen Treffpunkt, wenn sich eure Gruppe aufteilt.",
+        "walk": "Nimm den Eingang an der Agia Thekla Road 18. Sieh vor der Abfahrt in den saisonalen Kalender und vereinbare drinnen einen gut sichtbaren Treffpunkt.",
+        "transport": "Nimm den Eingang an der Agia Thekla Road 18. Sieh vor der Abfahrt in den saisonalen Kalender und vereinbare drinnen einen gut sichtbaren Treffpunkt.",
+        "hours": "Prüfe vor der Abfahrt die Besuchsinformationen.",
+        "fee": "",
+        "notice": "Bring Badekleidung mit und prüfe vor dem Anstehen die Größenbeschränkungen."
+      },
+      "pl": {
+        "name": "Park Wodny WaterWorld",
+        "tagline": "Mitologia grecka przy zjeżdżalniach i basenach",
+        "body": "Przeczytaj oznaczenia atrakcji i wybierz basen lub zjeżdżalnię dla swojej grupy. Zdjęcia rób z ciągów pieszych wokół basenów.",
+        "context": "Motywy mitologii greckiej łączą zjeżdżalnie i wodne atrakcje. Ustalcie miejsce spotkania, jeśli wybierzecie różne atrakcje.",
+        "walk": "Skorzystaj z wejścia przy Agia Thekla Road 18. Sprawdź godziny na dany sezon i umów się na spotkanie w łatwo dostępnym miejscu.",
+        "transport": "Skorzystaj z wejścia przy Agia Thekla Road 18. Sprawdź godziny na dany sezon i umów się na spotkanie w łatwo dostępnym miejscu.",
+        "hours": "Przed wyjazdem sprawdź informacje dla zwiedzających.",
+        "fee": "",
+        "notice": "Zabierz strój kąpielowy i przed wejściem do kolejki sprawdź ograniczenia wzrostu."
       }
     }
   }

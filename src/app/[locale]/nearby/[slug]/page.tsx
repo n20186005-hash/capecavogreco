@@ -43,7 +43,7 @@ export default async function GuidePage({ params }: Props) {
   const text = copy[locale];
   if (!place || !text) notFound();
   setRequestLocale(locale);
-  const { name, body, context, tagline, walk, hours: postedHours, fee: postedFee } = place.text[locale];
+  const { name, body, context, tagline, walk, notice, hours: postedHours, fee: postedFee } = place.text[locale];
   const map = maps(place);
   const related = place.related.flatMap(slug => places.filter(record => record.slug === slug));
   const kind = text[place.kind as Label];
@@ -56,7 +56,7 @@ export default async function GuidePage({ params }: Props) {
   const chapel = place.kind === 'church';
   const museum = place.kind === 'museum';
   const outdoor = ['trail', 'natural', 'harbour'].includes(place.kind);
-  const prep = beach ? text.water : museum ? text.museumPrep : chapel ? text.churchPrep : text.shoes;
+  const prep = notice || (beach ? text.water : museum ? text.museumPrep : chapel ? text.churchPrep : text.shoes);
   const time = museum || chapel || place.kind === 'heritage' ? text.venueTime : text.early;
   const hours = postedHours || (beach ? text.beachHours : place.kind === 'park' ? text.daylight
     : chapel ? text.chapelHours : place.kind === 'trail' ? text.trailHours : text.outdoorHours);

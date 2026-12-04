@@ -36,6 +36,7 @@ export type Place = {
     hours: string;
     fee: string;
     transport?: string;
+    notice?: string;
   }>;
 };
 export type Label = keyof typeof copy.en;
