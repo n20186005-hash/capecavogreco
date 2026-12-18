@@ -165,12 +165,12 @@
         "structuredContent": [
           { "type": "paragraph", "text": "Jako chroniony obszar Natura 2000, Cape Greco wymaga najwyższych standardów zachowania odwiedzających. Poniższe siedem zasad Leave No Trace (LNT) zaadaptowano z frameworku opracowanego przez międzynarodowe centrum LNT i popartego przez Wydział Lasów Cypru dla wszystkich państwowych terenów leśnych." },
           { "type": "list", "ordered": true, "items": [
-            "Planuj i przygotuj się: sprawdź sezonową pogodę i ostrzeżenia o klifach na dwóch panelach informacyjnych; zabierz co najmniej 1,5 l wody na osobę; unikaj wchodzenia do jaskiń w pojedynkę.",
+            "Przed wyjściem sprawdź pogodę i zabierz wodę do picia. Przestrzegaj oznakowania i nie wchodź do zamkniętej strefy Jaskiń Morskich.",
             "Podróżuj i obozuj na trwałych powierzchniach: pozostań na oznakowanych szlakach; chodź tylko po skale lub utartych ścieżkach, by unikać deptania kruchych biokrust i endemicznych Limonium. Obozowanie jest zabronione w całym rezerwacie.",
             "Pozbywaj się odpadów właściwie: wynieś WSZYSTKIE odpady, w tym niedopałki i obierki owoców. W rezerwacie nie ma koszy na śmieci; pojemniki znajdują się przy zachodnim parkingu.",
             "Zostaw to, co znalazłeś: nie ruszaj ani nie zabieraj kamyków, krzemieni z skamielinami, skorup ceramiki ani muszli; te ostatnie są ważnym mikrosiedliskiem dla przybrzeżnych ślimaków.",
             "Minimalizuj wpływ ognia: otwarte ogniska, przenośne grille i jednorazowe BBQ są ściśle zabronione na mocy Prawa Leśnego (Rozdz. 130, § 13). Naruszenia karane stałą grzywną 250 €.",
-            "Szanuj dziką faunę: zachowaj minimalny dystans 200 m od każdego wyjścia mniszki na brzeg; nie używaj flesza wewnątrz jaskiń (przeszkadza nietoperzom i pisklętom sokoła); psy trzymaj na smyczy 1,5 m.",
+            "Zachowaj odstęp od ssaków morskich i gniazdujących ptaków. Trzymaj się oznakowanych szlaków i prowadź psa na smyczy.",
             "Bądź uprzejmy dla innych: wyłączaj sprzęt audio; szanuj spokój cerkwi podczas liturgii; ustępuj miejsca idącym pod górę na wąskich ścieżkach."
           ] }
         ]
@@ -186,11 +186,11 @@
       },
       {
         "question": "Czy wstęp do Cape Cavo Greco jest bezpłatny?",
-        "answer": "Tak, Cape Cavo Greco jest państwowym lasem i publicznym stanowiskiem Natura 2000, bezpłatnym przez cały rok, 24 godziny na dobę. Nie ma biletów wstępu, bramek ani wymogu rezerwacji. Parking jest również bezpłatny na wszystkich wyznaczonych parkingach."
+        "answer": "Tak, Cape Cavo Greco jest państwowym lasem i publicznym stanowiskiem Natura 2000, bezpłatnym przez cały rok, 24 godziny na dobę. Nie ma biletów wstępu, bramek ani wymogu rezerwacji. Parking jest również bezpłatny na wszystkich wyznaczonych parkingach. Wstęp do zamkniętej strefy Jaskiń Morskich i skakanie z klifów do wody są zabronione. Erozja sprawia, że skały są niestabilne. Pozostań po zewnętrznej stronie ogrodzenia i przestrzegaj oznakowania."
       },
       {
         "question": "Gdzie są najlepsze miejsca do pływania?",
-        "answer": "Pływanie jest możliwe w kilku małych zatoczkach kuspate wzdłuż północnego wybrzeża (strona zatoki Famagusty), gdzie energia falowa jest niższa, a wapienne podłoże tworzy naturalne baseny skalne. Południowe klify (otwarte morze) są niebezpieczne do pływania ze względu na nieprzewidywalną spoistość. Zdecydowanie zaleca się obuwie do wody na płaskich podeszwach."
+        "answer": "Jeśli warunki i oznakowanie na to pozwalają, na kąpiel wybierz zatokę Konnos. W zamkniętej strefie Jaskiń Morskich obowiązuje zakaz wstępu i skakania z klifów."
       },
       {
         "question": "Czy na terenie są toalety lub jedzenie?",
@@ -198,7 +198,7 @@
       },
       {
         "question": "Czy Cape Greco jest dostępne dla wózków inwalidzkich lub dziecięcych?",
-        "answer": "Główny zachodni parking, dwie główne platformy widokowe i droga dojazdowa do kaplicy są utwardzone i dostępne dla wózków inwalidzkich, z wyznaczonymi miejscami parkingowymi dla niepełnosprawnych. Jednak jaskinie morskie, większość szlaków pieszych i naturalny łuk Mostu Zakochanych wymagają nierównych wapiennych schodów i nie są dostępne dla standardowych wózków ani wózków dziecięcych."
+        "answer": "Zamknięta strefa Jaskiń Morskich jest niedostępna dla zwiedzających. Na wielu ścieżkach nadmorskich występują nierówne skały wapienne i stopnie. Przed wyjściem sprawdź dostęp do wybranego miejsca."
       },
       {
         "question": "Czy mogę zabrać psa do Cape Greco?",
@@ -217,8 +217,8 @@
         "answer": "Obserwacje są najczęstsze między listopadem a marcem, gdy otwarte morze pędzi foki do osłoniętych zachodnich jaskiń. O każdej porze roku należy zachować ustawowy dystans obserwacji minimum 200 metrów, a podpłynięcie do wylegującej się foki jest przestępstwem na mocy Prawa 153(I)/2003, zagrożonym grzywną do 85 000 €."
       },
       {
-        "question": "Jakie są główne ostrzeżenia dotyczące bezpieczeństwa pływania?",
-        "answer": "Między połową lipca a początkiem września fioletowe flagi przy głównych zatoczkach mogą wskazywać na zakwity Pelagia noctiluca (meduz). Południowe klify podlegają silnym prądom wstecznym przy południowych wiatrach; cypryjska Służba Meteorologiczna wydaje dwa razy dziennie prognozę stanu morza. Przy każdym wejściu do jaskini należy mieć kamizelkę asekuracyjną; nigdy nie wchodź do jaskini w pojedynkę ani przy przypływie."
+        "question": "Czy można wejść do Jaskiń Morskich w Ayia Napa lub skakać z klifów?",
+        "answer": "Wstęp do zamkniętej strefy Jaskiń Morskich i skakanie z klifów do wody są zabronione. Erozja sprawia, że skały są niestabilne. Pozostań po zewnętrznej stronie ogrodzenia i przestrzegaj oznakowania."
       }
     ]
   },
@@ -298,12 +298,12 @@
     "title": "Jak się dostać – lokalizacja i dojazd do Cape Cavo Greco",
     "fromCenter": "Z centrum Ayia Napa",
     "fromCenterDesc": "Odległość około 5,2 km (drogą) na południowy wschód od głównego placu Ayia Napa. Kieruj się brązowymi znakami Parku Narodowego przez aleję Nissi i drogę wybrzeża Cape Greco.",
-    "fromStation": "Z dworca autobusowego Ayia Napa",
-    "fromStationDesc": "Lokalna linia autobusowa 101 (Ayia Napa – Protaras, operator OSEA) zatrzymuje się przy zachodnim wejściu na cypel; częstotliwość około 30 minut między majem a październikiem.",
+    "fromStation": "Przystanki autobusowe w centrum Ayia Napa",
+    "fromStationDesc": "Dojazd · Z przystanku Agia Napa Square 2 (40106) jedź linią 101 w stronę Protaras i Paralimni. W zależności od celu wysiądź na Sea Caves 2 (40514), Kavo Gkreko 2 (40311) lub Konnos Beach 2 (40224).",
     "fromAirport": "Z międzynarodowego lotniska Larnaka (LCA)",
     "fromAirportDesc": "Odległość drogowa około 67 km, przez autostradę A3 (Larnaka–Ayia Napa). Czas przejazdu około 50 minut. Wynajem auta lub licencjonowany taksówka lotniskowa to zalecany środek transportu.",
     "publicTransport": "Sieć autobusów publicznych",
-    "publicTransportDesc": "Autobusy międzymiastowe z Nikozji, Limassolu i Larnaki kończą bieg na dworcu Ayia Napa; przesiadka na lokalną linię 101 lub 102 wg powyższego.",
+    "publicTransportDesc": "Przed wyjazdem sprawdź rozkład OSEA dla dojazdu linią 101 i powrotu linią 102. Zapisz godzinę ostatniego autobusu z przystanku powrotnego.",
     "walking": "Pieszo / trekking",
     "walkingDesc": "Szlak długodystansowy E4 wchodzi do rezerwatu od zachodu przez promenadę Ayia Napa; odległość pieszo od klasztoru Ayia Napa to 6,8 km (ok. 1 h 20 min).",
     "driving": "Prywatny pojazd (auto, skuter, quad)",
@@ -336,13 +336,13 @@
         "distance": "ok. 6,3 km (w jedną stronę)",
         "duration": "2,5–3 h",
         "elevation": "+82 m / −54 m łącznie",
-        "summary": "Wymagający liniowy trawers grzbietu od zachodniego wejścia aż do zatoki Konnos na wschodzie. Obejmuje eksponowane odcinki krawędzi klifu, luźny wapienny gruz i dwa niezabezpieczone podejścia do jaskiń morskich. Nie podejmuj przy mokrej pogodzie ani powyżej 32 °C. Wymaga solidnych butów i 1,5 l wody na osobę.",
+        "summary": "Na wybrzeżu w pobliżu zatoki Konnos są odsłonięte odcinki i nierówny teren. Trzymaj się otwartych, oznakowanych szlaków i zawróć, jeśli przejście jest zamknięte. Omijaj zamkniętą strefę Jaskiń Morskich w Ayia Napa.",
         "steps": [
           "Rozpocznij przy zachodnim głównym parkingu (panel informacyjny sokoła Eleonory) i wejdź na początkowy stok gruzowy Południowego Grzbietu Klifu.",
-          "Dotrzyj do Jaskini Cyklopa (Spilia tou Kiklopa) na kilometrze 1,3 – obserwuj wejście do jaskini z góry; nie wchodź do komory na poziomie morza bez wykwalifikowanego przewodnika.",
+          "Idź oznakowanym szlakiem i stosuj się do informacji o zamknięciach. Trzymaj się z dala od krawędzi klifów i terenów zamkniętych.",
           "Przetnij centralny płaskowyż makii (kilometr 2,4 do 4,1), mijając dwa kwadraty monitoringu Natura 2000 i subpopulację Tulipa cypria (kwitnie tylko w marcu).",
           "Zejdź wschodnimi wapiennymi schodami do górnego punktu widokowego Blue Lagoon (kilometr 5,2, spadek 38 m).",
-          "Podążaj ostatnim 1,1 km brukowanej kamieniem ścieżki mułów w dół do placu piknikowego zatoki Konnos, gdzie autobus powrotny (linia 102) lub postój taksówek kończą trawers."
+          "Jeśli wracasz do Ayia Napa, sprawdź rozkład linii 102 z przystanku Konnos Beach 1 (40309)."
         ]
       }
     ]
@@ -352,7 +352,7 @@
     "spots": [
       {
         "title": "Jaskinie morskie w pobliżu Cape Cavo Greco",
-        "description": "Miejsce, gdzie zrobisz najbardziej spektakularne zdjęcia jaskiń morskich.",
+        "description": "Fotografuj jaskinie spoza zamkniętej strefy. Pozostań za barierkami i trzymaj się z dala od krawędzi klifu.",
         "location": "Wybrzeże",
         "image": "/gallery/cape-cavo-greco (1).jpg"
       },
@@ -383,7 +383,7 @@
       {
         "name": "Jaskinie Morskie (Sea Caves Ayia Napa)",
         "tag": "Ikona",
-        "description": "Podpisowe krasowe jaskinie morskie wyrzeźbione w południowych klifach. Najlepiej eksplorowane kajakiem lub wycieczką łodzią z Ayia Napa; skoki do wody są bezpieczne tylko w lokalnie oznaczonych miejscach."
+        "description": "Wstęp do zamkniętej strefy Jaskiń Morskich i skakanie z klifów do wody są zabronione. Erozja sprawia, że skały są niestabilne. Pozostań po zewnętrznej stronie ogrodzenia i przestrzegaj oznakowania."
       },
       {
         "name": "Kamara Tou Koraka (Most Zakochanych)",
@@ -610,20 +610,25 @@
     "subtitle": "Jak dojechać, co zobaczyć i gotowy plan na pół dnia",
     "intro": "Cape Greco leży zaledwie 5 km na południowy wschód od centrum Ayia Napa, więc jest naturalną bazą wypadową. Większość podróżnych nocuje w Ayia Napa lub Protaras i wybiera się na półdniową wycieczkę do morskich jaskiń, punktów widokowych i plaż cypla.",
     "transportTitle": "Dojazd z Ayia Napa do Cape Greco",
-    "byBusTitle": "Autobusem (linia 101)",
-    "byBusText": "Lokalny autobus OSEA 101 (Ayia Napa – Protaras) zatrzymuje się przy zachodnim wejściu na cypel około co 30 minut między majem a październikiem. Przejazd z terminala Ayia Napa trwa około 15 minut i kosztuje kilka euro.",
+    "byBusTitle": "Autobusem OSEA (101 i 102)",
+    "byBusText": "Dojazd · Z przystanku Agia Napa Square 2 (40106) jedź linią 101 w stronę Protaras i Paralimni. W zależności od celu wysiądź na Sea Caves 2 (40514), Kavo Gkreko 2 (40311) lub Konnos Beach 2 (40224).",
+    "byBusReturn": "Powrót · Wsiądź do autobusu 102 w stronę Agia Napa na przystanku Sea Caves 1 (40513), Kavo Gkreko 1 (40310) lub Konnos Beach 1 (40309). W centrum wysiądź na Agia Napa Square 1 (40105).",
+    "busTimetableLink": "Aktualny rozkład OSEA",
+    "busStopsLink": "Oficjalna lista przystanków OSEA",
     "byCarTitle": "Samochodem, skuterem lub taksówką",
     "byCarText": "Jedź 5,2 km na południowy wschód aleją Nissi i drogą wybrzeża Cape Greco (ok. 10 minut). Bezpłatny parking dostępny jest zarówno przy zachodnim, jak i konnoskim wejściu; taksówki i wypożyczalnie e-skuterów są powszechne w Ayia Napa.",
     "itineraryTitle": "Plan na pół dnia (09:00–13:00)",
+    "seaCavesNotice": "Wstęp do zamkniętej strefy Jaskiń Morskich i skakanie z klifów do wody są zabronione. Erozja sprawia, że skały są niestabilne. Pozostań po zewnętrznej stronie ogrodzenia i przestrzegaj oznakowania.",
+    "seaCavesNoticeLink": "Komunikat cypryjskiego centrum ratownictwa o Jaskiniach Morskich",
     "steps": [
-      { "time": "09:00", "title": "Start przy Jaskiniach Morskich", "text": "Przyjedź wcześnie, by sfotografować słynne krasowe jaskinie morskie przed tłumami i południowym upałem. Z portu Ayia Napa wypływają też kajaki do jaskiń." },
+      { "time": "09:00", "title": "Widok na Jaskinie Morskie spoza ogrodzenia", "text": "Fotografuj jaskinie spoza zamkniętej strefy. Pozostań za barierkami i trzymaj się z dala od krawędzi klifu." },
       { "time": "10:30", "title": "Most Zakochanych i punkt zachodu słońca", "text": "Przejdź łatwym 15-minutowym szlakiem od głównego parkingu do naturalnego wapiennego łuku (Most Zakochanych) i ogrodzonej platformy widokowej na krawędzi klifu." },
       { "time": "11:30", "title": "Kaplica Agioi Anargyroi", "text": "Przespaceruj się 700 m do bielonej bizantyjskiej kaplicy z niebieską kopułą — cichego, fotogenicznego punktu orientacyjnego otoczonego makiją." },
       { "time": "12:30", "title": "Kąpiel w zatoce Konnos", "text": "Zakończ kąpielą lub sportami wodnymi w zatoce Konnos, osłoniętej złotej plaży na wschodnim skraju parku." }
     ],
     "photoTitle": "Najlepsze miejsca na zdjęcia",
-    "photoText": "Blue Lagoon, Most Zakochanych, skupisko Jaskiń Morskich i punkt zachodu słońca na krawędzi klifu to najczęściej udostępniane widoki na cyplu — weź obiektyw szerokokątny i buty do wody.",
+    "photoText": "Do fotografowania wybrzeża wybierz otwarte punkty widokowe. W okolicy Jaskiń Morskich pozostań za barierkami i z dala od krawędzi klifu.",
     "faqQ": "Czy mogę odwiedzić Cape Greco z Ayia Napa bez samochodu?",
-    "faqA": "Tak. Linia autobusowa 101 łączy terminal Ayia Napa z zachodnim wejściem na cypel około co 30 minut w sezonie, a wielu odwiedzających bierze też udział w wycieczce łodzią z portu Ayia Napa do Jaskiń Morskich."
+    "faqA": "Tak. Na przylądek dojedziesz autobusem OSEA 101, a do Ayia Napa wrócisz linią 102. Przed wejściem do autobusu sprawdź docelowy przystanek i zaplanuj powrót."
   }
 }

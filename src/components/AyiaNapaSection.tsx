@@ -4,6 +4,11 @@ import { useTranslations } from 'next-intl';
 
 type Step = { time: string; title: string; text: string };
 
+const oseaTimetableUrl = 'https://osea.com.cy/en/bus-routes/';
+const oseaStopsUrl = 'https://osea.com.cy/en/bus-routes-stops-en/';
+const seaCavesNoticeUrl =
+  'https://www.gov.cy/amyna/anakoinosi-tou-ksed-anaforika-me-epicheirisi-erevnas-kai-diasosis-stin-periochi-ton-thalassinon-spilion-agias-napas/';
+
 export default function AyiaNapaSection() {
   const t = useTranslations('dayTrip');
   const steps = t.raw('steps') as Step[];
@@ -41,6 +46,21 @@ export default function AyiaNapaSection() {
             <p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
               {t('byBusText')}
             </p>
+            <p className="mt-2 text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+              {t('byBusReturn')}
+            </p>
+            <ul className="mt-3 space-y-2 text-sm" style={{ color: 'var(--text-primary)' }}>
+              <li>
+                <a className="underline underline-offset-4" href={oseaTimetableUrl}>
+                  {t('busTimetableLink')}
+                </a>
+              </li>
+              <li>
+                <a className="underline underline-offset-4" href={oseaStopsUrl}>
+                  {t('busStopsLink')}
+                </a>
+              </li>
+            </ul>
           </div>
           <div
             className="rounded-xl p-5"
@@ -58,6 +78,15 @@ export default function AyiaNapaSection() {
         <h3 className="text-xl font-semibold mb-4" style={{ color: 'var(--text-primary)' }}>
           {t('itineraryTitle')}
         </h3>
+        <div
+          className="mb-5 rounded-xl border p-4 text-sm leading-relaxed"
+          style={{ background: 'var(--bg-tertiary)', borderColor: 'var(--border-color)', color: 'var(--text-primary)' }}
+        >
+          <p>{t('seaCavesNotice')}</p>
+          <a className="mt-2 inline-block underline underline-offset-4" href={seaCavesNoticeUrl}>
+            {t('seaCavesNoticeLink')}
+          </a>
+        </div>
         <ol className="space-y-4 mb-10">
           {steps.map((s, i) => (
             <li key={i} className="flex gap-4">

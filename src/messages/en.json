@@ -165,12 +165,12 @@
         "structuredContent": [
           { "type": "paragraph", "text": "As a protected Natura 2000 site, Cape Greco demands the highest standards of visitor conduct. The following seven Leave No Trace (LNT) principles are adapted from the framework developed by the international LNT Center and endorsed by the Cyprus Department of Forests for all State Forest lands." },
           { "type": "list", "ordered": true, "items": [
-            "Plan ahead and prepare: consult the seasonal weather and cliff-warning notices posted at the two information panels; carry at least 1.5 L of water per person; avoid entering the caves alone.",
+            "Plan ahead and prepare: check the weather, bring drinking water, follow posted closures, and keep out of the restricted Sea Caves area.",
             "Travel and camp on durable surfaces: remain on the waymarked trails; walk only on rock or established footpads to avoid trampling fragile biocrusts and endemic Limonium populations. Camping is prohibited in the entire protected area.",
             "Dispose of waste properly: carry out ALL waste, including cigarette butts and fruit peels. There are no refuse receptacles within the reserve; bin facilities are located at the western car park.",
             "Leave what you find: do not dislodge or remove pebbles, fossiliferous chert, pottery sherds, or marine shells; the latter are important micro-habitat for intertidal gastropods.",
             "Minimise the effects of fire: open fires, portable barbecues, and disposable BBQs are strictly prohibited under the Forests Law (Cap. 130, § 13). Violations incur a fixed penalty of €250.",
-            "Respect wildlife: maintain a minimum distance of 200 m from any Mediterranean monk seal haul-out; do not use flash photography inside the caves (it disturbs roosting bats and Eleonora's falcon nestlings); dogs must be kept on a 1.5 m lead at all times.",
+            "Respect wildlife: give marine mammals and nesting birds plenty of space. Stay on marked paths and keep dogs on a lead.",
             "Be considerate of other visitors: keep audio equipment off; respect the peace of the Orthodox chapel during liturgies; yield to uphill hikers on narrow single-track sections."
           ] }
         ]
@@ -186,11 +186,11 @@
       },
       {
         "question": "Is Cape Cavo Greco free to visit?",
-        "answer": "Yes, Cape Cavo Greco is a State Forest and public Natura 2000 site and is free of charge to visit year-round, 24 hours a day. There is no entrance ticket, no turnstile, and no advance booking requirement. Parking is also free of charge at all designated car parks."
+        "answer": "Yes, Cape Cavo Greco is a State Forest and public Natura 2000 site and is free of charge to visit year-round, 24 hours a day. There is no entrance ticket, no turnstile, and no advance booking requirement. Parking is also free of charge at all designated car parks. Entry to the restricted Sea Caves area and jumping from the cliffs are prohibited. The cliffs are unstable due to erosion. Stay outside the fencing and follow the signs on site."
       },
       {
         "question": "Where are the best swimming spots?",
-        "answer": "Swimming is possible at several small cuspate coves along the northern shore (the Famagusta-facing side), where wave energy is lower and the limestone pavement forms natural rock pools. The southern (open-sea) cliffs are dangerous for swimming due to unpredictable swell. Rubber-soled water shoes are strongly recommended on all rocky entries."
+        "answer": "For swimming, consider Konnos Bay when conditions and local signs allow. The restricted Sea Caves area is closed to visitors and cliff jumping there is prohibited."
       },
       {
         "question": "Are there restrooms or food places in the area?",
@@ -198,7 +198,7 @@
       },
       {
         "question": "Is Cape Greco accessible by wheelchair or with a stroller?",
-        "answer": "The main western car park, the two primary viewpoint platforms, and the chapel approach road are surfaced and wheelchair-accessible, with designated disabled-badge parking bays. However, the sea caves, the majority of the hiking trails, and the Lovers' Bridge natural arch involve irregular limestone steps and cannot be negotiated with a standard wheelchair or a pushchair."
+        "answer": "The restricted Sea Caves area is closed to visitors. Many coastal trails have rough limestone and uneven steps. Check the surfaces and access at your chosen stop before setting out."
       },
       {
         "question": "Can I bring my dog to Cape Greco?",
@@ -217,8 +217,8 @@
         "answer": "Sightings are most frequent between November and March, when open-sea swell drives the seals into the sheltered western caves. At all seasons the statutory minimum observation distance of 200 metres must be maintained, and approaching a hauled-out seal is a criminal offence under Law 153(I)/2003, carrying a maximum penalty of €85,000."
       },
       {
-        "question": "What are the main swimming safety warnings?",
-        "answer": "Between mid-July and early September, purple flags at the main coves may indicate Pelagia noctiluca (jellyfish) blooms. The southern cliffs are subject to strong rip currents on days with southerly winds; the Cyprus Meteorological Service issues twice-daily sea-state forecasts. All cave entries should carry a buoyancy aid; never enter a cave alone or at high tide."
+        "question": "Can you enter the Ayia Napa Sea Caves or jump from the cliffs?",
+        "answer": "Entry to the restricted Sea Caves area and jumping from the cliffs are prohibited. The cliffs are unstable due to erosion. Stay outside the fencing and follow the signs on site."
       }
     ]
   },
@@ -298,12 +298,12 @@
     "title": "How to Get Here – Location & Access Cape Cavo Greco",
     "fromCenter": "From Ayia Napa Town Centre",
     "fromCenterDesc": "Distance approximately 5.2 km (road) southeast from the Ayia Napa main square. Follow the brown National Forest Park signs via Nissi Avenue and the Cape Greco coastal road.",
-    "fromStation": "From Ayia Napa Bus Terminal",
-    "fromStationDesc": "Local bus route 101 (Ayia Napa – Protaras, operated by OSEA) stops at the western entrance of the cape; service frequency is approximately 30 minutes between May and October.",
+    "fromStation": "Bus stops in central Ayia Napa",
+    "fromStationDesc": "Outward · Take 101 towards Protaras and Paralimni from Agia Napa Square 2 (40106). Get off at Sea Caves 2 (40514), Kavo Gkreko 2 (40311) or Konnos Beach 2 (40224), depending on your stop.",
     "fromAirport": "From Larnaca International Airport (LCA)",
     "fromAirportDesc": "Road distance is approximately 67 km, via the A3 motorway (Larnaca–Ayia Napa). Journey time is about 50 minutes. Car rental or licensed airport taxi is the recommended mode.",
     "publicTransport": "Public Bus Network",
-    "publicTransportDesc": "Interurban buses from Nicosia, Limassol, and Larnaca terminate at Ayia Napa bus terminal; transfer to local route 101 or 102 as above.",
+    "publicTransportDesc": "Check OSEA’s current timetable for the outward 101 and return 102 before leaving, and note the last bus for your return stop.",
     "walking": "Walking / Trekking In",
     "walkingDesc": "The E4 European Long Distance Path enters the reserve from the west via Ayia Napa's coastal promenade; walking distance from Ayia Napa monastery is 6.8 km (about 1 h 20 min).",
     "driving": "Private Vehicle (Car, Scooter, Quad)",
@@ -336,13 +336,13 @@
         "distance": "~6.3 km (one-way)",
         "duration": "2 hr 30 min – 3 hr",
         "elevation": "+82 m / −54 m cumulative",
-        "summary": "A demanding linear ridge traverse from the western entrance all the way to Konnos Bay on the eastern side. It includes exposed cliff-edge sections, loose limestone scree, and two unprotected sea-cave approaches. Do not attempt in wet weather or above 32 °C. Requires stout hiking boots and 1.5 L of water per person.",
+        "summary": "The coast near Konnos Bay has exposed stretches and uneven ground. Use open, marked paths and turn back at closures. The restricted Ayia Napa Sea Caves area must be avoided.",
         "steps": [
           "Commence at the western main car park (Eleonora's falcon information panel) and ascend the initial scree slope of the South Cliff Ridge.",
-          "Reach the Cyclops Cave (Spilia tou Kiklopa) at kilometre 1.3 – observe the cave mouth from above; do not enter the sea-level chamber without a qualified guide.",
+          "Follow the waymarked route and any local closures. Stay away from cliff edges and enclosed or restricted areas.",
           "Traverse the central maquis plateau (kilometre 2.4 to 4.1), passing two Natura 2000 monitoring quadrats and the Tulipa cypria subpopulation (flowering March only).",
           "Descend the eastern limestone staircase to the upper Blue Lagoon viewpoint (kilometre 5.2, vertical drop 38 m).",
-          "Follow the final 1.1 km of stone-cobbled mule-track down into Konnos Bay picnic area, where a return bus (route 102) or taxi rank completes the traverse."
+          "For Ayia Napa, check the 102 timetable from Konnos Beach 1 (40309)."
         ]
       }
     ]
@@ -352,7 +352,7 @@
     "spots": [
       {
         "title": "Sea Caves near Cape Cavo Greco",
-        "description": "The place where you can take the most spectacular photos of the sea caves.",
+        "description": "Photograph the caves from outside the restricted area. Keep back from the cliff edge and stay behind barriers.",
         "location": "Coast",
         "image": "/gallery/cape-cavo-greco (1).jpg"
       },
@@ -383,7 +383,7 @@
       {
         "name": "Sea Caves (Sea Caves Ayia Napa)",
         "tag": "Iconic",
-        "description": "The signature karst sea caves carved into the southern cliffs. Best explored by kayak or a boat trip from Ayia Napa; cliff jumping is only safe at the locally marked spots."
+        "description": "Entry to the restricted Sea Caves area and jumping from the cliffs are prohibited. The cliffs are unstable due to erosion. Stay outside the fencing and follow the signs on site."
       },
       {
         "name": "Kamara Tou Koraka (Lovers' Bridge)",
@@ -610,20 +610,25 @@
     "subtitle": "How to get there, what to see, and a ready-made half-day itinerary",
     "intro": "Cape Greco lies just 5 km southeast of central Ayia Napa, so it is the natural base for a visit. Most travellers stay in Ayia Napa or Protaras and make a half-day excursion to the cape's sea caves, viewpoints and beaches.",
     "transportTitle": "Getting from Ayia Napa to Cape Greco",
-    "byBusTitle": "By bus (route 101)",
-    "byBusText": "The OSEA local bus 101 (Ayia Napa – Protaras) stops at the western entrance of the cape roughly every 30 minutes between May and October. The ride from Ayia Napa terminal takes about 15 minutes and costs a few euros.",
+    "byBusTitle": "By OSEA bus (101 and 102)",
+    "byBusText": "Outward · Take 101 towards Protaras and Paralimni from Agia Napa Square 2 (40106). Get off at Sea Caves 2 (40514), Kavo Gkreko 2 (40311) or Konnos Beach 2 (40224), depending on your stop.",
+    "byBusReturn": "Return · Take 102 towards Agia Napa from Sea Caves 1 (40513), Kavo Gkreko 1 (40310) or Konnos Beach 1 (40309). Get off in town at Agia Napa Square 1 (40105).",
+    "busTimetableLink": "Check OSEA’s current timetable",
+    "busStopsLink": "See OSEA’s official stop list",
     "byCarTitle": "By car, scooter or taxi",
     "byCarText": "Drive 5.2 km southeast via Nissi Avenue and the Cape Greco coastal road (about 10 minutes). Free parking is available at both the western and Konnos entrances; taxis and e-scooter rentals are widely available in Ayia Napa.",
     "itineraryTitle": "Half-day itinerary (09:00–13:00)",
+    "seaCavesNotice": "Entry to the restricted Sea Caves area and jumping from the cliffs are prohibited. The cliffs are unstable due to erosion. Stay outside the fencing and follow the signs on site.",
+    "seaCavesNoticeLink": "Read the Cyprus rescue centre’s Sea Caves notice",
     "steps": [
-      { "time": "09:00", "title": "Start at the Sea Caves", "text": "Arrive early to photograph the famous karst sea caves before the crowds and the midday heat. Kayak trips from Ayia Napa harbour also depart for the caves." },
+      { "time": "09:00", "title": "View the Sea Caves from outside the restricted area", "text": "Photograph the caves from outside the restricted area. Keep back from the cliff edge and stay behind barriers." },
       { "time": "10:30", "title": "Lovers' Bridge & Sunset Viewpoint", "text": "Walk the easy 15-minute trail from the main car park to the natural limestone arch (Lovers' Bridge) and the fenced cliff-edge sunset platform." },
       { "time": "11:30", "title": "Agioi Anargyroi Chapel", "text": "Stroll 700 m to the whitewashed Byzantine chapel with its blue dome — a quiet, photogenic landmark surrounded by maquis." },
       { "time": "12:30", "title": "Konnos Bay swim", "text": "Finish with a swim or water-sports session at Konnos Bay, the sheltered golden-sand beach at the eastern edge of the park." }
     ],
     "photoTitle": "Top photo spots",
-    "photoText": "The Blue Lagoon, Lovers' Bridge, the Sea Cave cluster and the cliff-edge sunset point are the most shared views on the Cape — bring a wide-angle lens and water shoes.",
+    "photoText": "For coastal photos, choose open viewpoints. At the Sea Caves, stay behind barriers and well back from the cliff edge.",
     "faqQ": "Can I visit Cape Greco from Ayia Napa without a car?",
-    "faqA": "Yes. Bus route 101 connects Ayia Napa terminal with the cape's western entrance roughly every 30 minutes in season, and many visitors also join a guided boat trip from Ayia Napa harbour to the Sea Caves."
+    "faqA": "Yes. Take OSEA 101 towards the cape and 102 back towards Ayia Napa. Choose your stop before boarding and check the timetable for your return."
   }
 }

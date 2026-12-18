@@ -165,12 +165,12 @@
         "structuredContent": [
           { "type": "paragraph", "text": "Als geschütztes Natura-2000-Gebiet verlangt Cape Greco höchste Standards des Besucherverhaltens. Die folgenden sieben Leave-No-Trace-Prinzipien (LNT) sind dem Rahmen des internationalen LNT-Zentrums entnommen und vom Forstdepartement Zyperns für alle Staatswaldflächen übernommen." },
           { "type": "list", "ordered": true, "items": [
-            "Planen Sie voraus und bereiten Sie sich vor: konsultieren Sie die saisonalen Wetter- und Klippenwarnhinweise an den beiden Informationstafeln; nehmen Sie mindestens 1,5 l Wasser pro Person mit; vermeiden Sie es, die Höhlen allein zu betreten.",
+            "Prüfen Sie vor dem Aufbruch das Wetter und nehmen Sie Trinkwasser mit. Beachten Sie die Sperrungen und betreten Sie den gesperrten Grottenbereich nicht.",
             "Bewegen Sie sich auf belastbaren Flächen: bleiben Sie auf den markierten Wegen; gehen Sie nur auf Fels oder etablierten Pfaden, um das Zertreten fragiler Biokrusten und endemischer Limonium-Bestände zu vermeiden. Zelten ist im gesamten Schutzgebiet verboten.",
             "Entsorgen Sie Abfälle ordnungsgemäß: nehmen Sie ALLE Abfälle mit, einschließlich Zigarettenstummel und Obstschalen. Innerhalb des Reservats gibt es keine Abfallbehälter; Abfallanlagen befinden sich am westlichen Parkplatz.",
             "Lassen Sie zurück, was Sie finden: entfernen Sie keine Kiesel, fossilienhaltigen Chert, Tonscherben oder Muschelschalen; letztere sind wichtiger Mikro-Lebensraum für Gezeiten-Schnecken.",
             "Minimieren Sie die Brandgefahr: offene Feuer, tragbare Grills und Einweg-BBQs sind nach dem Forstgesetz (Cap. 130, § 13) strengstens verboten. Verstöße werden mit einer Feststrafe von 250 € geahndet.",
-            "Respektieren Sie die Tierwelt: halten Sie einen Mindestabstand von 200 m zu jedem Liegeplatz der Mittelmeer-Mönchsrobbe; verwenden Sie in den Höhlen kein Blitzlicht (es stört rastende Fledermäuse und die Nestlinge des Eleonorenfalken); Hunde müssen stets an einer 1,5 m langen Leine geführt werden.",
+            "Halten Sie Abstand zu Meeressäugern und brütenden Vögeln. Bleiben Sie auf markierten Wegen und führen Sie Hunde an der Leine.",
             "Seien Sie rücksichtsvoll gegenüber anderen Besuchern: schalten Sie Audiogeräte aus; respektieren Sie die Stille der orthodoxen Kapelle während der Liturgien; geben Sie auf schmalen Einzelspur-Abschnitten aufsteigenden Wanderern Vorrang."
           ] }
         ]
@@ -186,11 +186,11 @@
       },
       {
         "question": "Ist der Besuch von Cape Cavo Greco kostenlos?",
-        "answer": "Ja, Cape Cavo Greco ist ein Staatswald und öffentliches Natura-2000-Gebiet und das ganze Jahr über rund um die Uhr kostenlos zugänglich. Es gibt keine Eintrittskarte, kein Drehkreuz und keine Voranmeldung. Auch das Parken ist auf allen ausgewiesenen Parkplätzen kostenlos."
+        "answer": "Ja, Cape Cavo Greco ist ein Staatswald und öffentliches Natura-2000-Gebiet und das ganze Jahr über rund um die Uhr kostenlos zugänglich. Es gibt keine Eintrittskarte, kein Drehkreuz und keine Voranmeldung. Auch das Parken ist auf allen ausgewiesenen Parkplätzen kostenlos. Der gesperrte Bereich der Meeresgrotten darf nicht betreten werden. Sprünge von den Klippen sind verboten. Durch Erosion ist der Fels instabil. Bleiben Sie außerhalb der Absperrung und beachten Sie die Schilder vor Ort."
       },
       {
         "question": "Wo sind die besten Badeplätze?",
-        "answer": "Schwimmen ist an mehreren kleinen halbmondförmigen Buchten entlang der Nordküste (der Famagusta zugewandten Seite) möglich, wo die Wellenenergie geringer ist und die Kalksteinplatten natürliche Felsbecken bilden. Die südlichen (hochseitigen) Klippen sind wegen unberechenbarer Dünung zum Schwimmen gefährlich. Bei allen felsigen Einstiegen werden Gummisohlen-Wasserschuhe dringend empfohlen."
+        "answer": "Zum Schwimmen kommt die Konnos-Bucht infrage, wenn die Bedingungen und die Hinweise vor Ort es zulassen. Im gesperrten Grottenbereich sind Zutritt und Klippenspringen verboten."
       },
       {
         "question": "Gibt es Toiletten oder Essensmöglichkeiten in der Umgebung?",
@@ -198,7 +198,7 @@
       },
       {
         "question": "Ist Cape Greco mit dem Rollstuhl oder Kinderwagen zugänglich?",
-        "answer": "Der westliche Hauptparkplatz, die beiden primären Aussichtsplattformen und die Zufahrtsstraße zur Kapelle sind befestigt und rollstuhlgerecht, mit ausgewiesenen Behindertenparkplätzen. Die Meeresgrotten, die meisten Wanderwege und der Naturbogen der Brücke der Liebenden umfassen jedoch unregelmäßige Kalksteinstufen und sind mit einem Standard-Rollstuhl oder Kinderwagen nicht zu bewältigen."
+        "answer": "Der gesperrte Bereich der Meeresgrotten ist für Besucher geschlossen. Viele Küstenwege führen über unebenen Kalkstein und Stufen. Prüfen Sie den Zugang zu Ihrem Ziel vor dem Aufbruch."
       },
       {
         "question": "Darf ich meinen Hund zum Cape Greco mitbringen?",
@@ -217,8 +217,8 @@
         "answer": "Sichtungen sind zwischen November und März am häufigsten, wenn die Hochseidünung die Robben in die geschützten westlichen Höhlen treibt. Zu allen Jahreszeiten muss der gesetzliche Mindestbeobachtungsabstand von 200 Metern eingehalten werden; das Annähern an eine lagernde Robbe ist nach Gesetz 153(I)/2003 eine Straftat mit einer Höchststrafe von 85.000 €."
       },
       {
-        "question": "Was sind die wichtigsten Sicherheitswarnungen beim Schwimmen?",
-        "answer": "Zwischen Mitte Juli und Anfang September können lila Flaggen an den Hauptbuchten auf Blüten von Pelagia noctiluca (Qualle) hinweisen. Die südlichen Klippen sind an Tagen mit südlichen Winden starken Strömungen ausgesetzt; der zypriotische Wetterdienst gibt zweimal täglich Seegangsvorhersagen heraus. Bei allen Höhlengängen sollte eine Schwimmhilfe mitgeführt werden; betreten Sie eine Höhle niemals allein oder bei Hochwasser."
+        "question": "Darf man die Meeresgrotten von Ayia Napa betreten oder von den Klippen springen?",
+        "answer": "Der gesperrte Bereich der Meeresgrotten darf nicht betreten werden. Sprünge von den Klippen sind verboten. Durch Erosion ist der Fels instabil. Bleiben Sie außerhalb der Absperrung und beachten Sie die Schilder vor Ort."
       }
     ]
   },
@@ -298,12 +298,12 @@
     "title": "Anreise – Lage & Zugang Cape Cavo Greco",
     "fromCenter": "Vom Stadtzentrum Agia Napa",
     "fromCenterDesc": "Entfernung ca. 5,2 km (Straße) südöstlich vom Hauptplatz von Agia Napa. Folgen Sie den braunen Nationalforstpark-Schildern über die Nissi Avenue und die Küstenstraße des Cape Greco.",
-    "fromStation": "Vom Busbahnhof Agia Napa",
-    "fromStationDesc": "Die lokale Buslinie 101 (Agia Napa – Protaras, betrieben von OSEA) hält am westlichen Eingang des Kaps; die Frequenz beträgt zwischen Mai und Oktober etwa 30 Minuten.",
+    "fromStation": "Bushaltestellen im Zentrum von Ayia Napa",
+    "fromStationDesc": "Hinfahrt · Nehmen Sie an der Haltestelle Agia Napa Square 2 (40106) die Linie 101 Richtung Protaras und Paralimni. Steigen Sie je nach Ziel an Sea Caves 2 (40514), Kavo Gkreko 2 (40311) oder Konnos Beach 2 (40224) aus.",
     "fromAirport": "Vom Internationalen Flughafen Larnaka (LCA)",
     "fromAirportDesc": "Die Straßenentfernung beträgt ca. 67 km über die Autobahn A3 (Larnaka–Agia Napa). Die Fahrzeit beträgt etwa 50 Minuten. Mietwagen oder ein lizenzierter Flughafentransfer wird empfohlen.",
     "publicTransport": "Öffentliches Busnetz",
-    "publicTransportDesc": "Überlandbusse aus Nikosia, Limassol und Larnaka enden am Busbahnhof Agia Napa; steigen Sie wie oben auf die lokale Linie 101 oder 102 um.",
+    "publicTransportDesc": "Prüfen Sie den aktuellen OSEA-Fahrplan für die Hinfahrt mit der 101 und die Rückfahrt mit der 102. Merken Sie sich die letzte Abfahrt an Ihrer Rückfahrthaltestelle.",
     "walking": "Zu Fuß / Wanderung",
     "walkingDesc": "Der Europäische Fernwanderweg E4 erreicht das Reservat von Westen über die Küstenpromenade von Agia Napa; die Gehdistanz vom Agia-Napa-Kloster beträgt 6,8 km (ca. 1 Std. 20 Min.).",
     "driving": "Privatfahrzeug (Auto, Roller, Quad)",
@@ -336,13 +336,13 @@
         "distance": "~6,3 km (eine Richtung)",
         "duration": "2 Std. 30 Min. – 3 Std.",
         "elevation": "+82 m / −54 m kumuliert",
-        "summary": "Eine anspruchsvolle lineare Gratdurchquerung vom westlichen Eingang bis zur Konnos Bay auf der Ostseite. Sie umfasst exponierte Klippenrand-Abschnitte, lockeren Kalksteinschutt und zwei ungeschützte Zugänge zu Meeresgrotten. Nicht bei nassem Wetter oder über 32 °C versuchen. Erfordert feste Wanderschuhe und 1,5 l Wasser pro Person.",
+        "summary": "An der Küste bei Konnos gibt es ausgesetzte Abschnitte und unebenen Boden. Folgen Sie geöffneten, markierten Wegen und kehren Sie bei Sperrungen um. Meiden Sie den gesperrten Bereich der Meeresgrotten von Ayia Napa.",
         "steps": [
           "Beginnen Sie am westlichen Hauptparkplatz (Informationstafel zum Eleonorenfalken) und steigen Sie den anfänglichen Geröllhang des South Cliff Ridge hinauf.",
-          "Erreichen Sie die Zyklopenhöhle (Spilia tou Kiklopa) bei Kilometer 1,3 – beobachten Sie den Höhleneingang von oben; betreten Sie die Kammer auf Meereshöhe nicht ohne qualifizierten Führer.",
+          "Folgen Sie dem markierten Weg und beachten Sie Sperrungen vor Ort. Halten Sie Abstand zu Klippenkanten und abgesperrten Bereichen.",
           "Durchqueren Sie das zentrale Macchie-Plateau (Kilometer 2,4 bis 4,1) und passieren Sie zwei Natura-2000-Monitoring-Quadrate und die Teilpopulation von Tulipa cypria (Blüte nur im März).",
           "Steigen Sie die östliche Kalksteintreppe zum oberen Blue-Lagoon-Aussichtspunkt hinab (Kilometer 5,2, vertikaler Abstieg 38 m).",
-          "Folgen Sie den letzten 1,1 km des steingepflasterten Maultierpfads hinunter in den Picknickbereich der Konnos Bay, wo ein Rückbus (Linie 102) oder eine Taxistation die Durchquerung abschließt."
+          "Für die Rückfahrt nach Ayia Napa prüfen Sie den Fahrplan der Linie 102 ab Konnos Beach 1 (40309)."
         ]
       }
     ]
@@ -352,7 +352,7 @@
     "spots": [
       {
         "title": "Meeresgrotten bei Cape Cavo Greco",
-        "description": "Der Ort, an dem Sie die spektakulärsten Fotos der Meeresgrotten machen können.",
+        "description": "Fotografieren Sie die Grotten von außerhalb des gesperrten Bereichs. Bleiben Sie hinter den Absperrungen und halten Sie Abstand zur Klippenkante.",
         "location": "Küste",
         "image": "/gallery/cape-cavo-greco (1).jpg"
       },
@@ -383,7 +383,7 @@
       {
         "name": "Meeresgrotten (Sea Caves Ayia Napa)",
         "tag": "Ikonisch",
-        "description": "Die charakteristischen Karst-Meeresgrotten, in die Südklippen gemeißelt. Am besten per Kajak oder mit einer Bootstour ab Agia Napa zu erkunden; Klippenspringen ist nur an den örtlich markierten Stellen sicher."
+        "description": "Der gesperrte Bereich der Meeresgrotten darf nicht betreten werden. Sprünge von den Klippen sind verboten. Durch Erosion ist der Fels instabil. Bleiben Sie außerhalb der Absperrung und beachten Sie die Schilder vor Ort."
       },
       {
         "name": "Kamara Tou Koraka (Brücke der Liebenden)",
@@ -610,20 +610,25 @@
     "subtitle": "Anreise, Sehenswürdigkeiten und ein fertiger Halbtagesplan",
     "intro": "Cape Greco liegt nur 5 km südöstlich des Zentrums von Ayia Napa und ist daher die natürliche Basis für einen Besuch. Die meisten Reisenden übernachten in Ayia Napa oder Protaras und machen einen Halbtagesausflug zu den Meeresgrotten, Aussichtspunkten und Stränden des Kaps.",
     "transportTitle": "Von Ayia Napa nach Cape Greco",
-    "byBusTitle": "Mit dem Bus (Linie 101)",
-    "byBusText": "Der lokale OSEA-Bus 101 (Ayia Napa – Protaras) hält zwischen Mai und Oktober etwa alle 30 Minuten am westlichen Eingang des Kaps. Die Fahrt vom Terminal Ayia Napa dauert etwa 15 Minuten und kostet ein paar Euro.",
+    "byBusTitle": "Mit dem OSEA-Bus (101 und 102)",
+    "byBusText": "Hinfahrt · Nehmen Sie an der Haltestelle Agia Napa Square 2 (40106) die Linie 101 Richtung Protaras und Paralimni. Steigen Sie je nach Ziel an Sea Caves 2 (40514), Kavo Gkreko 2 (40311) oder Konnos Beach 2 (40224) aus.",
+    "byBusReturn": "Rückfahrt · Nehmen Sie die Linie 102 Richtung Agia Napa ab Sea Caves 1 (40513), Kavo Gkreko 1 (40310) oder Konnos Beach 1 (40309). Im Zentrum steigen Sie an Agia Napa Square 1 (40105) aus.",
+    "busTimetableLink": "Aktueller OSEA-Fahrplan",
+    "busStopsLink": "Offizielle OSEA-Haltestellenliste",
     "byCarTitle": "Mit Auto, Roller oder Taxi",
     "byCarText": "Fahren Sie 5,2 km südöstlich über die Nissi Avenue und die Küstenstraße Cape Greco (ca. 10 Minuten). Sowohl am westlichen als auch am Konnos-Eingang gibt es kostenlose Parkplätze; Taxis und E-Scooter-Verleihe sind in Ayia Napa weit verbreitet.",
     "itineraryTitle": "Halbtagesplan (09:00–13:00)",
+    "seaCavesNotice": "Der gesperrte Bereich der Meeresgrotten darf nicht betreten werden. Sprünge von den Klippen sind verboten. Durch Erosion ist der Fels instabil. Bleiben Sie außerhalb der Absperrung und beachten Sie die Schilder vor Ort.",
+    "seaCavesNoticeLink": "Hinweis der zyprischen Rettungsleitstelle zu den Meeresgrotten",
     "steps": [
-      { "time": "09:00", "title": "Start an den Meeresgrotten", "text": "Kommen Sie früh, um die berühmten Karst-Meeresgrotten vor den Menschenmassen und der Mittagshitze zu fotografieren. Vom Hafen Ayia Napa starten auch Kayak-Touren zu den Grotten." },
+      { "time": "09:00", "title": "Blick auf die Meeresgrotten von außerhalb der Absperrung", "text": "Fotografieren Sie die Grotten von außerhalb des gesperrten Bereichs. Bleiben Sie hinter den Absperrungen und halten Sie Abstand zur Klippenkante." },
       { "time": "10:30", "title": "Brücke der Liebenden & Sonnenuntergangs-Punkt", "text": "Gehen Sie vom Hauptparkplatz auf dem einfachen 15-Minuten-Pfad zur natürlichen Kalksteinbrücke (Brücke der Liebenden) und zur eingezäunten Klippe-Plattform für den Sonnenuntergang." },
       { "time": "11:30", "title": "Kapelle Agioi Anargyroi", "text": "Spazieren Sie 700 m zur weiß getünchten byzantinischen Kapelle mit der blauen Kuppel — einem ruhigen, fotogenen Wahrzeichen in der Macchia." },
       { "time": "12:30", "title": "Schwimmen in der Bucht Konnos", "text": "Beenden Sie den Ausflug mit einem Bad oder Wassersport in der Bucht Konnos, dem geschützten goldgelben Sandstrand am östlichen Rand des Parks." }
     ],
     "photoTitle": "Beste Fotomotive",
-    "photoText": "Die Blue Lagoon, die Brücke der Liebenden, das Cluster der Meeresgrotten und der Klippen-Sonnenuntergangspunkt sind die meistgeteilten Ansichten am Kap — bringen Sie ein Weitwinkelobjektiv und Wasserschuhe mit.",
+    "photoText": "Nutzen Sie für Küstenfotos geöffnete Aussichtspunkte. Bleiben Sie an den Meeresgrotten hinter den Absperrungen und halten Sie Abstand zur Klippenkante.",
     "faqQ": "Kann ich Cape Greco von Ayia Napa aus ohne Auto besuchen?",
-    "faqA": "Ja. Die Buslinie 101 verbindet das Terminal Ayia Napa in der Saison etwa alle 30 Minuten mit dem westlichen Eingang des Kaps, und viele Besucher machen zudem eine geführte Bootsfahrt ab dem Hafen Ayia Napa zu den Meeresgrotten."
+    "faqA": "Ja. Nehmen Sie den OSEA-Bus 101 zum Kap und den 102 zurück nach Ayia Napa. Wählen Sie Ihre Haltestelle vor der Fahrt und prüfen Sie die Abfahrtszeit für die Rückfahrt."
   }
 }

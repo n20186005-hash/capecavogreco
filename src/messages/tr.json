@@ -165,12 +165,12 @@
         "structuredContent": [
           { "type": "paragraph", "text": "Korunan bir Natura 2000 alanı olarak Cape Greco, en yüksek ziyaretçi davranış standartlarını gerektirir. Aşağıdaki yedi İz Bırakmayan Kamp (LNT) ilkesi, uluslararası LNT Merkezi tarafından geliştirilen ve Kıbrıs Orman Dairesi tarafından tüm Devlet Orman arazileri için onaylanan çerçeveden uyarlanmıştır." },
           { "type": "list", "ordered": true, "items": [
-            "Önceden planla ve hazırlan: iki bilgi panelinde yayınlanan mevsimsel hava ve uçurum uyarı bildirimlerine danış; kişi başına en az 1,5 L su taşı; mağaralara tek başına girmekten kaçın.",
+            "Yola çıkmadan önce hava durumuna bakın ve yanınıza içme suyu alın. Kapatılan güzergâhlara ilişkin uyarılara uyun ve Deniz Mağaraları’nın kapatılan bölümüne girmeyin.",
             "Dayanıklı yüzeylerde seyahat et ve kamp kur: işaretlenmiş parkurlarda kal; kırılgan biyokabukları ve endemik Limonium popülasyonlarını çiğnememek için yalnızca kaya veya yerleşik ayak izlerinde yürü. Tüm korunan alanda kamp yapmak yasaktır.",
             "Atıkları uygun şekilde at: sigara izmaritleri ve meyve kabukları dahil TÜM atığı kendinle geri götür. Rezerv içinde çöp kutusu yoktur; batı otoparkında çöp kutusu tesisleri bulunur.",
             "Bulduklarını bırak: çakıl taşları, fosilli çört, seramik kırıkları veya deniz kabuklarını yerinden oynatma veya çıkarma; ikincisi gelgit arası gastropodlar için önemli mikro-habitatlardır.",
             "Ateşin etkilerini en aza indir: Ormanlar Kanunu (Mad. 130, § 13) uyarınca açık ateş, taşınabilir barbeküler ve tek kullanımlık barbeküler kesinlikle yasaktır. İhlaller €250 sabit ceza doğurur.",
-            "Vahşi yaşama saygı göster: herhangi bir Akdeniz foku çıkışından minimum 200 m mesafeyi koru; mağaraların içinde flaşlı fotoğraf kullanma (yuvalanan yarasaları ve Eleonora şahini yavrularını rahatsız eder); köpekler her zaman 1,5 m'lik tasma üzerinde tutulmalıdır.",
+            "Deniz memelilerine ve yuva yapan kuşlara yaklaşmayın. İşaretli patikalarda kalın ve köpekleri tasmalı tutun.",
             "Diğer ziyaretçilere saygı göster: sesli ekipmanları kapat; litürjiler sırasında Ortodoks şapelin huzuruna saygı göster; dar tek şeritli bölümlerde yokuş yukarı yürüyüşçülere yol ver."
           ] }
         ]
@@ -186,11 +186,11 @@
       },
       {
         "question": "Cape Cavo Greco'yu ziyaret etmek ücretsiz mi?",
-        "answer": "Evet, Cape Cavo Greco bir Devlet Ormanı ve halka açık Natura 2000 alanıdır ve yıl boyu 24 saat ücretsiz olarak ziyaret edilebilir. Giriş bileti, turnike veya önceden rezervasyon gerekmez. Tüm belirlenmiş otoparklarda da park etmek ücretsizdir."
+        "answer": "Evet, Cape Cavo Greco bir Devlet Ormanı ve halka açık Natura 2000 alanıdır ve yıl boyu 24 saat ücretsiz olarak ziyaret edilebilir. Giriş bileti, turnike veya önceden rezervasyon gerekmez. Tüm belirlenmiş otoparklarda da park etmek ücretsizdir. Deniz Mağaraları’nın kapatılan bölümüne girmek ve kayalıklardan suya atlamak yasaktır. Erozyon nedeniyle kayalıklar sağlam değildir. Çitin dışında kalın ve alandaki uyarı levhalarına uyun."
       },
       {
         "question": "En iyi yüzme noktaları nerelerdir?",
-        "answer": "Yüzme, kuzey kıyısı boyunca (Gazimağusa'ya bakan taraf) dalga enerjisinin daha düşük olduğu ve kireçtaşı döşemesinin doğal taş havuzları oluşturduğu birkaç küçük kütle burunlu koyda mümkündür. Güney (açık deniz) uçurumları, öngörülemeyen dalga nedeniyle yüzmek için tehlikelidir. Tüm kayalık girişlerde lastik tabanlı su ayakkabısı kesinlikle önerilir."
+        "answer": "Hava ve deniz koşulları ile alandaki levhalar izin veriyorsa Konnos Koyu’nda yüzebilirsiniz. Deniz Mağaraları’nın kapatılan bölümüne girmek ve kayalıklardan suya atlamak yasaktır."
       },
       {
         "question": "Bölgede tuvalet veya yiyecek içecek yeri var mı?",
@@ -198,7 +198,7 @@
       },
       {
         "question": "Cape Greco tekerlekli sandalye veya bebek arabası ile erişilebilir mi?",
-        "answer": "Ana batı otoparkı, iki birincil seyir platformu ve şapel yaklaşım yolu asfaltlanmıştır ve tekerlekli sandalye ile erişilebilir, belirlenmiş engelli plakalı otopark bölmeleri mevcuttur. Ancak deniz mağaraları, yürüyüş parkurlarının çoğu ve Sevgili Köprüsü doğal kemergesi düzensiz kireçtaşı basamakları içerir ve standart tekerlekli sandalye veya bebek arabası ile geçilemez."
+        "answer": "Deniz Mağaraları’nın kapatılan bölümü ziyarete kapalıdır. Kıyı patikalarının çoğunda engebeli kireç taşı zemin ve düzensiz basamaklar bulunur. Yola çıkmadan önce gideceğiniz noktanın erişim koşullarını kontrol edin."
       },
       {
         "question": "Köpeğimi Cape Greco'ya getirebilir miyim?",
@@ -217,8 +217,8 @@
         "answer": "Görülmeler en sık Kasım ile Mart arasındadır, bu dönemde açık deniz dalgaları fokları korunan batı mağaralarına sürer. Tüm mevsimlerde yasal minimum 200 metre gözlem mesafesi korunmalıdır ve çıkarılmış bir foka yaklaşmak Kanun 153(I)/2003 uyarınca cezai bir suçtur, maksimum ceza €85.000'dir."
       },
       {
-        "question": "Ana yüzme güvenliği uyarıları nelerdir?",
-        "answer": "Temmuz ortası ile Eylül başı arasında ana koylarda mor bayraklar Pelagia noctiluca (deniz anası) üremesini gösterebilir. Güney uçurumları güneyli rüzgarlı günlerde güçlü rip akıntılarına tabidir; Kıbrıs Meteoroloji Servisi günde iki kez deniz durumu tahmini yayınlar. Tüm mağara girişleri yüzdürme yardımı taşımalıdır; tek başına veya yüksek gelirde asla bir mağaraya girmeyin."
+        "question": "Ayia Napa Deniz Mağaraları’na girmek veya kayalıklardan suya atlamak serbest mi?",
+        "answer": "Deniz Mağaraları’nın kapatılan bölümüne girmek ve kayalıklardan suya atlamak yasaktır. Erozyon nedeniyle kayalıklar sağlam değildir. Çitin dışında kalın ve alandaki uyarı levhalarına uyun."
       }
     ]
   },
@@ -298,12 +298,12 @@
     "title": "Nasıl Gidilir – Konum & Cape Cavo Greco'ya Ulaşım",
     "fromCenter": "Ayia Napa Şehir Merkezinden",
     "fromCenterDesc": "Ayia Napa ana meydanından güneydoğuya yaklaşık 5,2 km (yol) uzaklıkta. Kahverengi Ulusal Orman Parkı tabelalarını Nissi Caddesi ve Cape Greco kıyı yolu üzerinden takip edin.",
-    "fromStation": "Ayia Napa Otobüs Terminalinden",
-    "fromStationDesc": "Yerel otobüs 101 hattı (Ayia Napa – Protaras, OSEA tarafından işletilir) burnun batı girişinde durur; hizmet sıklığı Mayıs ile Ekim arasında yaklaşık 30 dakikadır.",
+    "fromStation": "Ayia Napa merkezindeki otobüs durakları",
+    "fromStationDesc": "Gidiş · Agia Napa Square 2 (40106) durağından Protaras ve Paralimni yönüne giden 101’e binin. Gideceğiniz yere göre Sea Caves 2 (40514), Kavo Gkreko 2 (40311) veya Konnos Beach 2 (40224) durağında inin.",
     "fromAirport": "Larnaka Uluslararası Havalimanından (LCA)",
     "fromAirportDesc": "Yol mesafesi A3 otoyolu (Larnaka–Ayia Napa) üzerinden yaklaşık 67 km'dir. Seyahat süresi yaklaşık 50 dakikadır. Araç kiralama veya lisanslı havalimanı taksisi önerilen ulaşım şeklidir.",
     "publicTransport": "Toplu Otobüs Ağı",
-    "publicTransportDesc": "Lefkoşa, Limasol ve Larnaka'dan gelen şehirler arası otobüsler Ayia Napa otobüs terminalinde sona erer; yukarıda belirtildiği gibi yerel 101 veya 102 hattına aktarım yapın.",
+    "publicTransportDesc": "Yola çıkmadan önce OSEA’nın 101 gidiş ve 102 dönüş saatlerine bakın. Dönerken bineceğiniz duraktan geçen son seferi kontrol edin.",
     "walking": "Yürüyerek / Trekking İle Giriş",
     "walkingDesc": "E4 Avrupa Uzun Yol patikası rezervi batıdan Ayia Napa'nın kıyı gezinti yolu üzerinden girer; Ayia Napa manastırından yürüyüş mesafesi 6,8 km'dir (yaklaşık 1 saat 20 dakika).",
     "driving": "Özel Araç (Otomobil, Scooter, Dört Tekerlek)",
@@ -336,13 +336,13 @@
         "distance": "~6,3 km (tek yön)",
         "duration": "2 saat 30 dk – 3 saat",
         "elevation": "+82 m / −54 m kümülatif",
-        "summary": "Batı girişinden doğudaki Konnos Koyu'na kadar uzanan zorlu doğrusal bir sırt geçişi. Açık uçurum kenarı bölümleri, gevşek kireçtaşı molozu ve iki korumasız deniz mağarası yaklaşımı içerir. Yaşlı havada veya 32 °C üstünde denemeyin. Sağlam yürüyüş botları ve kişi başına 1,5 L su gerekir.",
+        "summary": "Konnos Koyu yakınında rüzgâra açık ve engebeli bölümler vardır. Açık ve işaretli patikaları izleyin, yol kapalıysa geri dönün. Ayia Napa Deniz Mağaraları’nın kapatılan bölümünden uzak durun.",
         "steps": [
           "Batı ana otoparkından (Eleonora şahini bilgi paneli) başlayın ve Güney Uçurum Sırtı'nın başlangıç moloz yamacını tırmanın.",
-          "Kilometre 1.3'te Kiklop Mağarası'na (Spilia tou Kiklopa) ulaşın – mağara ağzını yukarıdan gözlemleyin; kalifiye rehber olmadan deniz seviyesi salonuna girmeyin.",
+          "İşaretli güzergâhı izleyin ve kapatma levhalarına uyun. Uçurum kenarlarından ve kapatılan alanlardan uzak durun.",
           "Orta maki platosunu (kilometre 2.4 ila 4.1) geçerek iki Natura 2000 izleme kadranını ve Tulipa cypria alt popülasyonunu (yalnız Mart çiçek açımı) geçin.",
           "Doğu kireçtaşı merdivenini aşağı doğru inerek üst Mavi Lagün seyir noktasına (kilometre 5.2, düşey düşüş 38 m) ulaşın.",
-          "Son 1,1 km'lik taş döşemeli katır yolunu aşağı doğru Konnos Koyu piknik alanına indirin, burada dönüş otobüsü (102 hattı) veya taksi durağı geçişi tamamlar."
+          "Ayia Napa’ya dönüş için Konnos Beach 1 (40309) durağından geçen 102’nin saatlerine bakın."
         ]
       }
     ]
@@ -352,7 +352,7 @@
     "spots": [
       {
         "title": "Cape Cavo Greco Yakınında Deniz Mağaraları",
-        "description": "Deniz mağaralarının en spektaküler fotoğraflarını çekebileceğiniz yer.",
+        "description": "Mağaraları kapatılan alanın dışından fotoğraflayın. Bariyerlerin arkasında kalın ve uçurum kenarına yaklaşmayın.",
         "location": "Kıyı",
         "image": "/gallery/cape-cavo-greco (1).jpg"
       },
@@ -383,7 +383,7 @@
       {
         "name": "Deniz Mağaraları (Sea Caves Ayia Napa)",
         "tag": "Sembol",
-        "description": "Güney kayalıklarına oyulmuş karakteristik karstik deniz mağaraları. En iyi kano veya Ayia Napa'dan kalkan tekne turuyla keşfedilir; kayalıktan atlamak yalnızca işaretli noktalarda güvenlidir."
+        "description": "Deniz Mağaraları’nın kapatılan bölümüne girmek ve kayalıklardan suya atlamak yasaktır. Erozyon nedeniyle kayalıklar sağlam değildir. Çitin dışında kalın ve alandaki uyarı levhalarına uyun."
       },
       {
         "name": "Kamara Tou Koraka (Aşıklar Köprüsü)",
@@ -610,20 +610,25 @@
     "subtitle": "Nasıl gidilir, ne görülmeli ve hazır bir yarım günlük plan",
     "intro": "Cape Greco, merkezi Ayia Napa'nın sadece 5 km güneydoğusunda yer alır ve bu nedenle ziyaret için doğal bir üs işlevi görür. Çoğu gezgin Ayia Napa veya Protaras'ta kalır ve yarım günlük bir geziyle burnun deniz mağaralarını, manzara noktalarını ve plajlarını ziyaret eder.",
     "transportTitle": "Ayia Napa'dan Cape Greco'ya Ulaşım",
-    "byBusTitle": "Otobüsle (101 numaralı hat)",
-    "byBusText": "OSEA yerel otobüsü 101 (Ayia Napa – Protaras), mayıs–ekim ayları arasında yaklaşık her 30 dakikada bir burnun batı girişinde durur. Ayia Napa terminalinden yolculuk yaklaşık 15 dakika sürer ve birkaç euro tutar.",
+    "byBusTitle": "OSEA otobüsüyle (101 ve 102)",
+    "byBusText": "Gidiş · Agia Napa Square 2 (40106) durağından Protaras ve Paralimni yönüne giden 101’e binin. Gideceğiniz yere göre Sea Caves 2 (40514), Kavo Gkreko 2 (40311) veya Konnos Beach 2 (40224) durağında inin.",
+    "byBusReturn": "Dönüş · Sea Caves 1 (40513), Kavo Gkreko 1 (40310) ya da Konnos Beach 1 (40309) durağından Agia Napa yönüne giden 102’ye binin. Merkezde Agia Napa Square 1 (40105) durağında inin.",
+    "busTimetableLink": "OSEA’nın güncel sefer saatleri",
+    "busStopsLink": "OSEA’nın resmî durak listesi",
     "byCarTitle": "Araba, skuter veya taksiyle",
     "byCarText": "Nissi Caddesi ve Cape Greco sahil yolu üzerinden 5,2 km güneydoğu yönünde yaklaşık 10 dakika sürün. Hem batı hem de Konnos girişlerinde ücretsiz otopark vardır; Ayia Napa'da taksi ve e-skuter kiralama yaygındır.",
     "itineraryTitle": "Yarım günlük plan (09:00–13:00)",
+    "seaCavesNotice": "Deniz Mağaraları’nın kapatılan bölümüne girmek ve kayalıklardan suya atlamak yasaktır. Erozyon nedeniyle kayalıklar sağlam değildir. Çitin dışında kalın ve alandaki uyarı levhalarına uyun.",
+    "seaCavesNoticeLink": "Kıbrıs arama kurtarma merkezinin Deniz Mağaraları duyurusu",
     "steps": [
-      { "time": "09:00", "title": "Deniz Mağaraları'nda başlayın", "text": "Kalabalıktan ve öğle sıcağından önce ünlü karsik deniz mağaralarını fotoğraflamak için erken gelin. Ayia Napa limanından mağaralara kaya kürek (kayak) turları da düzenlenir." },
+      { "time": "09:00", "title": "Deniz Mağaraları’nı kapatılan alanın dışından görün", "text": "Mağaraları kapatılan alanın dışından fotoğraflayın. Bariyerlerin arkasında kalın ve uçurum kenarına yaklaşmayın." },
       { "time": "10:30", "title": "Aşıklar Köprüsü ve Gün Batımı Seyir Noktası", "text": "Ana otoparktan kolay 15 dakikalık patika ile doğal kireçtaşı kemere (Aşıklar Köprüsü) ve çitle çevrili uçurum kıyısı gün batımı platformuna yürüyün." },
       { "time": "11:30", "title": "Agioi Anargyroi Şapeli", "text": "Maki bitki örtüsüyle çevrili, fotojenik ve sakin bir simge olan beyaz badanalı bizans şapeline 700 m yürüyün." },
       { "time": "12:30", "title": "Konnos Koyu'nda yüzme", "text": "Parkın doğu ucundaki korunaklı altın kumlu plaj Konnos Koyu'nda yüzme veya su sporlarıyla bitirin." }
     ],
     "photoTitle": "En iyi fotoğraf noktaları",
-    "photoText": "Blue Lagoon, Aşıklar Köprüsü, Deniz Mağaraları kümesi ve uçurum kıyısındaki gün batımı noktası, burunda en çok paylaşılan manzaralardır — geniş açılı lens ve su ayakkabısı getirin.",
+    "photoText": "Kıyıyı fotoğraflamak için açık seyir noktalarını seçin. Deniz Mağaraları çevresinde bariyerlerin arkasında kalın ve uçurum kenarından uzak durun.",
     "faqQ": "Ayia Napa'dan araçsız Cape Greco'ya gidebilir miyim?",
-    "faqA": "Evet. 101 numaralı otobüs hattı sezonda yaklaşık her 30 dakikada bir Ayia Napa terminalini burnun batı girişine bağlar ve birçok ziyaretçi ayrıca Ayia Napa limanından Deniz Mağaraları'na rehberli tekne turlarına katılır."
+    "faqA": "Evet. Cape Greco yönüne OSEA 101 ile gidip Ayia Napa’ya 102 ile dönebilirsiniz. Binmeden önce durağınızı seçin ve dönüş saatini kontrol edin."
   }
 }

@@ -32,7 +32,7 @@ export default async function HomePage({
     <>
       <HomeSchema locale={locale} />
       <Header />
-      <main>
+      <main className="[overflow-wrap:anywhere]">
         <Hero />
         <Intro />
         <BasicInfo />
