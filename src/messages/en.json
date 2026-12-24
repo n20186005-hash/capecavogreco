@@ -531,7 +531,7 @@
   "footer": {
     "brandName": "Cape Cavo Greco (Ακρωτήριο Κάβο Γκρέκο)",
     "brandSubtitle": "Natura 2000 SCI CY3000005 · Ayia Napa, Famagusta, Cyprus",
-    "rights": "© 2026 Independent Non-Profit Tourism Research Project · All Rights Reserved.",
+    "rights": "© 2026 Independent Tourism Research Project · All Rights Reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Settings",
@@ -543,7 +543,7 @@
       "agianapa": "Ayia Napa Municipality – Municipal Announcements & Access Updates",
       "natura2000": "Natura 2000 Database (EEA) – Standard Data Form CY3000005"
     },
-    "disclaimer": "This website is an independent non-profit third-party tourism education project. We are not affiliated with, or endorsed by, the Government of Cyprus or any of its agencies. Always consult the official authority links above for regulatory and safety updates.",
+    "disclaimer": "This website is an independent third-party tourism education project. We are not affiliated with, or endorsed by, the Government of Cyprus or any of its agencies. Always consult the official authority links above for regulatory and safety updates.",
     "imageRights": "All images displayed on this website are the property and copyright of their respective photographers."
   },
   "officialManagement": {
@@ -574,7 +574,7 @@
     "sections": [
       {
         "heading": "Website Content and Use",
-        "content": "This website provides independent non-profit educational material about Cape Greco, including travel, transport, geological, ecological and historical information. All content is for reference only. Actual opening hours, trail conditions, and regulatory restrictions may change without notice; please consult the official authority links for the most current information."
+        "content": "This website provides independent educational material about Cape Greco, including travel, transport, geological, ecological and historical information. All content is for reference only. Actual opening hours, trail conditions, and regulatory restrictions may change without notice; please consult the official authority links for the most current information."
       },
       {
         "heading": "Intellectual Property",
@@ -588,7 +588,7 @@
   },
   "cookieSettings": {
     "title": "Cookie Settings",
-    "description": "Manage your cookie preferences for this independent non-profit website.",
+    "description": "Manage your cookie preferences for this independent website.",
     "essential": {
       "title": "Essential Cookies",
       "description": "Necessary for basic website functionality and cannot be disabled.",
@@ -600,7 +600,7 @@
     },
     "marketing": {
       "title": "Marketing",
-      "description": "Used for cross-site tracking and personalised ads – disabled by default on this non-commercial site."
+      "description": "Used for cross-site tracking and personalised ads – disabled by default on this site."
     },
     "save": "Save Preferences",
     "saved": "Preferences Saved!"

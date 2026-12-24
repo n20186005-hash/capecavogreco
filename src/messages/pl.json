@@ -531,7 +531,7 @@
   "footer": {
     "brandName": "Cape Cavo Greco (Ακρωτήριο Κάβο Γκρέκο)",
     "brandSubtitle": "Natura 2000 SCI CY3000005 · Ayia Napa, Famagusta, Cypr",
-    "rights": "© 2026 Niezależny non-profitowy projekt badawczy turystyki · Wszelkie prawa zastrzeżone.",
+    "rights": "© 2026 Niezależny projekt badawczy turystyki · Wszelkie prawa zastrzeżone.",
     "privacy": "Polityka prywatności",
     "terms": "Regulamin",
     "cookies": "Ustawienia plików cookie",
@@ -543,7 +543,7 @@
       "agianapa": "Gmina Ayia Napa – ogłoszenia i aktualizacje dostępu",
       "natura2000": "Baza danych Natura 2000 (EEA) – formularz CY3000005"
     },
-    "disclaimer": "Ta strona jest niezależnym non-profitowym projektem edukacyjnym turystyki. Nie jesteśmy powiązani ani popierani przez Rząd Cypru ani żadną z jego agencji. Zawsze sprawdzaj oficjalne linki powyżej dla aktualizacji regulacyjnych i bezpieczeństwa.",
+    "disclaimer": "Ta strona jest niezależnym projektem edukacyjnym turystyki. Nie jesteśmy powiązani ani popierani przez Rząd Cypru ani żadną z jego agencji. Zawsze sprawdzaj oficjalne linki powyżej dla aktualizacji regulacyjnych i bezpieczeństwa.",
     "imageRights": "Wszystkie zdjęcia na tej stronie są własnością i prawami autorskimi ich autorów."
   },
   "officialManagement": {
@@ -574,7 +574,7 @@
     "sections": [
       {
         "heading": "Treść i użytkowanie strony",
-        "content": "Ta strona dostarcza niezależne non-profitowe materiały edukacyjne o Cape Greco, w tym informacje podróżnicze, transportowe, geologiczne, ekologiczne i historyczne. Cała treść jest wyłącznie referencyjna. Rzeczywiste godziny otwarcia, stan szlaków i ograniczenia regulacyjne mogą ulec zmianie bez powiadomienia; sprawdź oficjalne linki dla najbardziej aktualnych informacji."
+        "content": "Ta strona dostarcza niezależne materiały edukacyjne o Cape Greco, w tym informacje podróżnicze, transportowe, geologiczne, ekologiczne i historyczne. Cała treść jest wyłącznie referencyjna. Rzeczywiste godziny otwarcia, stan szlaków i ograniczenia regulacyjne mogą ulec zmianie bez powiadomienia; sprawdź oficjalne linki dla najbardziej aktualnych informacji."
       },
       {
         "heading": "Własność intelektualna",
@@ -588,7 +588,7 @@
   },
   "cookieSettings": {
     "title": "Ustawienia plików cookie",
-    "description": "Zarządzaj swoimi preferencjami plików cookie dla tej niezależnej non-profitowej strony.",
+    "description": "Zarządzaj swoimi preferencjami plików cookie dla tej niezależnej strony.",
     "essential": {
       "title": "Pliki niezbędne",
       "description": "Niezbędne do podstawowej funkcjonalności strony, nie można ich wyłączyć.",
@@ -600,7 +600,7 @@
     },
     "marketing": {
       "title": "Marketing",
-      "description": "Używane do śledzenia międzywitrynowego i spersonalizowanych reklam – domyślnie wyłączone na tej niekomercyjnej stronie."
+      "description": "Używane do śledzenia międzywitrynowego i spersonalizowanych reklam – domyślnie wyłączone na tej stronie."
     },
     "save": "Zapisz preferencje",
     "saved": "Preferencje zapisane!"

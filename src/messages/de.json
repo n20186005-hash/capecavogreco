@@ -531,7 +531,7 @@
   "footer": {
     "brandName": "Cape Cavo Greco (Ακρωτήριο Κάβο Γκρέκο)",
     "brandSubtitle": "Natura 2000 SCI CY3000005 · Agia Napa, Famagusta, Zypern",
-    "rights": "© 2026 Unabhängiges gemeinnütziges Tourismus-Forschungsprojekt · Alle Rechte vorbehalten.",
+    "rights": "© 2026 Unabhängiges Tourismus-Forschungsprojekt · Alle Rechte vorbehalten.",
     "privacy": "Datenschutzerklärung",
     "terms": "Nutzungsbedingungen",
     "cookies": "Cookie-Einstellungen",
@@ -543,7 +543,7 @@
       "agianapa": "Gemeinde Agia Napa – Gemeindemitteilungen & Zugangs-Updates",
       "natura2000": "Natura-2000-Datenbank (EUA) – Standarddatenbogen CY3000005"
     },
-    "disclaimer": "Diese Website ist ein unabhängiges gemeinnütziges Tourismus-Bildungsprojekt Dritter. Wir sind weder mit der Regierung Zyperns noch mit einer ihrer Behörden verbunden oder von ihnen unterstützt. Für regulatorische und sicherheitsrelevante Aktualisierungen konsultieren Sie bitte stets die oben genannten offiziellen Behördenlinks.",
+    "disclaimer": "Diese Website ist ein unabhängiges Tourismus-Bildungsprojekt Dritter. Wir sind weder mit der Regierung Zyperns noch mit einer ihrer Behörden verbunden oder von ihnen unterstützt. Für regulatorische und sicherheitsrelevante Aktualisierungen konsultieren Sie bitte stets die oben genannten offiziellen Behördenlinks.",
     "imageRights": "Alle auf dieser Website angezeigten Bilder sind Eigentum der jeweiligen Fotografen und urheberrechtlich geschützt."
   },
   "officialManagement": {
@@ -574,7 +574,7 @@
     "sections": [
       {
         "heading": "Website-Inhalte und Nutzung",
-        "content": "Diese Website bietet unabhängiges gemeinnütziges Bildungsmaterial über Cape Greco, einschließlich Reise-, Transport-, geologischer, ökologischer und historischer Informationen. Alle Inhalte dienen nur der Information. Tatsächliche Öffnungszeiten, Wegezustände und behördliche Beschränkungen können sich ohne Vorankündigung ändern; konsultieren Sie bitte die offiziellen Behördenlinks für die aktuellsten Informationen."
+        "content": "Diese Website bietet unabhängiges Bildungsmaterial über Cape Greco, einschließlich Reise-, Transport-, geologischer, ökologischer und historischer Informationen. Alle Inhalte dienen nur der Information. Tatsächliche Öffnungszeiten, Wegezustände und behördliche Beschränkungen können sich ohne Vorankündigung ändern; konsultieren Sie bitte die offiziellen Behördenlinks für die aktuellsten Informationen."
       },
       {
         "heading": "Geistiges Eigentum",
@@ -588,7 +588,7 @@
   },
   "cookieSettings": {
     "title": "Cookie-Einstellungen",
-    "description": "Verwalten Sie Ihre Cookie-Präferenzen für diese unabhängige gemeinnützige Website.",
+    "description": "Verwalten Sie Ihre Cookie-Präferenzen für diese unabhängige Website.",
     "essential": {
       "title": "Notwendige Cookies",
       "description": "Für die grundlegende Funktionalität der Website erforderlich und können nicht deaktiviert werden.",
@@ -600,7 +600,7 @@
     },
     "marketing": {
       "title": "Marketing",
-      "description": "Wird für standortübergreifendes Tracking und personalisierte Werbung verwendet – auf dieser nicht-kommerziellen Website standardmäßig deaktiviert."
+      "description": "Wird für standortübergreifendes Tracking und personalisierte Werbung verwendet – auf dieser Website standardmäßig deaktiviert."
     },
     "save": "Präferenzen speichern",
     "saved": "Präferenzen gespeichert!"

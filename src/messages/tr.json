@@ -531,7 +531,7 @@
   "footer": {
     "brandName": "Cape Cavo Greco (Ακρωτήριο Κάβο Γκρέκο)",
     "brandSubtitle": "Natura 2000 SCI CY3000005 · Ayia Napa, Gazimağusa, Kıbrıs",
-    "rights": "© 2026 Bağımsız Kar Amacı Gütmeyen Turizm Araştırma Projesi · Tüm Hakları Saklıdır.",
+    "rights": "© 2026 Bağımsız Turizm Araştırma Projesi · Tüm Hakları Saklıdır.",
     "privacy": "Gizlilik Politikası",
     "terms": "Kullanım Şartları",
     "cookies": "Çerez Ayarları",
@@ -543,7 +543,7 @@
       "agianapa": "Ayia Napa Belediyesi – Belediye Duyuruları & Erişim Güncellemeleri",
       "natura2000": "Natura 2000 Veritabanı (AEÇ) – Standart Veri Formu CY3000005"
     },
-    "disclaimer": "Bu web sitesi bağımsız kar amacı gütmeyen üçüncü taraf turizm eğitim projesidir. Kıbrıs Hükümeti veya herhangi bir kurumuyla ilişkili veya onlar tarafından onaylanmış değiliz. Düzenleyici ve güvenlik güncellemeleri için her zaman yukarıdaki resmi otorite bağlantılarına danışın.",
+    "disclaimer": "Bu web sitesi bağımsız üçüncü taraf turizm eğitim projesidir. Kıbrıs Hükümeti veya herhangi bir kurumuyla ilişkili veya onlar tarafından onaylanmış değiliz. Düzenleyici ve güvenlik güncellemeleri için her zaman yukarıdaki resmi otorite bağlantılarına danışın.",
     "imageRights": "Bu web sitesinde sergilenen tüm görseller, ilgili fotoğrafçıların mülkiyeti ve telif hakları kapsamındadır."
   },
   "officialManagement": {
@@ -574,7 +574,7 @@
     "sections": [
       {
         "heading": "Web Sitesi İçeriği ve Kullanımı",
-        "content": "Bu web sitesi Cape Greco hakkında seyahat, ulaşım, jeolojik, ekolojik ve tarihsel bilgiler dahil olmak üzere bağımsız kar amacı gütmeyen eğitim materyali sağlar. Tüm içerik yalnızca referans içindir. Gerçek açılış saatleri, parkur koşulları ve düzenleyici kısıtlamalar bildirim yapılmadan değişebilir; lütfen en güncel bilgi için resmi otorite bağlantılarına danışın."
+        "content": "Bu web sitesi Cape Greco hakkında seyahat, ulaşım, jeolojik, ekolojik ve tarihsel bilgiler dahil olmak üzere bağımsız eğitim materyali sağlar. Tüm içerik yalnızca referans içindir. Gerçek açılış saatleri, parkur koşulları ve düzenleyici kısıtlamalar bildirim yapılmadan değişebilir; lütfen en güncel bilgi için resmi otorite bağlantılarına danışın."
       },
       {
         "heading": "Fikri Mülkiyet",
@@ -588,7 +588,7 @@
   },
   "cookieSettings": {
     "title": "Çerez Ayarları",
-    "description": "Bu bağımsız kar amacı gütmeyen web sitesi için çerez tercihlerinizi yönetin.",
+    "description": "Bu bağımsız web sitesi için çerez tercihlerinizi yönetin.",
     "essential": {
       "title": "Gerekli Çerezler",
       "description": "Temel web sitesi işlevselliği için gereklidir ve devre dışı bırakılamaz.",
@@ -600,7 +600,7 @@
     },
     "marketing": {
       "title": "Pazarlama",
-      "description": "Siteler arası takip ve kişiselleştirilmiş reklamlar için kullanılır – bu ticari olmayan sitede varsayılan olarak devre dışıdır."
+      "description": "Siteler arası takip ve kişiselleştirilmiş reklamlar için kullanılır – bu sitede varsayılan olarak devre dışıdır."
     },
     "save": "Tercihleri Kaydet",
     "saved": "Tercihler Kaydedildi!"
