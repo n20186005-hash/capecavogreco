@@ -3,7 +3,7 @@ import { routing } from '@/i18n/routing';
 
 import { places, base as BASE_URL } from '@/data/nearby';
 const LOCALES = routing.locales
-const PATHS = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings', '/nearby', ...places.map(place => `/nearby/${place.slug}`)];
+const PATHS = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings', '/nearby', '/travel-map', ...places.map(place => `/nearby/${place.slug}`)];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];

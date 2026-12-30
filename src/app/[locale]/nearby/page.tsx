@@ -1,3 +1,4 @@
+import guide from '@/data/travel-map.json';
 import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
@@ -28,6 +29,7 @@ export default async function NearbyPage({ params }: Props) {
             <a href={`/${locale}`} className="underline">Cape Cavo Greco</a>
             <h1 className="font-display text-4xl sm:text-5xl mt-4 mb-4">{text.index}</h1>
             <p className="max-w-2xl text-lg">{text.intro}</p>
+            <a className="inline-block mt-4 py-3 underline underline-offset-4" href={`/${locale}/travel-map`}>{guide[locale].title}</a>
           </div>
         </div>
         {areas.map(area => (
